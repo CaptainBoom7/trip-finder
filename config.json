@@ -1,0 +1,25 @@
+{
+  "home": "Toronto",
+  "home_country": "Canada",
+  "departure_id": "/m/0h7h6",
+  "currency": "CAD",
+  "gl": "ca",
+  "areas": {
+    "Canada": "/m/0d060g",
+    "United States": "/m/09c7w0",
+    "Caribbean": "/m/0261m",
+    "Mexico": "/m/0b90_r",
+    "Central America": "/m/01tzh",
+    "South America": "/m/06n3y",
+    "Europe": "/m/02j9z",
+    "Africa": "/m/0dg3n1",
+    "Middle East": "/m/04wsz",
+    "Asia": "/m/0j0k",
+    "Oceania": "/m/05nrg"
+  },
+  "hotels_per_run": 2,
+  "keep_per_group": 12,
+  "keep_searches_in_reserve": 5,
+  "areas_per_run": 3,
+  "forget_after_days": 21
+}

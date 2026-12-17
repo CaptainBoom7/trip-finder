@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Cheapest trip finder</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The cheapest local and international trips, refreshed every day.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ffd500'/><path d='M7 20h18M19 13l7 7-7 7' fill='none' stroke='%23161513' stroke-width='4' transform='translate(0 -4)'/></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17150f);--ink:light-dark(#161513,#f4efe0);--dim:light-dark(#5c574c,#b9b09a);--line:light-dark(#d9d4c6,#3d3828);--red:light-dark(#c8102e,#ff8a7a);--yel:light-dark(#ffd500,#e0b800);--fi:#161513}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,Arial,sans-serif;font-weight:700;line-height:1.08;margin:0}
+.w{max-width:1240px;margin:auto;padding-inline:16px}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid light-dark(#1456c8,#8db8ff);outline-offset:2px}a{color:inherit;text-underline-offset:3px}.num{font-variant-numeric:tabular-nums}
+.top{background:var(--yel);color:var(--fi);padding-block:22px 24px}
+.hd{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--fi);padding-bottom:14px;margin-bottom:16px}h1{font-size:clamp(32px,5vw,46px)}
+form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 16px;align-items:end}
+label,.l{font-weight:600;font-size:15px;display:block;margin-bottom:4px}
+.top form{grid-template-columns:repeat(5,minmax(0,1fr))}
+.top input,.top select{width:100%;height:44px;background:#fff;color:#161513;color-scheme:light;border:1.5px solid var(--fi);border-radius:0;padding:0 10px}
+.seg{display:flex}.seg button{flex:1 1 auto;height:44px;border:1.5px solid var(--fi);margin-left:-1.5px;background:none;font-weight:600;padding:0 4px}.seg button:first-child{margin:0}.seg [aria-pressed=true]{background:var(--fi);color:#fff}
+.go{min-height:48px;padding:0 24px;border:0;background:var(--fi);color:#fff;font-weight:600;font-size:18px;margin-top:16px}
+.find{padding-block:26px 18px}.find h2{font-size:clamp(26px,4vw,38px);max-width:24em}.find p{margin:6px 0 0;color:var(--dim)}
+.warn{border:1.5px solid var(--red);padding:10px 14px;margin:18px 0 0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 40px}.two.one{grid-template-columns:minmax(0,1fr);max-width:820px}
+h3{font-size:26px;border-bottom:3px solid var(--ink);padding-bottom:8px}
+.day{background:light-dark(#fff3b0,#3a3208);padding:12px 14px;margin:12px 0 0}
+.d{padding:14px 0;border-bottom:1px solid var(--line)}.d.hit{outline:3px solid var(--ink);outline-offset:6px}
+.t{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font:700 24px/1.15 "Barlow Semi Condensed",Barlow,sans-serif}.d:first-of-type .t b{color:var(--red)}.t b{white-space:nowrap;flex:none}
+.s{color:var(--dim);margin:2px 0 8px}
+.bar{display:flex;height:12px;gap:2px;margin-bottom:8px}.bar i{background:var(--ink)}.bar i+i{background:var(--yel)}
+.ln{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:0 10px;margin:4px 0}.ln::before{content:"";width:12px;height:12px;margin-top:6px;background:var(--ink)}.ln.y::before{background:var(--yel)}
+small{display:block;color:var(--dim);font-size:14px}.ln a{font-weight:600}
+.more{columns:3 280px;column-gap:40px;margin:14px 0 0;padding:0;list-style:none}.more li{break-inside:avoid;border-bottom:1px solid var(--line)}.more a{display:flex;justify-content:space-between;gap:10px;padding:9px 0;text-decoration:none}
+.b{min-height:44px;padding:0 14px;background:none;border:1.5px solid var(--ink);font-weight:500;margin-top:14px}
+section.x{padding-top:38px}#any form{margin-top:14px}#any input{width:100%;height:44px;background:var(--bg);border:1.5px solid var(--ink);padding:0 10px}#links a{display:inline-block;margin:14px 18px 0 0;font-weight:600}
+.sale{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0 34px}
+.sale a{display:block;background:light-dark(#fff3b0,#3a3208);padding:14px 16px;text-decoration:none;border-top:4px solid light-dark(#c8102e,#ff8a7a)}.sale a:hover strong{text-decoration:underline}
+.sale em{font:700 26px/1.1 "Barlow Semi Condensed",Barlow,sans-serif;color:light-dark(#c8102e,#ff8a7a);display:block}.sale strong{font-size:18px;display:block;margin-top:6px}
+.sale small{display:block;font-size:14px;color:light-dark(#4d493f,#cfc6b0)}.sale s{color:light-dark(#4d493f,#cfc6b0);margin-left:6px;font-weight:400}.sale b{font-size:20px}
+.more span,.sale a{overflow-wrap:anywhere}.more b{flex:none}.bh{font:700 28px/1.1 "Barlow Semi Condensed",Barlow,sans-serif;margin:0 0 4px}.bs{color:var(--dim);margin:0}.sec{margin-top:40px}
+footer{border-top:1px solid var(--line);margin-top:38px;padding-block:18px 40px;font-size:15px;color:var(--dim)}footer p{max-width:75ch;margin:0 0 10px}
+@media(max-width:860px){form,.top form{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){form .wide{grid-column:1/-1}}
+.find,.hd>*{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<header class="top"><div class="w"><div class="hd"><h1>Cheapest trip finder</h1><span id="upd"></span></div>
+<form onsubmit="return false"><div><label for="r">Where to</label><select id="r"><option value="">Everywhere</option><option value="intl">Anywhere outside Canada</option><option>Canada</option><option>United States</option><option>Caribbean</option><option>Mexico</option><option>Central America</option><option>South America</option><option>Europe</option><option>Africa</option><option>Middle East</option><option>Asia</option><option>Oceania</option></select></div><div><label for="q">Find a place</label><input id="q" type="search" placeholder="City or country"></div><div><label for="by">Travel by</label><select id="by"><option value="">Bus, train or flight</option><option value="g">Bus or train</option><option value="f">Flight</option></select></div><div><label for="max">Most I'll pay</label><select id="max"><option value="0">Any price</option><option value="150">$150</option><option value="300">$300</option><option value="500">$500</option><option value="750">$750</option><option value="1000">$1,000</option><option value="1500">$1,500</option><option value="2000">$2,000</option></select></div><div><label for="sort">Rank trips by</label><select id="sort"><option value="t">Whole trip</option><option value="n">Per night</option><option value="p">Travel only</option></select></div></form>
+<button class="go" id="lucky">Pick one for me</button></div></header>
+<main class="w"><div id="res"><p class="find">Loading prices…</p></div>
+<section class="x" id="any"><h3>Somewhere else in mind?</h3><form id="form"><div class="wide"><label for="to">Place</label><input id="to" required placeholder="City"></div><div><label for="a">Leave</label><input id="a" type="date" required></div><div><label for="b">Come back</label><input id="b" type="date" required></div><div><button class="b">Get booking links</button></div></form><div id="links" role="status"></div></section>
+<footer id="foot"></footer></main>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const p2=n=>String(n).padStart(2,'0'),iso=d=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`,fd=(s,o={weekday:'short',month:'short',day:'numeric'})=>new Date(s+'T12:00').toLocaleDateString('en-CA',o);
+let P;
+/* ---------- the board: sales, whole trips, every place ---------- */
+const REG=['Canada','United States','Caribbean','Mexico','Central America','South America','Europe','Africa','Middle East','Asia','Oceania'];
+const nm=s=>s.normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''),cut=(a,n)=>a.slice(0,n);
+const gap=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5),LK=(t,u)=>`<a href="${E(u)}" target="_blank" rel="noopener">${t}</a>`;
+const cash=p=>new Intl.NumberFormat('en-CA',{style:'currency',currency:P.currency,maximumFractionDigits:0,currencyDisplay:'narrowSymbol'}).format(p);
+const gf=(to,a,b)=>`https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${P.home} to ${to} on ${a} through ${b}`)}&curr=${P.currency}&hl=en`;
+const bk=(to,a,b)=>`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(to)}&checkin=${a}&checkout=${b}&group_adults=1&no_rooms=1&group_children=0&selected_currency=${P.currency}&order=price&nflt=review_score%3D70`;
+const wa=(to,a)=>`https://www.wanderu.com/en-ca/depart/${encodeURIComponent(P.home)}/${encodeURIComponent(to)}/${a}/`;
+const off=t=>t.usual?Math.round((1-t.price/t.usual)*100):0,fly=t=>t.url&&/^https:\/\//.test(t.url)?t.url:gf(t.place+', '+t.country,t.dep,t.ret);
+const how=t=>[t.airline,t.stops==null?'':t.stops?t.stops+' stop'+(t.stops>1?'s':''):'nonstop',t.minutes?`${Math.floor(t.minutes/60)}h ${p2(t.minutes%60)}m`:''].filter(Boolean).join(', ');
+const seenOn=t=>t.live?`live ${new Date(t.live).toLocaleTimeString('en-CA',{hour:'numeric',minute:'2-digit'})}`:`seen ${fd(t.checked,{month:'short',day:'numeric'})}`;
+const span=t=>`${fd(t.dep,{month:'short',day:'numeric'})} to ${fd(t.ret,{month:'short',day:'numeric'})}`;
+const inReg=(t,r)=>!r||(r==='intl'?t.country!==P.home_country:t.region===r);
+const whole=trips=>{const g=P.ground,t0=iso(new Date()),st=(p,c)=>P.stays[nm(p+c)];let d=P.ground_from;while(d<=t0){const x=new Date(d+'T12:00');x.setDate(x.getDate()+7);d=iso(x)}
+  const e=new Date(d+'T12:00');e.setDate(e.getDate()+g.nights);const back=iso(e);
+  return[...g.trips.map(x=>({id:'g'+x.place,bus:1,place:x.place,where:x.where,country:x.country,region:x.country===P.home_country||x.country==='United States'?x.country:'',full:x.to,dep:d,ret:back,price:x.bus,train:x.train,info:x.info,st:st(x.place,x.country)})),
+    ...trips.map(t=>({...t,id:'f'+t.place+t.country,where:t.country,full:t.place+', '+t.country,st:st(t.place,t.country)}))]
+    .filter(o=>o.st?.night).map(o=>{const n=gap(o.dep,o.ret),s=o.st.night*n;return{...o,n,s,total:o.price+s}})};
+const tripCard=(o,m,hit)=>`<article class="d ${hit===o.id?'hit':''}" data-id="${E(o.id)}"><div class="t"><span>${E(o.place)}, ${E(o.where)}</span><b class="num">about ${cash(o.total)}</b></div><p class="s">${fd(o.dep)} to ${fd(o.ret)}, ${o.n} nights, ${cash(o.total/o.n)} a night including travel</p>
+<div class="bar" aria-hidden="true"><i style="width:${o.price/m*100}%"></i><i style="width:${o.s/m*100}%"></i></div>
+<div class="ln"><span>${o.bus?'Bus about':'Flight'} ${cash(o.price)} return<small>${E(o.bus?o.info:[how(o),seenOn(o)].filter(Boolean).join(', '))}${o.bus?`${o.train?`. Train about ${cash(o.train)} return`:''}. Seen ${fd(P.ground.checked,{month:'short',day:'numeric'})}`:''}</small></span>${LK('See it',o.bus?wa(o.full,o.dep):fly(o))}</div>
+<div class="ln y"><span>Stay about ${cash(o.s)}<small>${cash(o.st.night)} a night at ${E(o.st.name)}, rated ${o.st.rating} of 5. Seen ${fd(o.st.checked,{month:'short',day:'numeric'})}</small></span>${LK('See stays',bk(o.full,o.dep,o.ret))}</div></article>`;
+/* f: {r region, by, max, sort, q}; v: {all, more, hit} */
+const pickTrips=(trips,f)=>{const q=nm(f.q||''),hit=o=>!q||nm(o.place+' '+(o.where||'')+' '+o.country).includes(q),k={n:o=>o.total/o.n,p:o=>o.price}[f.sort]||(o=>o.total);
+  return whole(trips).filter(o=>inReg(o,f.r)&&hit(o)&&(!f.by||(f.by==='g')===!!o.bus)&&(!+f.max||o.total<=+f.max)).sort((a,b)=>k(a)-k(b))};
+const board=(trips,f,v)=>{const newest=trips.reduce((m,t)=>t.checked>m?t.checked:m,'');const q=nm(f.q||''),air=f.by==='g'?[]:trips.filter(t=>inReg(t,f.r)&&(!q||nm(t.place+' '+t.country).includes(q))&&(!+f.max||t.price<=+f.max)).sort((a,b)=>a.price-b.price);
+  const sale=air.filter(t=>off(t)>=15).sort((a,b)=>off(b)-off(a)),w=pickTrips(trips,f),m=Math.max(1,...w.map(o=>o.total)),L=w.filter(o=>o.country===P.home_country),I=w.filter(o=>o.country!==P.home_country),N=v.more?99:6;
+  const col=(t,a,x='')=>a.length||x?`<section><h3>${t}</h3>${x}${cut(a,N).map(o=>tripCard(o,m,v.hit)).join('')}</section>`:'',go=P.home==='Toronto'&&f.by!=='f'&&!q&&(!f.r||f.r==='Canada')?`<p class="day"><b>Day trips for $10:</b> GO Transit sells a one-day pass for unlimited trains and buses on weekends and holidays. ${LK('See the pass','https://www.gotransit.com/en/travelling-with-us/dont-need-a-car-to-go')}</p>`:'';
+  const cl=col('Local, within '+E(P.home_country),L,go),ci=col('International',I),lands=new Set(air.map(t=>t.country)).size,best=air[0]||w[0];
+  const head=best?`From ${E(P.home)}: ${E(best.place)} for ${cash(best.price)} return${!sale[0]?'':sale[0]===best?`, ${off(best)}% off`:`, or ${E(sale[0].place)} at ${off(sale[0])}% off`}`:'Nothing fits those choices';
+  return{head,sub:air.length?`${air.length} place${air.length>1?'s':''} in ${lands} countr${lands>1?'ies and territories':'y'}, ${sale.length} on sale. 1 adult, ${E(P.currency)}.`:w.length?`${w.length} bus and train trips with a place to stay. 1 adult, ${E(P.currency)}.`:'Try another region or a higher price.',html:
+  (sale.length?`<h2 class="bh">On sale now</h2><p class="bs">Flights at least 15% below the usual price.</p><div class="sale">${cut(sale,v.all?999:12).map(t=>`<a href="${E(fly(t))}" target="_blank" rel="noopener"><em>${off(t)}% off</em><strong>${E(t.place)}, ${E(t.country)}</strong><b class="num">${cash(t.price)}</b><s class="num">${cash(t.usual)}</s><small>${E([span(t),how(t)].filter(Boolean).join(", "))}</small></a>`).join('')}</div>`:'')+
+  (cl||ci?`<h2 class="bh">Cheapest whole trips</h2><p class="bs">Travel plus a place to stay.</p><div class="two ${cl&&ci?'':'one'}" style="margin-top:14px">${cl}${ci}</div>${!v.more&&Math.max(L.length,I.length)>6?'<button type="button" class="b" data-more>Show more trips</button>':''}`:'')+
+  (air.length?`<h2 class="bh sec">Everywhere you can fly</h2><p class="bs">Cheapest return flight found for each place, mostly one-week trips. Check ${LK('travel advisories','https://travel.gc.ca/travelling/advisories')} before booking somewhere new.</p><ul class="more">${cut(air,v.all?999:60).map(t=>`<li><a href="${E(fly(t))}" target="_blank" rel="noopener"><span>${E(t.place)}, ${E(t.country)}<small>${E([span(t),how(t),off(t)>=15&&off(t)+'% off',(t.live||t.checked<newest)&&seenOn(t)].filter(Boolean).join(', '))}</small></span><b class="num">${cash(t.price)}</b></a></li>`).join('')}</ul>${!v.all&&air.length>60?`<button type="button" class="b" data-all>Show all ${air.length} places</button>`:''}`:'')}};
+
+const KEYS=['r','q','by','max','sort'];let F={r:'',q:'',by:'',max:'0',sort:'t'},V={};try{F={...F,...JSON.parse(localStorage.getItem('trips2')||'{}'),q:''}}catch{}
+const trips=()=>P.trips.filter(t=>t.dep>iso(new Date()));
+const draw=()=>{try{localStorage.setItem('trips2',JSON.stringify(F))}catch{}const b=board(trips(),F,V),age=(Date.now()-new Date(P.updated))/36e5;
+  $('upd').textContent='Updated '+new Date(P.updated).toLocaleString('en-CA',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  $('res').innerHTML=(age>50?`<p class="warn">Prices have not refreshed for ${Math.floor(age/24)} days. Check the latest run under Actions on GitHub.</p>`:'')+`<div class="find"><h2>${b.head}</h2><p>${b.sub}</p></div>${b.html}`};
+for(const k of KEYS)$(k).addEventListener(k==='q'?'input':'change',e=>{F[k]=e.target.value;V={};if(P)draw()});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!P)return;if('all'in b.dataset){V.all=1;draw()}else if('more'in b.dataset){V.more=1;draw()}
+  else if(b.id==='lucky'){const a=pickTrips(trips(),F);if(!a.length)return;let o;do o=a[Math.floor(Math.random()*a.length)];while(a.length>1&&o.id===V.hit);V.hit=o.id;V.more=1;draw();[...document.querySelectorAll('[data-id]')].find(x=>x.dataset.id===o.id)?.scrollIntoView({block:'center'})}});
+$('form').addEventListener('submit',e=>{e.preventDefault();const t=$('to').value.trim(),a=$('a').value,b=$('b').value;if(!P||!t)return;$('links').innerHTML=b>a?LK('Flights',gf(t,a,b))+LK('Trains and buses',wa(t,a))+LK('Stays',bk(t,a,b)):'Come back after you leave.'});
+const load=()=>fetch('prices.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{P=d;for(const k of KEYS)if(k!=='q'||!F.q)$(k).value=F[k];draw();$('a').min=$('b').min=iso(new Date());
+  $('foot').innerHTML=`<p>Flights and discounts come from Google Flights and stays from Google Hotels, through SerpApi. Worldwide deals refresh every day and each region in turn. "Usual price" is Google's typical fare, or the middle of this site's own price history once it has 10 days of it.</p><p>A stay is the cheapest found with a rating of at least 3.5 of 5, and is often a shared dorm bed. Totals use its nightly rate on the day it was checked, so treat them as estimates. Bus and train prices are saved ones, last checked ${fd(P.ground.checked)}. Cheap fares usually leave out a carry-on or checked bag. The first prices, from December 16, 2026, also used Kiwi.com and Booking.com.</p>`}).catch(()=>{if(!P)$('res').innerHTML='<p class="warn">Prices could not be loaded. If you opened this file directly, run update.py with --serve instead.</p>'});
+load();setInterval(()=>document.hidden||load(),36e5);
+}
+</script></body></html>

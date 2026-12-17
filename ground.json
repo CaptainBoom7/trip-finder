@@ -1,0 +1,12 @@
+{
+  "checked": "2026-12-16",
+  "nights": 2,
+  "trips": [
+    {"place": "Ottawa", "where": "Ontario", "country": "Canada", "bus": 40.22, "train": 115, "info": "about 5h 45m", "to": "Ottawa, ON, Canada"},
+    {"place": "Niagara Falls", "where": "Ontario", "country": "Canada", "bus": 22.96, "train": 52, "info": "about 2h", "to": "Niagara Falls, ON, Canada"},
+    {"place": "Montreal", "where": "Quebec", "country": "Canada", "bus": 82.96, "train": 115, "info": "about 6h 45m", "to": "Montreal, QC, Canada"},
+    {"place": "London", "where": "Ontario", "country": "Canada", "bus": 37.97, "train": null, "info": "about 2h 30m", "to": "London, ON, Canada"},
+    {"place": "Kingston", "where": "Ontario", "country": "Canada", "bus": 27.96, "train": 90, "info": "about 3h", "to": "Kingston, ON, Canada"},
+    {"place": "Buffalo", "where": "United States", "country": "United States", "bus": 51.42, "train": 160, "info": "about 3h", "to": "Buffalo, NY, USA"}
+  ]
+}
