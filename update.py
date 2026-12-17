@@ -17,6 +17,12 @@ day = dt.date.fromisoformat
 tidy = lambda land, place: place if land == "Caribbean Netherlands" else land.replace("St. ", "Saint ")  # one spelling per country
 
 
+
+def sane(a, b, minutes):
+    """False when flying there takes more than a quarter of the whole trip."""
+    return (minutes or 0) <= (day(b) - day(a)).days * 1440 / 4
+
+
 def key():
     f = pathlib.Path.home() / ".trip-finder-key"
     k = os.environ.get("SERPAPI_KEY", "").strip() or (f.read_text().strip() if f.exists() else "")
@@ -54,7 +60,7 @@ class Empty(RuntimeError):
 
 
 def fare(x, a, b, price, regions, area, today):
-    if not (isinstance(price, (int, float)) and price > 0 and a and b and today.isoformat() < a < b):
+    if not (isinstance(price, (int, float)) and price > 0 and a and b and today.isoformat() < a < b and sane(a, b, x.get("flight_duration"))):
         return None
     land, usual = tidy(x.get("country") or x["name"], x["name"]), x.get("average_price")
     return {"place": x["name"], "country": land, "region": regions.get(norm(land), area or "Other"), "dep": a, "ret": b,
@@ -131,7 +137,7 @@ def refresh():
     turn = sorted(c["areas"], key=lambda a: done.get(a, ""))[:c["areas_per_run"] + 2 - len(wide)]  # regions take turns, oldest first
 
     best = {norm(t["place"] + t["country"]): t for t in old["trips"]
-            if t["dep"] > today.isoformat() and t.get("checked", "") >= ago(c["forget_after_days"])}
+            if t["dep"] > today.isoformat() and t.get("checked", "") >= ago(c["forget_after_days"]) and sane(t["dep"], t["ret"], t["minutes"])}
     origins, notes, ok, fresh = [c["departure_id"], c["airports"]], [], 0, {}
     for name in wide + turn:
         rows, why, first = [], "not searched, monthly limit is close", use.get(name, 0)
