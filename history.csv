@@ -250,3 +250,198 @@ checked,place,country,depart,return,price,currency,stops,airline
 2026-12-17,Comayagua,Honduras,2027-05-27,2027-06-02,788,CAD,1,Avianca
 2026-12-17,David,Panama,2027-03-01,2027-03-10,1525,CAD,2,COPA and United
 2026-12-17,Coxen Hole,Honduras,2027-01-02,2027-01-10,627,CAD,1,Air Canada
+2026-12-17,Long Beach,United States,2027-03-08,2027-03-16,587,CAD,2,Delta
+2026-12-17,Santiago de Compostela,Spain,2027-03-29,2027-04-04,893,CAD,1,American
+2026-12-17,Knock,Ireland,2027-01-22,2027-01-28,1231,CAD,1,Aer Lingus
+2026-12-17,Catania,Italy,2027-03-08,2027-03-14,735,CAD,1,
+2026-12-17,Pisa,Italy,2027-03-28,2027-04-06,862,CAD,1,KLM
+2026-12-17,Tivat,Montenegro,2027-03-27,2027-04-05,1578,CAD,1,Turkish Airlines
+2026-12-17,Mexico City,Mexico,2027-03-06,2027-03-15,448,CAD,0,Flair Airlines
+2026-12-17,Seville,Spain,2027-03-28,2027-04-04,752,CAD,1,Delta
+2026-12-17,Eivissa,Spain,2027-03-29,2027-04-05,851,CAD,2,KLM
+2026-12-17,Jakarta,Indonesia,2027-05-09,2027-05-17,1195,CAD,2,
+2026-12-17,Lyon,France,2027-04-11,2027-04-18,794,CAD,1,Tap Air Portugal
+2026-12-17,Easter Island,Chile,2027-05-02,2027-05-10,2293,CAD,2,Delta
+2026-12-17,Tenerife,Spain,2027-03-06,2027-03-13,887,CAD,2,KLM
+2026-12-17,Podgorica,Montenegro,2027-01-18,2027-01-26,1009,CAD,1,Austrian
+2026-12-17,Guadalajara,Mexico,2027-03-19,2027-03-26,427,CAD,0,Flair Airlines
+2026-12-17,Rio Hato,Panama,2027-04-29,2027-05-06,593,CAD,0,Air Transat
+2026-12-17,Cebu City,Philippines,2027-04-04,2027-04-11,1178,CAD,2,United
+2026-12-17,Miami,United States,2027-02-22,2027-02-25,186,CAD,0,Flair Airlines
+2026-12-17,Montego Bay,Jamaica,2027-02-21,2027-03-02,341,CAD,0,Flair Airlines
+2026-12-17,Whitehorse,Canada,2027-01-16,2027-01-22,686,CAD,1,Air Canada
+2026-12-17,Caracas,Venezuela,2027-04-26,2027-05-04,941,CAD,1,
+2026-12-17,Porto Santo Island,Portugal,2027-01-17,2027-01-23,1317,CAD,2,Azores Airlines
+2026-12-17,Punta Cana,Dominican Republic,2027-05-15,2027-05-22,407,CAD,0,Flair Airlines
+2026-12-17,Marrakesh,Morocco,2027-04-05,2027-04-12,794,CAD,1,Tap Air Portugal
+2026-12-17,Florianópolis,Brazil,2027-05-03,2027-05-11,867,CAD,1,COPA
+2026-12-17,Baku,Azerbaijan,2027-02-06,2027-02-15,1127,CAD,2,Lufthansa
+2026-12-17,Yangon,Myanmar (Burma),2027-01-25,2027-02-02,1594,CAD,2,Korean Air
+2026-12-17,Regina,Canada,2027-01-09,2027-01-16,241,CAD,0,WestJet
+2026-12-17,Charlottetown,Canada,2027-04-11,2027-04-16,335,CAD,0,Flair Airlines
+2026-12-17,Olbia,Italy,2027-05-07,2027-05-13,835,CAD,1,Delta
+2026-12-17,Tokyo,Japan,2027-06-14,2027-06-17,1086,CAD,0,ZIPAIR Tokyo
+2026-12-17,Orlando,United States,2027-02-25,2027-03-01,227,CAD,0,Flair Airlines
+2026-12-17,San Juan,Puerto Rico,2027-06-18,2027-06-20,453,CAD,1,Arajet
+2026-12-17,Lisbon,Portugal,2027-05-05,2027-05-09,585,CAD,0,Tap Air Portugal
+2026-12-17,West Palm Beach,United States,2026-12-19,2026-12-23,280,CAD,1,
+2026-12-17,San Francisco,United States,2027-01-24,2027-01-28,375,CAD,1,WestJet
+2026-12-17,Hong Kong,Hong Kong,2027-06-13,2027-06-18,1552,CAD,2,Philippine Airlines
+2026-12-17,Philadelphia,United States,2026-12-31,2027-01-02,522,CAD,0,American
+2026-12-17,Saskatoon,Canada,2027-04-08,2027-04-11,279,CAD,0,Flair Airlines
+2026-12-17,Austin,United States,2027-01-14,2027-01-17,340,CAD,0,Air Canada
+2026-12-17,Minneapolis,United States,2027-06-10,2027-06-13,492,CAD,0,Sun Country Airlines
+2026-12-17,Athens,Greece,2027-05-01,2027-05-04,870,CAD,1,Condor
+2026-12-17,Cairo,Egypt,2027-02-08,2027-02-11,1076,CAD,1,Royal Air Maroc
+2026-12-17,Winnipeg,Canada,2027-01-23,2027-01-25,175,CAD,0,Flair Airlines
+2026-12-17,Halifax,Canada,2027-04-17,2027-04-19,182,CAD,0,Flair Airlines
+2026-12-17,Tampa,United States,2027-02-28,2027-03-02,281,CAD,0,
+2026-12-17,Montreal,Canada,2027-01-07,2027-01-09,288,CAD,0,WestJet
+2026-12-17,Thunder Bay,Canada,2027-04-08,2027-04-11,300,CAD,0,Flair Airlines
+2026-12-17,Moncton,Canada,2027-05-03,2027-05-05,325,CAD,0,Flair Airlines
+2026-12-17,Aruba,Aruba,2027-04-15,2027-04-21,434,CAD,1,Avianca
+2026-12-17,Rio de Janeiro,Brazil,2027-01-16,2027-01-24,866,CAD,0,Air Transat
+2026-12-17,Buenos Aires,Argentina,2027-01-21,2027-01-28,1114,CAD,2,United
+2026-12-17,Lima,Peru,2027-01-22,2027-01-29,622,CAD,2,American
+2026-12-17,Cusco,Peru,2027-01-21,2027-01-28,1293,CAD,2,Air Canada and LATAM
+2026-12-17,Curaçao,Curaçao,2027-01-21,2027-01-27,471,CAD,1,Avianca
+2026-12-17,Cartagena,Colombia,2027-02-25,2027-03-04,657,CAD,2,Delta
+2026-12-17,São Paulo,Brazil,2027-02-22,2027-03-02,823,CAD,1,Arajet
+2026-12-17,Bogotá,Colombia,2027-03-01,2027-03-09,557,CAD,1,Arajet
+2026-12-17,Santiago,Chile,2027-01-18,2027-01-27,693,CAD,2,American
+2026-12-17,Medellín,Colombia,2027-03-05,2027-03-11,535,CAD,1,Arajet
+2026-12-17,Quito,Ecuador,2027-03-29,2027-04-06,735,CAD,2,Delta and LATAM
+2026-12-17,Bonaire,Bonaire,2027-03-28,2027-04-03,1113,CAD,2,Delta
+2026-12-17,Mendoza,Argentina,2027-04-05,2027-04-11,1289,CAD,2,"Air Canada, Gol, and United"
+2026-12-17,Montevideo,Uruguay,2027-01-22,2027-01-28,1024,CAD,1,Avianca
+2026-12-17,La Paz,Bolivia,2027-03-29,2027-04-06,983,CAD,2,"Air Canada, Avianca, and United"
+2026-12-17,Arequipa,Peru,2027-03-04,2027-03-10,1055,CAD,2,American and JetSMART
+2026-12-17,Salvador,Brazil,2027-04-05,2027-04-13,1232,CAD,2,Avianca and Gol
+2026-12-17,San Carlos de Bariloche,Argentina,2027-03-04,2027-03-10,1716,CAD,2,Air Canada and Aerolineas Argentinas
+2026-12-17,Ushuaia,Argentina,2027-05-02,2027-05-08,1622,CAD,2,"Air Canada, Aerolineas Argentinas, and United"
+2026-12-17,El Calafate,Argentina,2027-01-24,2027-02-02,2392,CAD,3,"Air Canada, Aerolineas Argentinas, and United"
+2026-12-17,Brasília,Brazil,2027-02-18,2027-02-24,991,CAD,2,American and Gol
+2026-12-17,Santa Marta,Colombia,2027-02-14,2027-02-23,712,CAD,2,Delta and LATAM
+2026-12-17,Salta,Argentina,2027-02-08,2027-02-14,1781,CAD,2,Delta and LATAM
+2026-12-17,Cuenca,Ecuador,2027-03-04,2027-03-10,833,CAD,2,Avianca
+2026-12-17,Fernando de Noronha,Brazil,2027-02-18,2027-02-25,1587,CAD,2,Avianca and Gol
+2026-12-17,Cali,Colombia,2027-02-01,2027-02-07,729,CAD,1,Avianca
+2026-12-17,Manaus,Brazil,2027-03-04,2027-03-13,760,CAD,1,Avianca
+2026-12-17,Punta Arenas,Chile,2027-05-03,2027-05-11,1326,CAD,3,Air Canada and LATAM
+2026-12-17,Guayaquil,Ecuador,2027-02-22,2027-03-01,659,CAD,1,Avianca
+2026-12-17,Recife,Brazil,2027-06-12,2027-06-21,1065,CAD,2,Avianca and Gol
+2026-12-17,Curitiba,Brazil,2027-01-25,2027-02-01,1209,CAD,3,"Air Canada, Azul, Gol, and United"
+2026-12-17,Belo Horizonte,Brazil,2027-02-22,2027-03-02,990,CAD,2,American and Gol
+2026-12-17,Córdoba,Argentina,2027-03-25,2027-03-31,1201,CAD,1,Avianca
+2026-12-17,Iquitos,Peru,2027-01-21,2027-01-27,1093,CAD,2,"Air Canada, Delta, and LATAM"
+2026-12-17,Barranquilla,Colombia,2027-02-18,2027-02-24,673,CAD,1,Avianca
+2026-12-17,Fortaleza,Brazil,2027-04-29,2027-05-05,1334,CAD,2,Gol and United
+2026-12-17,Santa Cruz de la Sierra,Bolivia,2027-04-05,2027-04-14,929,CAD,1,COPA
+2026-12-17,Belém,Brazil,2027-02-22,2027-03-01,1126,CAD,2,Avianca and Gol
+2026-12-17,San Andrés,Colombia,2027-06-03,2027-06-09,854,CAD,1,Avianca
+2026-12-17,Georgetown,Guyana,2027-01-11,2027-01-18,684,CAD,1,American
+2026-12-17,Paramaribo,Suriname,2027-04-22,2027-04-28,1103,CAD,1,Caribbean Airlines
+2026-12-17,Cuiabá,Brazil,2027-02-25,2027-03-03,1332,CAD,2,"Air Canada, Azul, Gol, and United"
+2026-12-17,Baltra Island,Ecuador,2027-02-22,2027-02-28,911,CAD,2,Avianca
+2026-12-17,London,United Kingdom,2027-01-17,2027-01-23,733,CAD,1,Icelandair
+2026-12-17,Dublin,Ireland,2027-04-08,2027-04-15,653,CAD,0,Air Transat and WestJet
+2026-12-17,Paris,France,2027-01-17,2027-01-24,640,CAD,1,Icelandair
+2026-12-17,Rome,Italy,2027-04-01,2027-04-09,732,CAD,1,Icelandair
+2026-12-17,Barcelona,Spain,2027-04-05,2027-04-12,733,CAD,1,Tap Air Portugal
+2026-12-17,Amsterdam,Netherlands,2027-04-03,2027-04-11,724,CAD,1,Icelandair
+2026-12-17,Reykjavík,Iceland,2027-02-05,2027-02-11,645,CAD,0,Icelandair
+2026-12-17,Madrid,Spain,2027-04-18,2027-04-26,641,CAD,1,Icelandair
+2026-12-17,Edinburgh,United Kingdom,2027-03-22,2027-03-30,967,CAD,1,Icelandair
+2026-12-17,Venice,Italy,2027-04-29,2027-05-07,800,CAD,1,Condor
+2026-12-17,Berlin,Germany,2027-01-29,2027-02-05,760,CAD,1,Condor
+2026-12-17,Florence,Italy,2027-01-23,2027-01-29,737,CAD,1,Air France and KLM
+2026-12-17,Prague,Czechia,2027-01-22,2027-01-29,720,CAD,1,Condor
+2026-12-17,Vienna,Austria,2027-03-18,2027-03-25,700,CAD,1,Condor
+2026-12-17,Budapest,Hungary,2027-04-29,2027-05-07,830,CAD,1,Condor
+2026-12-17,Malta,Malta,2027-02-01,2027-02-09,733,CAD,1,"Air France, KLM, and KM Malta Airlines"
+2026-12-17,Santorini,Greece,2027-04-24,2027-05-01,1093,CAD,1,Finnair and British Airways
+2026-12-17,Copenhagen,Denmark,2027-04-05,2027-04-12,722,CAD,0,Scandinavian Airlines
+2026-12-17,Milan,Italy,2027-01-22,2027-01-29,680,CAD,1,Condor
+2026-12-17,Dubrovnik,Croatia,2027-04-09,2027-04-15,1020,CAD,1,Condor and Croatia
+2026-12-17,Munich,Germany,2027-03-18,2027-03-25,720,CAD,1,Condor
+2026-12-17,Stockholm,Sweden,2027-04-11,2027-04-18,805,CAD,1,"Air France, Scandinavian Airlines, and Virgin Atlantic"
+2026-12-17,Porto,Portugal,2027-01-29,2027-02-06,819,CAD,0,Air Transat
+2026-12-17,Zürich,Switzerland,2027-03-18,2027-03-25,680,CAD,1,Condor
+2026-12-17,Mykonos,Greece,2027-05-30,2027-06-05,1163,CAD,1,British Airways and Iberia
+2026-12-17,Naples,Italy,2027-01-23,2027-01-29,732,CAD,1,"Air France, Transavia, and KLM"
+2026-12-17,Manchester,United Kingdom,2027-04-04,2027-04-10,846,CAD,1,Icelandair
+2026-12-17,Glasgow,United Kingdom,2027-01-16,2027-01-24,769,CAD,0,Air Transat
+2026-12-17,Bordeaux,France,2027-05-02,2027-05-08,986,CAD,1,Porter Airlines and Air Transat
+2026-12-17,València,Spain,2027-01-29,2027-02-06,707,CAD,1,Porter Airlines and Air Transat
+2026-12-17,Kraków,Poland,2027-04-08,2027-04-14,850,CAD,1,Scandinavian Airlines
+2026-12-17,Oslo,Norway,2027-04-05,2027-04-12,749,CAD,1,Icelandair
+2026-12-17,Nice,France,2027-04-05,2027-04-12,910,CAD,1,Tap Air Portugal
+2026-12-17,Hamburg,Germany,2027-02-05,2027-02-12,710,CAD,1,Condor
+2026-12-17,Salzburg,Austria,2027-02-26,2027-03-04,1079,CAD,4,Air Canada and Austrian
+2026-12-17,Helsinki,Finland,2027-04-08,2027-04-17,897,CAD,1,Icelandair
+2026-12-17,Belfast,United Kingdom,2027-01-24,2027-01-30,1181,CAD,1,British Airways
+2026-12-17,Granada,Spain,2027-02-19,2027-02-27,1032,CAD,2,Aer Lingus and Iberia
+2026-12-17,Moscow,Russia,2027-03-29,2027-04-06,1435,CAD,2,Royal Jordanian
+2026-12-17,Saint Petersburg,Russia,2027-01-18,2027-01-24,1691,CAD,1,Royal Air Maroc
+2026-12-17,Paphos,Cyprus,2027-05-06,2027-05-12,1154,CAD,2,British Airways and Aer Lingus
+2026-12-17,Tromsø Municipality,Norway,2027-02-01,2027-02-07,794,CAD,1,"Air France, Transavia, and KLM"
+2026-12-17,Akureyri,Iceland,2027-02-05,2027-02-12,929,CAD,1,Icelandair
+2026-12-17,Terceira Island,Portugal,2027-03-21,2027-03-29,840,CAD,1,Azores Airlines and Azores Airlines
+2026-12-17,Kazan,Russia,2027-01-24,2027-01-31,1864,CAD,1,Turkish Airlines
+2026-12-17,Pico Island,Portugal,2027-03-19,2027-03-28,857,CAD,1,Azores Airlines and Azores Airlines
+2026-12-17,Longyearbyen,Svalbard & Jan Mayen,2027-04-25,2027-05-03,930,CAD,2,Scandinavian Airlines
+2026-12-17,Flores Island,Portugal,2027-01-21,2027-01-27,875,CAD,2,Azores Airlines and Azores Airlines
+2026-12-17,Egilsstaðir,Iceland,2027-02-05,2027-02-11,964,CAD,1,Icelandair
+2026-12-17,Cape Town,South Africa,2027-01-28,2027-02-03,1553,CAD,2,Ethiopian
+2026-12-17,Mauritius Island,Mauritius,2027-01-22,2027-01-31,1750,CAD,3,"Air Canada, SWISS, Austrian, and Edelweiss Air"
+2026-12-17,Madeira,Portugal,2027-04-03,2027-04-11,865,CAD,1,Iberia
+2026-12-17,Johannesburg,South Africa,2027-01-14,2027-01-21,1331,CAD,2,Air Canada and United
+2026-12-17,Mount Kilimanjaro,Tanzania,2027-02-22,2027-02-28,1563,CAD,2,Air Canada and Kenya Airways
+2026-12-17,Lanzarote,Spain,2027-02-27,2027-03-07,970,CAD,2,KLM and Air Europa
+2026-12-17,Nairobi,Kenya,2027-01-16,2027-01-25,1458,CAD,3,Air Canada and Brussels Airlines
+2026-12-17,Fes,Morocco,2027-02-05,2027-02-12,1151,CAD,1,Royal Air Maroc
+2026-12-17,Casablanca,Morocco,2027-01-17,2027-01-25,786,CAD,1,Tap Air Portugal
+2026-12-17,Fuerteventura,Spain,2027-02-15,2027-02-23,1044,CAD,2,"Air Canada, SWISS, United, and Edelweiss Air"
+2026-12-17,Durban,South Africa,2027-01-15,2027-01-21,1473,CAD,2,Airlink and KLM
+2026-12-17,Luxor,Egypt,2027-02-04,2027-02-11,1714,CAD,1,EgyptAir
+2026-12-17,Sharm El-Sheikh,Egypt,2027-02-04,2027-02-12,1423,CAD,2,"Air Canada, SWISS, and Edelweiss Air"
+2026-12-17,Hurghada,Egypt,2027-01-17,2027-01-24,1400,CAD,2,"Air Canada, SWISS, United, and Edelweiss Air"
+2026-12-17,Rabat,Morocco,2027-04-12,2027-04-18,1048,CAD,1,"Air France, Transavia, and KLM"
+2026-12-17,Tangier,Morocco,2027-03-29,2027-04-04,1017,CAD,1,Iberia
+2026-12-17,Aswan,Egypt,2026-12-24,2026-12-30,4398,CAD,2,Air Canada and EgyptAir
+2026-12-17,Zanzibar,Tanzania,2027-05-31,2027-06-07,1921,CAD,1,Etihad
+2026-12-17,Agadir,Morocco,2027-01-15,2027-01-23,1165,CAD,1,Royal Air Maroc
+2026-12-17,Lagos,Nigeria,2027-01-24,2027-02-02,1421,CAD,1,Royal Air Maroc
+2026-12-17,Addis Ababa,Ethiopia,2027-01-31,2027-02-09,1535,CAD,1,Saudia
+2026-12-17,Dar es Salaam,Tanzania,2027-01-16,2027-01-25,1529,CAD,2,Air Canada and Kenya Airways
+2026-12-17,Mombasa,Kenya,2027-04-16,2027-04-22,1591,CAD,2,"Air Canada, Delta, Jambojet Limited, and Kenya Airways"
+2026-12-17,Accra,Ghana,2027-01-14,2027-01-21,1557,CAD,2,Air Canada and United
+2026-12-17,Tunis,Tunisia,2027-01-24,2027-02-02,1102,CAD,1,Air Canada and Lufthansa
+2026-12-17,Windhoek,Namibia,2027-01-17,2027-01-24,1725,CAD,2,"Discover Airlines, Air Canada, Lufthansa, and South African"
+2026-12-17,Mahé,Seychelles,2027-04-04,2027-04-13,1942,CAD,2,KLM and Kenya Airways
+2026-12-17,Kigali,Rwanda,2027-01-17,2027-01-25,1486,CAD,2,Delta and Kenya Airways
+2026-12-17,Arusha,Tanzania,2027-03-14,2027-03-22,2020,CAD,5,"Porter Airlines, PrecisionAir, and Qatar Airways"
+2026-12-17,Dakar,Senegal,2027-02-26,2027-03-04,1447,CAD,1,Royal Air Maroc
+2026-12-17,Algiers,Algeria,2027-04-11,2027-04-20,1074,CAD,2,Iberia and Vueling
+2026-12-17,Lalibela,Ethiopia,2026-12-24,2026-12-30,3074,CAD,3,"Air Canada, Ethiopian, and Austrian"
+2026-12-17,Antananarivo,Madagascar,2027-03-28,2027-04-03,1785,CAD,2,Air Canada and Kenya Airways
+2026-12-17,Abuja,Nigeria,2027-04-30,2027-05-07,1418,CAD,1,Royal Air Maroc
+2026-12-17,Luanda,Angola,2026-12-24,2026-12-30,2115,CAD,1,Tap Air Portugal
+2026-12-17,Abidjan,Côte d’Ivoire,2027-03-04,2027-03-10,1448,CAD,1,Air France
+2026-12-17,Sal,Cape Verde,2027-01-17,2027-01-24,1597,CAD,1,Tap Air Portugal
+2026-12-17,Entebbe,Uganda,2027-01-17,2027-01-24,1486,CAD,2,Delta and Kenya Airways
+2026-12-17,Nosy Be,Madagascar,2027-02-11,2027-02-18,2728,CAD,3,"Air Canada, Ethiopian, and Lufthansa"
+2026-12-17,Praia,Cape Verde,2027-01-03,2027-01-11,1186,CAD,1,Azores Airlines
+2026-12-17,Banjul,Gambia,2027-02-12,2027-02-19,1478,CAD,1,Royal Air Maroc
+2026-12-17,Lilongwe,Malawi,2027-01-28,2027-02-03,2019,CAD,3,"Air France, KLM, and Kenya Airways"
+2026-12-17,Bamako,Mali,2027-01-29,2027-02-04,1703,CAD,1,Royal Air Maroc
+2026-12-17,Ouagadougou,Burkina Faso,2027-02-26,2027-03-05,1428,CAD,1,Royal Air Maroc
+2026-12-17,Yaoundé,Cameroon,2027-01-31,2027-02-08,1449,CAD,1,Royal Air Maroc
+2026-12-17,Rodrigues,Mauritius,2027-02-11,2027-02-17,2858,CAD,3,"Air Canada, Emirates, and Air Mauritius"
+2026-12-17,Freetown,Sierra Leone,2027-02-19,2027-02-26,2197,CAD,2,Royal Air Maroc and British Airways
+2026-12-17,Brazzaville,Congo - Brazzaville,2027-02-11,2027-02-17,1974,CAD,3,Ethiopian
+2026-12-17,Conakry,Guinea,2027-03-04,2027-03-10,1417,CAD,2,Air Canada and Brussels Airlines
+2026-12-17,Bujumbura,Burundi,2027-02-04,2027-02-10,1776,CAD,2,Air Canada and Kenya Airways
+2026-12-17,N'Djamena,Chad,2027-02-12,2027-02-21,1637,CAD,1,Royal Air Maroc
+2026-12-17,Benghazi,Libya,2027-01-28,2027-02-03,1626,CAD,1,Turkish Airlines
+2026-12-17,Niamey,Niger,2027-02-05,2027-02-12,1464,CAD,1,Royal Air Maroc
