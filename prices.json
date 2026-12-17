@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-17T03:30+00:00",
+ "updated": "2026-12-17T03:52+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
  "ground_from": "2027-01-12",
+ "areas_checked": {
+  "United States": "2026-12-17",
+  "Caribbean": "2026-12-17"
+ },
  "ground": {
   "checked": "2026-12-16",
   "nights": 2,
@@ -96,36 +100,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Miami",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-28",
-   "ret": "2027-02-04",
-   "price": 194,
-   "usual": 281,
-   "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Fort Lauderdale",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-16",
-   "ret": "2027-02-25",
-   "price": 206,
-   "usual": null,
-   "stops": 0,
-   "minutes": 195,
-   "airline": "Flair Airlines",
-   "url": "https://kiwi.com/u/drk4xsc7km",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "Orlando",
    "country": "United States",
    "region": "United States",
@@ -141,19 +115,32 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Tampa",
+   "place": "Miami",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-03-02",
-   "ret": "2027-03-08",
-   "price": 237,
+   "dep": "2027-02-22",
+   "ret": "2027-03-03",
+   "price": 229,
    "usual": null,
    "stops": 0,
-   "minutes": 180,
-   "airline": "Porter Airlines",
-   "url": "https://kiwi.com/u/khhkx25hgc",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
+   "minutes": 195,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Fort Lauderdale",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-22",
+   "ret": "2027-03-03",
+   "price": 229,
+   "usual": null,
+   "stops": 0,
+   "minutes": 195,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Regina",
@@ -231,6 +218,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Tampa",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-22",
+   "ret": "2027-01-29",
+   "price": 281,
+   "usual": null,
+   "stops": 0,
+   "minutes": 190,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Calgary",
    "country": "Canada",
    "region": "Canada",
@@ -244,6 +245,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Saint John",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-04-19",
+   "ret": "2027-04-26",
+   "price": 297,
+   "usual": 439,
+   "stops": 0,
+   "minutes": 115,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Abbotsford",
@@ -291,21 +306,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Saint John",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-05-24",
-   "ret": "2027-05-31",
-   "price": 307,
-   "usual": null,
-   "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "Vancouver",
    "country": "Canada",
    "region": "Canada",
@@ -318,21 +318,6 @@
    "airline": null,
    "url": null,
    "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Boston",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-14",
-   "ret": "2027-01-19",
-   "price": 317,
-   "usual": null,
-   "stops": 0,
-   "minutes": 110,
-   "airline": "Porter Airlines",
-   "url": "https://kiwi.com/u/6b3rzg8xb9",
-   "src": "Kiwi.com",
    "checked": "2026-12-16"
   },
   {
@@ -351,34 +336,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Washington, D.C.",
+   "place": "Boston",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-12",
-   "ret": "2027-01-19",
-   "price": 327,
+   "dep": "2027-01-07",
+   "ret": "2027-01-14",
+   "price": 329,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 0,
+   "minutes": 102,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Nashville",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-15",
-   "ret": "2027-01-22",
-   "price": 334,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Charlottetown",
@@ -396,6 +365,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Nashville",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-07",
+   "ret": "2027-01-13",
+   "price": 338,
+   "usual": null,
+   "stops": 0,
+   "minutes": 138,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Ottawa",
    "country": "Canada",
    "region": "Canada",
@@ -411,79 +394,88 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Chicago",
+   "place": "Washington, D.C.",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-12",
-   "ret": "2027-01-19",
-   "price": 338,
+   "dep": "2027-01-07",
+   "ret": "2027-01-16",
+   "price": 339,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 0,
+   "minutes": 90,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Austin",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-09",
+   "dep": "2027-01-08",
    "ret": "2027-01-16",
    "price": 339,
    "usual": 491,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 240,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Baltimore",
    "country": "United States",
    "region": "United States",
    "dep": "2027-01-07",
-   "ret": "2027-01-13",
+   "ret": "2027-01-16",
    "price": 339,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 90,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Montego Bay",
    "country": "Jamaica",
    "region": "Caribbean",
-   "dep": "2027-02-23",
-   "ret": "2027-03-02",
+   "dep": "2027-02-25",
+   "ret": "2027-03-03",
    "price": 341,
-   "usual": 498,
+   "usual": 493,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 260,
+   "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Chicago",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-07",
+   "ret": "2027-01-16",
+   "price": 346,
+   "usual": null,
+   "stops": 0,
+   "minutes": 123,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "New York",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-09",
-   "ret": "2027-01-16",
-   "price": 347,
+   "dep": "2027-01-08",
+   "ret": "2027-01-15",
+   "price": 354,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 0,
+   "minutes": 98,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Sault Ste. Marie",
@@ -497,21 +489,6 @@
    "minutes": 85,
    "airline": "Porter Airlines",
    "url": "https://kiwi.com/u/27rur87ufz",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Phoenix",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-03",
-   "ret": "2027-02-10",
-   "price": 357,
-   "usual": null,
-   "stops": 0,
-   "minutes": 308,
-   "airline": "Porter Airlines",
-   "url": "https://kiwi.com/u/s5wvw7f962",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
   },
@@ -554,26 +531,24 @@
    "price": 371,
    "usual": null,
    "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 579,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "San Francisco",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-15",
-   "ret": "2027-01-22",
+   "dep": "2027-01-24",
+   "ret": "2027-01-31",
    "price": 375,
-   "usual": 492,
+   "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 555,
+   "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Timmins",
@@ -603,21 +578,6 @@
    "airline": null,
    "url": null,
    "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Las Vegas",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-15",
-   "ret": "2027-01-20",
-   "price": 390,
-   "usual": null,
-   "stops": 0,
-   "minutes": 312,
-   "airline": "Porter Airlines",
-   "url": "https://kiwi.com/u/3ybjt9p86s",
-   "src": "Kiwi.com",
    "checked": "2026-12-16"
   },
   {
@@ -659,11 +619,10 @@
    "price": 402,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 235,
+   "airline": "BermudAir",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Puerto Plata",
@@ -674,11 +633,10 @@
    "price": 403,
    "usual": 546,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 260,
+   "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Liberia",
@@ -704,11 +662,10 @@
    "price": 407,
    "usual": 583,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 265,
+   "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Windsor",
@@ -726,34 +683,46 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Seattle",
+   "place": "Phoenix",
    "country": "United States",
    "region": "United States",
    "dep": "2027-01-08",
    "ret": "2027-01-15",
    "price": 415,
    "usual": null,
-   "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 0,
+   "minutes": 302,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Las Vegas",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-07",
+   "ret": "2027-01-15",
+   "price": 415,
+   "usual": null,
+   "stops": 1,
+   "minutes": 570,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Palm Springs",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-09",
-   "ret": "2027-01-15",
+   "dep": "2027-01-10",
+   "ret": "2027-01-16",
    "price": 415,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 585,
+   "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "London, Ontario",
@@ -789,31 +758,29 @@
    "place": "Los Angeles",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-11",
-   "ret": "2027-01-18",
-   "price": 429,
+   "dep": "2027-01-07",
+   "ret": "2027-01-13",
+   "price": 432,
    "usual": null,
-   "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 0,
+   "minutes": 334,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Aruba",
    "country": "Aruba",
    "region": "Caribbean",
-   "dep": "2027-01-19",
-   "ret": "2027-01-26",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
    "price": 434,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 600,
+   "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Puerto Vallarta",
@@ -852,13 +819,26 @@
    "dep": "2027-03-06",
    "ret": "2027-03-15",
    "price": 448,
-   "usual": null,
+   "usual": 697,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 320,
+   "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Myrtle Beach",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-07",
+   "ret": "2027-01-15",
+   "price": 450,
+   "usual": null,
+   "stops": 1,
+   "minutes": 267,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Victoria",
@@ -879,61 +859,71 @@
    "place": "San Juan",
    "country": "Puerto Rico",
    "region": "Caribbean",
-   "dep": "2027-03-03",
-   "ret": "2027-03-09",
-   "price": 460,
+   "dep": "2027-04-25",
+   "ret": "2027-05-04",
+   "price": 466,
    "usual": null,
    "stops": 1,
-   "minutes": 453,
-   "airline": "Arajet",
-   "url": "https://kiwi.com/u/9h5rgfqk9c",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
+   "minutes": 520,
+   "airline": "Arajet and United",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Grand Cayman",
    "country": "Cayman Islands",
    "region": "Caribbean",
-   "dep": "2027-01-06",
+   "dep": "2027-01-07",
    "ret": "2027-01-13",
    "price": 467,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 420,
+   "airline": "United",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Curaçao",
    "country": "Curaçao",
    "region": "Caribbean",
-   "dep": "2027-01-25",
-   "ret": "2027-02-01",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
    "price": 471,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 590,
+   "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "San Antonio",
    "country": "United States",
    "region": "United States",
    "dep": "2027-01-07",
-   "ret": "2027-01-13",
+   "ret": "2027-01-16",
    "price": 473,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 377,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Seattle",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 474,
+   "usual": null,
+   "stops": 1,
+   "minutes": 550,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Comox",
@@ -959,11 +949,10 @@
    "price": 476,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 285,
+   "airline": "Air Transat",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Yellowknife",
@@ -981,64 +970,32 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Charlotte",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-05",
-   "ret": "2027-01-12",
-   "price": 480,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "Nassau",
    "country": "Bahamas",
    "region": "Caribbean",
-   "dep": "2027-04-01",
-   "ret": "2027-04-08",
+   "dep": "2027-04-08",
+   "ret": "2027-04-14",
    "price": 482,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 376,
+   "airline": "United",
    "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "San Diego",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-17",
-   "ret": "2027-01-24",
-   "price": 491,
-   "usual": null,
-   "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Minneapolis",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-06-10",
-   "ret": "2027-06-17",
+   "dep": "2027-03-04",
+   "ret": "2027-03-12",
    "price": 493,
-   "usual": 615,
+   "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 129,
+   "airline": "Sun Country Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Penticton",
@@ -1139,26 +1096,24 @@
    "price": 515,
    "usual": null,
    "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 757,
+   "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
-   "place": "Philadelphia",
+   "place": "San Diego",
    "country": "United States",
    "region": "United States",
-   "dep": "2026-12-30",
-   "ret": "2027-01-06",
-   "price": 522,
-   "usual": 666,
-   "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "dep": "2027-05-03",
+   "ret": "2027-05-10",
+   "price": 518,
+   "usual": null,
+   "stops": 1,
+   "minutes": 610,
+   "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "San José",
@@ -1224,16 +1179,15 @@
    "place": "Houston",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-07",
-   "ret": "2027-01-14",
-   "price": 538,
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "price": 541,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 0,
+   "minutes": 233,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Fort St. John",
@@ -1251,34 +1205,46 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Charlotte",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-17",
+   "ret": "2027-01-26",
+   "price": 547,
+   "usual": null,
+   "stops": 1,
+   "minutes": 142,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Honolulu",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-10",
+   "ret": "2027-01-16",
+   "price": 547,
+   "usual": null,
+   "stops": 0,
+   "minutes": 603,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Rio Hato",
    "country": "Panama",
    "region": "Central America",
    "dep": "2027-04-29",
    "ret": "2027-05-06",
    "price": 555,
-   "usual": null,
+   "usual": 880,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 350,
+   "airline": "Air Transat",
    "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Honolulu",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-11",
-   "ret": "2027-01-18",
-   "price": 557,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Bogotá",
@@ -1341,22 +1307,7 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Kingston",
-   "country": "Jamaica",
-   "region": "Caribbean",
-   "dep": "2027-02-18",
-   "ret": "2027-02-25",
-   "price": 566,
-   "usual": null,
-   "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Samaná",
+   "place": "Samana",
    "country": "Dominican Republic",
    "region": "Caribbean",
    "dep": "2027-01-10",
@@ -1364,11 +1315,10 @@
    "price": 572,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 250,
+   "airline": "Air Transat",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Bridgetown",
@@ -1379,41 +1329,52 @@
    "price": 576,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 485,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Port of Spain",
    "country": "Trinidad & Tobago",
    "region": "Caribbean",
-   "dep": "2027-01-15",
+   "dep": "2027-01-14",
    "ret": "2027-01-22",
    "price": 579,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 340,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
-   "place": "Dallas",
+   "place": "Philadelphia",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-12",
-   "ret": "2027-01-19",
-   "price": 583,
+   "dep": "2026-12-31",
+   "ret": "2027-01-09",
+   "price": 581,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 0,
+   "minutes": 112,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Kingston",
+   "country": "Jamaica",
+   "region": "Caribbean",
+   "dep": "2027-01-31",
+   "ret": "2027-02-07",
+   "price": 581,
+   "usual": null,
+   "stops": 0,
+   "minutes": 265,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Medellín",
@@ -1434,16 +1395,15 @@
    "place": "Fort-de-France",
    "country": "Martinique",
    "region": "Caribbean",
-   "dep": "2027-01-16",
-   "ret": "2027-01-23",
+   "dep": "2027-01-09",
+   "ret": "2027-01-16",
    "price": 584,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 300,
+   "airline": "Air Transat",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Sydney, Nova Scotia",
@@ -1464,31 +1424,43 @@
    "place": "Lisbon",
    "country": "Portugal",
    "region": "Europe",
-   "dep": "2027-04-14",
-   "ret": "2027-04-21",
+   "dep": "2027-04-19",
+   "ret": "2027-04-26",
    "price": 585,
-   "usual": 824,
+   "usual": 840,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 440,
+   "airline": "Tap Air Portugal",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Long Beach",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-03-08",
+   "ret": "2027-03-16",
+   "price": 587,
+   "usual": 2020,
+   "stops": 2,
+   "minutes": 749,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Denver",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-09",
-   "ret": "2027-01-16",
-   "price": 588,
+   "dep": "2027-01-07",
+   "ret": "2027-01-15",
+   "price": 591,
    "usual": null,
-   "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 0,
+   "minutes": 235,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Detroit",
@@ -1499,11 +1471,24 @@
    "price": 591,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 1002,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Anchorage",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-09",
+   "ret": "2027-01-16",
+   "price": 595,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1025,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "St. Louis",
@@ -1514,41 +1499,24 @@
    "price": 600,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 136,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Atlanta",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-06",
-   "ret": "2027-01-13",
-   "price": 606,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Anguilla",
    "country": "Anguilla",
    "region": "Caribbean",
-   "dep": "2027-01-16",
-   "ret": "2027-01-23",
+   "dep": "2027-01-09",
+   "ret": "2027-01-16",
    "price": 607,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 385,
+   "airline": "BermudAir",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Mérida",
@@ -1671,6 +1639,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Atlanta",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-15",
+   "ret": "2027-01-23",
+   "price": 625,
+   "usual": null,
+   "stops": 0,
+   "minutes": 151,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Paris",
    "country": "France",
    "region": "Europe",
@@ -1709,11 +1691,10 @@
    "price": 632,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 465,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Kailua-Kona",
@@ -1731,21 +1712,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "New Orleans",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-12",
-   "ret": "2027-01-19",
-   "price": 638,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "La Romana",
    "country": "Dominican Republic",
    "region": "Caribbean",
@@ -1754,11 +1720,10 @@
    "price": 640,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 440,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Madrid",
@@ -1829,11 +1794,10 @@
    "price": 651,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 335,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Flores",
@@ -1885,30 +1849,28 @@
    "country": "United States",
    "region": "United States",
    "dep": "2027-01-07",
-   "ret": "2027-01-13",
+   "ret": "2027-01-14",
    "price": 664,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 2,
+   "minutes": 259,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Saint Croix",
    "country": "U.S. Virgin Islands",
    "region": "Caribbean",
-   "dep": "2027-01-30",
-   "ret": "2027-02-06",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
    "price": 664,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 2,
+   "minutes": 847,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "San Pedro Sula",
@@ -1926,6 +1888,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Dallas",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-09",
+   "ret": "2027-01-16",
+   "price": 674,
+   "usual": null,
+   "stops": 0,
+   "minutes": 225,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Saint Thomas",
    "country": "U.S. Virgin Islands",
    "region": "Caribbean",
@@ -1934,11 +1910,10 @@
    "price": 674,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 472,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Managua",
@@ -1954,6 +1929,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Savannah",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
+   "price": 675,
+   "usual": null,
+   "stops": 1,
+   "minutes": 285,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Prince Rupert",
@@ -2022,28 +2011,12 @@
    "dep": "2027-01-16",
    "ret": "2027-01-22",
    "price": 686,
-   "usual": null,
+   "usual": 1000,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 528,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Savannah",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-09",
-   "ret": "2027-01-17",
-   "price": 692,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Santiago",
@@ -2076,6 +2049,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Antigua",
+   "country": "Antigua & Barbuda",
+   "region": "Caribbean",
+   "dep": "2027-01-14",
+   "ret": "2027-01-22",
+   "price": 697,
+   "usual": null,
+   "stops": 0,
+   "minutes": 295,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Vienna",
    "country": "Austria",
    "region": "Europe",
@@ -2084,21 +2071,6 @@
    "price": 700,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Antigua",
-   "country": "Antigua & Barbuda",
-   "region": "Caribbean",
-   "dep": "2027-01-15",
-   "ret": "2027-01-22",
-   "price": 705,
-   "usual": null,
-   "stops": 0,
    "minutes": null,
    "airline": null,
    "url": null,
@@ -2157,21 +2129,6 @@
    "dep": "2027-04-11",
    "ret": "2027-04-18",
    "price": 712,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Charleston",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-18",
-   "ret": "2027-01-24",
-   "price": 719,
    "usual": null,
    "stops": 1,
    "minutes": null,
@@ -2264,11 +2221,10 @@
    "price": 732,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 800,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Naples",
@@ -2346,6 +2302,34 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Catania",
+   "country": "Italy",
+   "region": "Europe",
+   "dep": "2027-03-08",
+   "ret": "2027-03-17",
+   "price": 735,
+   "usual": 1231,
+   "stops": 1,
+   "minutes": 880,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Saint Kitts",
+   "country": "St. Kitts & Nevis",
+   "region": "Caribbean",
+   "dep": "2027-04-03",
+   "ret": "2027-04-10",
+   "price": 735,
+   "usual": null,
+   "stops": 0,
+   "minutes": 290,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Florence",
    "country": "Italy",
    "region": "Europe",
@@ -2359,6 +2343,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Pisa",
+   "country": "Italy",
+   "region": "Europe",
+   "dep": "2027-04-04",
+   "ret": "2027-04-13",
+   "price": 737,
+   "usual": 1072,
+   "stops": 1,
+   "minutes": 640,
+   "airline": "KLM",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Rome",
@@ -2534,11 +2532,10 @@
    "price": 761,
    "usual": null,
    "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 428,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Glasgow",
@@ -2554,6 +2551,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Pointe-à-Pitre",
+   "country": "Guadeloupe",
+   "region": "Caribbean",
+   "dep": "2027-04-05",
+   "ret": "2027-04-14",
+   "price": 761,
+   "usual": null,
+   "stops": 1,
+   "minutes": 430,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Rio de Janeiro",
@@ -2586,19 +2597,32 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Dominica",
-   "country": "Dominica",
-   "region": "Caribbean",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 770,
-   "usual": null,
+   "place": "Brindisi",
+   "country": "Italy",
+   "region": "Europe",
+   "dep": "2027-01-28",
+   "ret": "2027-02-05",
+   "price": 769,
+   "usual": 1144,
    "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 1190,
+   "airline": "KLM",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Cagliari",
+   "country": "Italy",
+   "region": "Europe",
+   "dep": "2027-03-29",
+   "ret": "2027-04-06",
+   "price": 773,
+   "usual": 1848,
+   "stops": 2,
+   "minutes": 750,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "San Luis Potosí",
@@ -2691,6 +2715,34 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Marrakesh",
+   "country": "Morocco",
+   "region": "Africa",
+   "dep": "2027-04-12",
+   "ret": "2027-04-19",
+   "price": 794,
+   "usual": 1128,
+   "stops": 1,
+   "minutes": 805,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Lyon",
+   "country": "France",
+   "region": "Europe",
+   "dep": "2027-04-18",
+   "ret": "2027-04-25",
+   "price": 794,
+   "usual": 1220,
+   "stops": 1,
+   "minutes": 740,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Barcelona",
    "country": "Spain",
    "region": "Europe",
@@ -2721,6 +2773,48 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Kauai",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-07",
+   "ret": "2027-01-13",
+   "price": 805,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1151,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Palma",
+   "country": "Spain",
+   "region": "Europe",
+   "dep": "2027-05-03",
+   "ret": "2027-05-10",
+   "price": 808,
+   "usual": 1279,
+   "stops": 1,
+   "minutes": 695,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Eivissa",
+   "country": "Spain",
+   "region": "Europe",
+   "dep": "2027-03-29",
+   "ret": "2027-04-05",
+   "price": 810,
+   "usual": 1323,
+   "stops": 1,
+   "minutes": 660,
+   "airline": "KLM",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Porto",
    "country": "Portugal",
    "region": "Europe",
@@ -2736,6 +2830,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Charleston",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 814,
+   "usual": null,
+   "stops": 1,
+   "minutes": 474,
+   "airline": "Air Canada and United",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Tobago",
    "country": "Trinidad & Tobago",
    "region": "Caribbean",
@@ -2744,11 +2852,10 @@
    "price": 820,
    "usual": null,
    "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 335,
+   "airline": "Caribbean Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "São Paulo",
@@ -2796,6 +2903,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "New Orleans",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-17",
+   "ret": "2027-01-24",
+   "price": 832,
+   "usual": null,
+   "stops": 1,
+   "minutes": 315,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Panama City",
    "country": "Panama",
    "region": "Central America",
@@ -2829,31 +2950,29 @@
    "place": "Key West",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-09",
-   "ret": "2027-01-16",
+   "dep": "2027-02-06",
+   "ret": "2027-02-13",
    "price": 835,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 362,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Lanzarote",
    "country": "Spain",
    "region": "Europe",
-   "dep": "2027-01-23",
-   "ret": "2027-01-31",
-   "price": 846,
-   "usual": null,
+   "dep": "2027-02-27",
+   "ret": "2027-03-07",
+   "price": 845,
+   "usual": 1228,
    "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 1060,
+   "airline": "KLM",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Kraków",
@@ -2886,6 +3005,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Governor's Harbour",
+   "country": "Bahamas",
+   "region": "Caribbean",
+   "dep": "2027-02-20",
+   "ret": "2027-02-26",
+   "price": 864,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1146,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Morelia",
    "country": "Mexico",
    "region": "Mexico",
@@ -2907,13 +3040,12 @@
    "dep": "2027-05-03",
    "ret": "2027-05-11",
    "price": 867,
-   "usual": null,
+   "usual": 1240,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 890,
+   "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Loreto",
@@ -2946,6 +3078,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Dominica",
+   "country": "Dominica",
+   "region": "Caribbean",
+   "dep": "2027-03-29",
+   "ret": "2027-04-05",
+   "price": 872,
+   "usual": null,
+   "stops": 2,
+   "minutes": 2419,
+   "airline": "American and United",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Santa Fe",
    "country": "United States",
    "region": "United States",
@@ -2954,11 +3100,10 @@
    "price": 872,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 466,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Tepic",
@@ -2974,6 +3119,20 @@
    "url": "https://kiwi.com/u/zwqwuvkcgn",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Santiago de Compostela",
+   "country": "Spain",
+   "region": "Europe",
+   "dep": "2027-03-29",
+   "ret": "2027-04-05",
+   "price": 893,
+   "usual": 1754,
+   "stops": 1,
+   "minutes": 830,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Valdosta",
@@ -3006,6 +3165,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Marsh Harbour",
+   "country": "Bahamas",
+   "region": "Caribbean",
+   "dep": "2027-01-17",
+   "ret": "2027-01-26",
+   "price": 900,
+   "usual": null,
+   "stops": 1,
+   "minutes": 430,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Nice",
    "country": "France",
    "region": "Europe",
@@ -3029,26 +3202,24 @@
    "price": 918,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 518,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Santiago de los Caballeros",
    "country": "Dominican Republic",
    "region": "Caribbean",
    "dep": "2027-01-14",
-   "ret": "2027-01-22",
+   "ret": "2027-01-20",
    "price": 929,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 2,
+   "minutes": 488,
+   "airline": "United",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Acapulco",
@@ -3102,13 +3273,12 @@
    "dep": "2027-04-26",
    "ret": "2027-05-04",
    "price": 941,
-   "usual": null,
+   "usual": 1356,
    "stops": 1,
-   "minutes": null,
+   "minutes": 685,
    "airline": null,
-   "url": null,
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Montevideo",
@@ -3129,16 +3299,15 @@
    "place": "Freeport",
    "country": "Bahamas",
    "region": "Caribbean",
-   "dep": "2027-02-18",
-   "ret": "2027-02-25",
+   "dep": "2027-02-06",
+   "ret": "2027-02-12",
    "price": 955,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 2,
+   "minutes": 587,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Bucaramanga",
@@ -3214,6 +3383,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Saba",
+   "country": "Caribbean Netherlands",
+   "region": "Caribbean",
+   "dep": "2027-02-06",
+   "ret": "2027-02-12",
+   "price": 978,
+   "usual": null,
+   "stops": 2,
+   "minutes": 2166,
+   "airline": "United and Winair",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Tenerife",
@@ -3299,11 +3482,10 @@
    "price": 995,
    "usual": null,
    "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 1036,
+   "airline": "Cape Air and United",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Vilnius",
@@ -3321,6 +3503,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Sarajevo",
+   "country": "Bosnia & Herzegovina",
+   "region": "Europe",
+   "dep": "2027-01-17",
+   "ret": "2027-01-25",
+   "price": 998,
+   "usual": 1472,
+   "stops": 2,
+   "minutes": 865,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Buenos Aires",
    "country": "Argentina",
    "region": "South America",
@@ -3334,6 +3530,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Podgorica",
+   "country": "Montenegro",
+   "region": "Europe",
+   "dep": "2027-01-18",
+   "ret": "2027-01-26",
+   "price": 1009,
+   "usual": 1533,
+   "stops": 1,
+   "minutes": 825,
+   "airline": "Austrian",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "San Andrés",
@@ -3426,19 +3636,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Tortola",
-   "country": "British Virgin Islands",
+   "place": "Nevis",
+   "country": "St. Kitts & Nevis",
    "region": "Caribbean",
-   "dep": "2027-01-25",
-   "ret": "2027-02-02",
-   "price": 1027,
+   "dep": "2027-02-26",
+   "ret": "2027-03-04",
+   "price": 1023,
    "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "stops": 2,
+   "minutes": 1173,
+   "airline": "Cape Air, United, and Winair",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Tijuana",
@@ -3501,21 +3710,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Marrakesh",
-   "country": "Morocco",
-   "region": "Africa",
-   "dep": "2027-01-18",
-   "ret": "2027-01-27",
-   "price": 1041,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "Fuerteventura",
    "country": "Spain",
    "region": "Europe",
@@ -3529,6 +3723,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Fairbanks",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-03-04",
+   "ret": "2027-03-10",
+   "price": 1046,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1137,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Rabat",
@@ -3606,6 +3814,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Bonaire",
+   "country": "Caribbean Netherlands",
+   "region": "Caribbean",
+   "dep": "2027-03-28",
+   "ret": "2027-04-03",
+   "price": 1073,
+   "usual": null,
+   "stops": 2,
+   "minutes": 465,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Algiers",
    "country": "Algeria",
    "region": "Africa",
@@ -3634,6 +3856,34 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "San Salvador Island",
+   "country": "Bahamas",
+   "region": "Caribbean",
+   "dep": "2027-01-07",
+   "ret": "2027-01-13",
+   "price": 1076,
+   "usual": null,
+   "stops": 3,
+   "minutes": 1780,
+   "airline": "United and Bahamasair",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
+   "place": "Tortola",
+   "country": "British Virgin Islands",
+   "region": "Caribbean",
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "price": 1077,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1302,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Tbilisi",
@@ -3679,6 +3929,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Saint Lucia",
+   "country": "St. Lucia",
+   "region": "Caribbean",
+   "dep": "2027-01-18",
+   "ret": "2027-01-26",
+   "price": 1094,
+   "usual": null,
+   "stops": 2,
+   "minutes": 660,
+   "airline": "Caribbean Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Augusta, Georgia",
@@ -3814,6 +4078,20 @@
    "url": "https://kiwi.com/u/9syhshcps5",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Baku",
+   "country": "Azerbaijan",
+   "region": "Middle East",
+   "dep": "2027-02-06",
+   "ret": "2027-02-15",
+   "price": 1127,
+   "usual": 1615,
+   "stops": 2,
+   "minutes": 1210,
+   "airline": "Lufthansa",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Larnaca",
@@ -3981,6 +4259,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Cebu City",
+   "country": "Philippines",
+   "region": "Asia",
+   "dep": "2027-04-04",
+   "ret": "2027-04-11",
+   "price": 1170,
+   "usual": 1745,
+   "stops": 2,
+   "minutes": 2225,
+   "airline": null,
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Cluj-Napoca",
    "country": "Romania",
    "region": "Europe",
@@ -4017,13 +4309,12 @@
    "dep": "2027-05-06",
    "ret": "2027-05-13",
    "price": 1195,
-   "usual": null,
+   "usual": 1858,
    "stops": 2,
-   "minutes": null,
+   "minutes": 1720,
    "airline": null,
-   "url": null,
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Córdoba",
@@ -4101,6 +4392,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Knock",
+   "country": "Ireland",
+   "region": "Europe",
+   "dep": "2027-01-22",
+   "ret": "2027-01-28",
+   "price": 1231,
+   "usual": 2179,
+   "stops": 1,
+   "minutes": 805,
+   "airline": "Aer Lingus",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "İzmir",
    "country": "Türkiye",
    "region": "Middle East",
@@ -4174,6 +4479,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Porto Santo Island",
+   "country": "Portugal",
+   "region": "Europe",
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
+   "price": 1317,
+   "usual": 1922,
+   "stops": 2,
+   "minutes": 1040,
+   "airline": "Azores Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Tel Aviv",
@@ -4266,6 +4585,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Virgin Gorda",
+   "country": "British Virgin Islands",
+   "region": "Caribbean",
+   "dep": "2027-01-29",
+   "ret": "2027-02-04",
+   "price": 1346,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1573,
+   "airline": "Cape Air, American, Air Canada, Tradewind Aviation, and United",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Hanoi",
    "country": "Vietnam",
    "region": "Asia",
@@ -4326,6 +4659,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Nome",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-23",
+   "ret": "2027-01-29",
+   "price": 1380,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1675,
+   "airline": "Alaska",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Havana",
    "country": "Cuba",
    "region": "Caribbean",
@@ -4334,11 +4681,10 @@
    "price": 1381,
    "usual": null,
    "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 1739,
+   "airline": "Aeromexico",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Hurghada",
@@ -4504,6 +4850,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Juneau",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-14",
+   "ret": "2027-01-23",
+   "price": 1449,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1175,
+   "airline": "Alaska",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
   },
   {
    "place": "Mumbai",
@@ -4926,6 +5286,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Tivat",
+   "country": "Montenegro",
+   "region": "Europe",
+   "dep": "2027-03-28",
+   "ret": "2027-04-06",
+   "price": 1577,
+   "usual": 2620,
+   "stops": 1,
+   "minutes": 830,
+   "airline": "Turkish Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-17"
+  },
+  {
    "place": "Fernando de Noronha",
    "country": "Brazil",
    "region": "South America",
@@ -5312,21 +5686,6 @@
    "minutes": 1005,
    "airline": "Turkish Airlines",
    "url": "https://kiwi.com/u/qjw97r5u4f",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Baku",
-   "country": "Azerbaijan",
-   "region": "Middle East",
-   "dep": "2027-04-13",
-   "ret": "2027-04-20",
-   "price": 1738,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1200,
-   "airline": "LOT Polish Airlines",
-   "url": "https://kiwi.com/u/rgnmh8ur8g",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
   },
@@ -6117,13 +6476,12 @@
    "dep": "2027-05-02",
    "ret": "2027-05-11",
    "price": 2293,
-   "usual": null,
+   "usual": 3504,
    "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
+   "minutes": 1935,
+   "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   {
    "place": "Antananarivo",
@@ -6738,8 +7096,24 @@
    "night": 40.71,
    "taxes": true,
    "checked": "2026-12-16"
+  },
+  "reginacanada": {
+   "name": "Econo Lodge Regina - Prince of Wales",
+   "rating": 3.9,
+   "night": 80.57,
+   "taxes": true,
+   "checked": "2026-12-17"
+  },
+  "saskatooncanada": {
+   "name": "Midtown Inn",
+   "rating": 3.5,
+   "night": 62.14,
+   "taxes": true,
+   "checked": "2026-12-17"
   }
  },
- "notes": [],
- "areas_checked": {}
+ "notes": [
+  "weekend deals: Empty results for departure_id: \"/m/0h7h6\".",
+  "Canada: Empty results for departure_id: \"/m/0h7h6\" and arrival_area_id: \"/m/0d060g\"."
+ ]
 }

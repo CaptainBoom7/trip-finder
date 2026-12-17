@@ -1,0 +1,112 @@
+checked,place,country,depart,return,price,currency,stops,airline
+2026-12-17,Miami,United States,2027-02-22,2027-03-03,229,CAD,0,Flair Airlines
+2026-12-17,Fort Lauderdale,United States,2027-02-22,2027-03-03,229,CAD,0,Flair Airlines
+2026-12-17,Tampa,United States,2027-01-22,2027-01-29,281,CAD,0,WestJet
+2026-12-17,Saint John,Canada,2027-04-19,2027-04-26,297,CAD,0,Flair Airlines
+2026-12-17,Boston,United States,2027-01-07,2027-01-14,329,CAD,0,Air Canada
+2026-12-17,Nashville,United States,2027-01-07,2027-01-13,338,CAD,0,Air Canada
+2026-12-17,"Washington, D.C.",United States,2027-01-07,2027-01-16,339,CAD,0,Air Canada
+2026-12-17,Austin,United States,2027-01-08,2027-01-16,339,CAD,0,Air Canada
+2026-12-17,Baltimore,United States,2027-01-07,2027-01-16,339,CAD,0,Air Canada
+2026-12-17,Montego Bay,Jamaica,2027-02-25,2027-03-03,341,CAD,0,Flair Airlines
+2026-12-17,Chicago,United States,2027-01-07,2027-01-16,346,CAD,0,Air Canada
+2026-12-17,New York,United States,2027-01-08,2027-01-15,354,CAD,0,Air Canada
+2026-12-17,Portland,United States,2027-01-08,2027-01-14,371,CAD,2,Air Canada
+2026-12-17,San Francisco,United States,2027-01-24,2027-01-31,375,CAD,1,WestJet
+2026-12-17,Providenciales,Turks & Caicos Islands,2027-01-02,2027-01-09,402,CAD,0,BermudAir
+2026-12-17,Puerto Plata,Dominican Republic,2027-01-16,2027-01-23,403,CAD,0,Flair Airlines
+2026-12-17,Punta Cana,Dominican Republic,2027-05-15,2027-05-22,407,CAD,0,Flair Airlines
+2026-12-17,Phoenix,United States,2027-01-08,2027-01-15,415,CAD,0,Air Canada
+2026-12-17,Las Vegas,United States,2027-01-07,2027-01-15,415,CAD,1,WestJet
+2026-12-17,Palm Springs,United States,2027-01-10,2027-01-16,415,CAD,1,WestJet
+2026-12-17,Los Angeles,United States,2027-01-07,2027-01-13,432,CAD,0,Air Canada
+2026-12-17,Aruba,Aruba,2027-01-21,2027-01-27,434,CAD,1,Avianca
+2026-12-17,Mexico City,Mexico,2027-03-06,2027-03-15,448,CAD,0,Flair Airlines
+2026-12-17,Myrtle Beach,United States,2027-01-07,2027-01-15,450,CAD,1,American
+2026-12-17,San Juan,Puerto Rico,2027-04-25,2027-05-04,466,CAD,1,Arajet and United
+2026-12-17,Grand Cayman,Cayman Islands,2027-01-07,2027-01-13,467,CAD,1,United
+2026-12-17,Curaçao,Curaçao,2027-01-21,2027-01-27,471,CAD,1,Avianca
+2026-12-17,San Antonio,United States,2027-01-07,2027-01-16,473,CAD,1,American
+2026-12-17,Seattle,United States,2027-01-21,2027-01-27,474,CAD,1,WestJet
+2026-12-17,Sint Maarten,Sint Maarten,2027-01-09,2027-01-16,476,CAD,0,Air Transat
+2026-12-17,Nassau,Bahamas,2027-04-08,2027-04-14,482,CAD,1,United
+2026-12-17,Minneapolis,United States,2027-03-04,2027-03-12,493,CAD,0,Sun Country Airlines
+2026-12-17,Santa Barbara,United States,2027-01-07,2027-01-13,515,CAD,2,Delta
+2026-12-17,San Diego,United States,2027-05-03,2027-05-10,518,CAD,1,WestJet
+2026-12-17,Houston,United States,2027-01-14,2027-01-20,541,CAD,0,Air Canada
+2026-12-17,Charlotte,United States,2027-01-17,2027-01-26,547,CAD,1,American
+2026-12-17,Honolulu,United States,2027-01-10,2027-01-16,547,CAD,0,Air Canada
+2026-12-17,Rio Hato,Panama,2027-04-29,2027-05-06,555,CAD,0,Air Transat
+2026-12-17,Samana,Dominican Republic,2027-01-10,2027-01-17,572,CAD,0,Air Transat
+2026-12-17,Bridgetown,Barbados,2027-04-01,2027-04-08,576,CAD,1,Air Canada
+2026-12-17,Port of Spain,Trinidad & Tobago,2027-01-14,2027-01-22,579,CAD,0,Air Canada
+2026-12-17,Philadelphia,United States,2026-12-31,2027-01-09,581,CAD,0,American
+2026-12-17,Kingston,Jamaica,2027-01-31,2027-02-07,581,CAD,0,Flair Airlines
+2026-12-17,Fort-de-France,Martinique,2027-01-09,2027-01-16,584,CAD,0,Air Transat
+2026-12-17,Lisbon,Portugal,2027-04-19,2027-04-26,585,CAD,0,Tap Air Portugal
+2026-12-17,Long Beach,United States,2027-03-08,2027-03-16,587,CAD,2,Delta
+2026-12-17,Denver,United States,2027-01-07,2027-01-15,591,CAD,0,Air Canada
+2026-12-17,Detroit,United States,2027-01-23,2027-01-29,591,CAD,1,American
+2026-12-17,Anchorage,United States,2027-01-09,2027-01-16,595,CAD,2,Delta
+2026-12-17,St. Louis,United States,2027-01-15,2027-01-21,600,CAD,0,Air Canada
+2026-12-17,Anguilla,Anguilla,2027-01-09,2027-01-16,607,CAD,1,BermudAir
+2026-12-17,Atlanta,United States,2027-01-15,2027-01-23,625,CAD,0,Air Canada
+2026-12-17,Pittsburgh,United States,2027-01-08,2027-01-17,632,CAD,1,American
+2026-12-17,La Romana,Dominican Republic,2027-01-10,2027-01-17,640,CAD,1,Air Canada
+2026-12-17,Grenada,Grenada,2027-03-01,2027-03-08,651,CAD,0,Air Canada
+2026-12-17,Asheville,United States,2027-01-07,2027-01-14,664,CAD,2,American
+2026-12-17,Saint Croix,U.S. Virgin Islands,2027-01-16,2027-01-23,664,CAD,2,American
+2026-12-17,Dallas,United States,2027-01-09,2027-01-16,674,CAD,0,Air Canada
+2026-12-17,Saint Thomas,U.S. Virgin Islands,2027-01-16,2027-01-23,674,CAD,1,American
+2026-12-17,Savannah,United States,2027-01-16,2027-01-23,675,CAD,1,American
+2026-12-17,Whitehorse,Canada,2027-01-16,2027-01-22,686,CAD,1,Air Canada
+2026-12-17,Antigua,Antigua & Barbuda,2027-01-14,2027-01-22,697,CAD,0,Air Canada
+2026-12-17,Santo Domingo,Dominican Republic,2027-01-10,2027-01-18,732,CAD,1,Air Canada
+2026-12-17,Catania,Italy,2027-03-08,2027-03-17,735,CAD,1,Delta
+2026-12-17,Saint Kitts,St. Kitts & Nevis,2027-04-03,2027-04-10,735,CAD,0,Air Canada
+2026-12-17,Pisa,Italy,2027-04-04,2027-04-13,737,CAD,1,KLM
+2026-12-17,Salt Lake City,United States,2027-01-31,2027-02-09,761,CAD,2,American
+2026-12-17,Pointe-à-Pitre,Guadeloupe,2027-04-05,2027-04-14,761,CAD,1,Air Canada
+2026-12-17,Brindisi,Italy,2027-01-28,2027-02-05,769,CAD,2,KLM
+2026-12-17,Cagliari,Italy,2027-03-29,2027-04-06,773,CAD,2,Delta
+2026-12-17,Marrakesh,Morocco,2027-04-12,2027-04-19,794,CAD,1,Tap Air Portugal
+2026-12-17,Lyon,France,2027-04-18,2027-04-25,794,CAD,1,Tap Air Portugal
+2026-12-17,Kauai,United States,2027-01-07,2027-01-13,805,CAD,2,Delta
+2026-12-17,Palma,Spain,2027-05-03,2027-05-10,808,CAD,1,Tap Air Portugal
+2026-12-17,Eivissa,Spain,2027-03-29,2027-04-05,810,CAD,1,KLM
+2026-12-17,Charleston,United States,2027-02-11,2027-02-17,814,CAD,1,Air Canada and United
+2026-12-17,Tobago,Trinidad & Tobago,2027-01-17,2027-01-24,820,CAD,0,Caribbean Airlines
+2026-12-17,New Orleans,United States,2027-01-17,2027-01-24,832,CAD,1,Delta
+2026-12-17,Key West,United States,2027-02-06,2027-02-13,835,CAD,1,American
+2026-12-17,Lanzarote,Spain,2027-02-27,2027-03-07,845,CAD,2,KLM
+2026-12-17,Governor's Harbour,Bahamas,2027-02-20,2027-02-26,864,CAD,2,American
+2026-12-17,Florianópolis,Brazil,2027-05-03,2027-05-11,867,CAD,1,COPA
+2026-12-17,Dominica,Dominica,2027-03-29,2027-04-05,872,CAD,2,American and United
+2026-12-17,Santa Fe,United States,2027-01-09,2027-01-15,872,CAD,1,American
+2026-12-17,Santiago de Compostela,Spain,2027-03-29,2027-04-05,893,CAD,1,American
+2026-12-17,Marsh Harbour,Bahamas,2027-01-17,2027-01-26,900,CAD,1,American
+2026-12-17,Ocho Rios,Jamaica,2027-01-16,2027-01-25,918,CAD,1,American
+2026-12-17,Santiago de los Caballeros,Dominican Republic,2027-01-14,2027-01-20,929,CAD,2,United
+2026-12-17,Caracas,Venezuela,2027-04-26,2027-05-04,941,CAD,1,
+2026-12-17,Freeport,Bahamas,2027-02-06,2027-02-12,955,CAD,2,American
+2026-12-17,Saba,Caribbean Netherlands,2027-02-06,2027-02-12,978,CAD,2,United and Winair
+2026-12-17,Vieques,Puerto Rico,2027-01-30,2027-02-05,995,CAD,2,Cape Air and United
+2026-12-17,Sarajevo,Bosnia & Herzegovina,2027-01-17,2027-01-25,998,CAD,2,Air Canada
+2026-12-17,Podgorica,Montenegro,2027-01-18,2027-01-26,1009,CAD,1,Austrian
+2026-12-17,Nevis,St. Kitts & Nevis,2027-02-26,2027-03-04,1023,CAD,2,"Cape Air, United, and Winair"
+2026-12-17,Fairbanks,United States,2027-03-04,2027-03-10,1046,CAD,2,Delta
+2026-12-17,Bonaire,Caribbean Netherlands,2027-03-28,2027-04-03,1073,CAD,2,Delta
+2026-12-17,San Salvador Island,Bahamas,2027-01-07,2027-01-13,1076,CAD,3,United and Bahamasair
+2026-12-17,Tortola,British Virgin Islands,2027-01-14,2027-01-20,1077,CAD,2,American
+2026-12-17,Saint Lucia,St. Lucia,2027-01-18,2027-01-26,1094,CAD,2,Caribbean Airlines
+2026-12-17,Baku,Azerbaijan,2027-02-06,2027-02-15,1127,CAD,2,Lufthansa
+2026-12-17,Cebu City,Philippines,2027-04-04,2027-04-11,1170,CAD,2,
+2026-12-17,Jakarta,Indonesia,2027-05-06,2027-05-13,1195,CAD,2,
+2026-12-17,Knock,Ireland,2027-01-22,2027-01-28,1231,CAD,1,Aer Lingus
+2026-12-17,Porto Santo Island,Portugal,2027-01-17,2027-01-23,1317,CAD,2,Azores Airlines
+2026-12-17,Virgin Gorda,British Virgin Islands,2027-01-29,2027-02-04,1346,CAD,2,"Cape Air, American, Air Canada, Tradewind Aviation, and United"
+2026-12-17,Nome,United States,2027-01-23,2027-01-29,1380,CAD,2,Alaska
+2026-12-17,Havana,Cuba,2027-05-14,2027-05-23,1381,CAD,1,Aeromexico
+2026-12-17,Juneau,United States,2027-01-14,2027-01-23,1449,CAD,2,Alaska
+2026-12-17,Tivat,Montenegro,2027-03-28,2027-04-06,1577,CAD,1,Turkish Airlines
+2026-12-17,Easter Island,Chile,2027-05-02,2027-05-11,2293,CAD,2,Delta
