@@ -14,6 +14,7 @@ OUT, LOG = ROOT / "prices.json", ROOT / "history.csv"
 load = lambda p: json.loads(p.read_text("utf-8"))
 norm = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if c.isalnum())
 day = dt.date.fromisoformat
+tidy = lambda land, place: place if land == "Caribbean Netherlands" else land.replace("St. ", "Saint ")  # one spelling per country
 
 
 def key():
@@ -41,33 +42,37 @@ def get(path, k, **q):
         if n:
             raise RuntimeError(err)
         time.sleep(3)
+    if "returned any results" in str(d.get("error")) or "mpty results" in str(d.get("error")):
+        raise Empty("no results")
     if d.get("error") and not any(d.get(x) for x in ("deals", "destinations", "properties")):
         raise RuntimeError(str(d["error"])[:200])
     return d
 
 
-def base(c):
-    return dict(departure_id=c["departure_id"], currency=c["currency"], gl=c["gl"], hl="en")
+class Empty(RuntimeError):
+    """The search worked but listed nothing."""
 
 
 def fare(x, a, b, price, regions, area, today):
     if not (isinstance(price, (int, float)) and price > 0 and a and b and today.isoformat() < a < b):
         return None
-    land = x.get("country") or x["name"]
+    land, usual = tidy(x.get("country") or x["name"], x["name"]), x.get("average_price")
     return {"place": x["name"], "country": land, "region": regions.get(norm(land), area or "Other"), "dep": a, "ret": b,
-            "price": price, "usual": x.get("average_price"), "stops": x.get("stops", x.get("number_of_stops")),
+            "price": price, "usual": usual if usual and usual <= 2.5 * price else None, "stops": x.get("stops", x.get("number_of_stops")),
             "minutes": x.get("flight_duration"), "airline": x.get("airline"), "src": "Google Flights", "checked": today.isoformat()}
 
 
-def deals(weekend, c, k, regions, today):
-    """Worldwide deals with Google's usual price, for trips of a week or a weekend."""
-    d = get("search.json", k, engine="google_flights_deals", travel_duration=2 if weekend else 1, **base(c))
+def deals(short, origin, c, k, regions, today):
+    """Worldwide deals with Google's usual price, for trips of a week or of 2 to 5 days."""
+    d = get("search.json", k, engine="google_flights_deals", departure_id=origin, currency=c["currency"], gl=c["gl"], hl="en",
+            **({"trip_length": "2,5"} if short else {"travel_duration": 1}))
     return [fare(x, x.get("outbound_date"), x.get("return_date"), x.get("price"), regions, None, today) for x in d.get("deals", [])]
 
 
-def explore(area, c, k, regions, today):
+def explore(area, origin, c, k, regions, today):
     """Cheapest dates in the next six months for every city Google lists in one region."""
-    d = get("search.json", k, engine="google_travel_explore", arrival_area_id=c["areas"][area], travel_duration=2, travel_mode=1, **base(c))
+    d = get("search.json", k, engine="google_travel_explore", departure_id=origin, arrival_area_id=c["areas"][area], travel_duration=2,
+            travel_mode=1, currency=c["currency"], gl=c["gl"], hl="en")
     return [fare(x, x.get("start_date"), x.get("end_date"), x.get("flight_price"), regions, area, today) for x in d.get("destinations", [])]
 
 
@@ -119,35 +124,50 @@ def refresh():
     if budget < 1:
         sys.exit(f"Only {left} searches left this month, so prices were not refreshed.")
 
-    regions = {norm(n): r for r, names in load(ROOT / "regions.json").items() for n in names}
-    done = old.get("areas_checked", {})
-    turn = sorted(c["areas"], key=lambda a: done.get(a, ""))[:c["areas_per_run"]]  # regions take turns, oldest first
-    jobs = [("deals", lambda: deals(False, c, k, regions, today)), ("weekend deals", lambda: deals(True, c, k, regions, today))]
-    jobs += [(a, lambda a=a: explore(a, c, k, regions, today)) for a in turn]
+    regions = {norm(tidy(n, n)): r for r, names in load(ROOT / "regions.json").items() for n in names}
+    done, use, rest = old.get("areas_checked", {}), old.get("origin_used", {}), old.get("resting", {})
+    ago = lambda n: (today - dt.timedelta(n)).isoformat()
+    wide = [n for n in ("week deals", "short deals") if rest.get(n, "") <= ago(7)]  # a deals search that found nothing rests for a week
+    turn = sorted(c["areas"], key=lambda a: done.get(a, ""))[:c["areas_per_run"] + 2 - len(wide)]  # regions take turns, oldest first
 
-    stale = (today - dt.timedelta(c["forget_after_days"])).isoformat()
-    best = {norm(t["place"] + t["country"]): t for t in old["trips"] if t["dep"] > today.isoformat() and t.get("checked", "") >= stale}
-    notes, ok, fresh = [], 0, set()
-    for name, job in jobs[:budget]:
-        budget -= 1
-        try:
-            rows = [t for t in job() if t]
-            if not rows:
-                raise RuntimeError("no fares returned")
-        except RuntimeError as e:
-            notes.append(f"{name}: {e}")
+    best = {norm(t["place"] + t["country"]): t for t in old["trips"]
+            if t["dep"] > today.isoformat() and t.get("checked", "") >= ago(c["forget_after_days"])}
+    origins, notes, ok, fresh = [c["departure_id"], c["airports"]], [], 0, {}
+    for name in wide + turn:
+        rows, why, first = [], "not searched, monthly limit is close", use.get(name, 0)
+        for i in (first, 1 - first):  # the same place by its other name, only if the first finds nothing
+            if budget < 1:
+                break
+            budget -= 1
+            try:
+                a = (origins[i], c, k, regions, today)
+                rows = [t for t in (explore(name, *a) if name in c["areas"] else deals(name == "short deals", *a)) if t]
+                why = "no results"
+            except Empty:
+                why = "no results"
+            except RuntimeError as e:
+                why = str(e)
+                break
+            if rows:
+                use[name] = i
+                break
+        if rows or why == "no results":
+            (done if name in c["areas"] else rest)[name] = "" if rows and name not in c["areas"] else today.isoformat()
+        if not rows:
+            notes.append(f"{name}: {why}")
             continue
         ok += 1
-        if name in c["areas"]:
-            done[name] = today.isoformat()
         for t in rows:
             n = norm(t["place"] + t["country"])
-            o = best.get(n)
-            if n in fresh and o["price"] <= t["price"]:
-                o["usual"] = o.get("usual") or t["usual"]
-                continue
-            best[n] = {**t, "usual": t["usual"] or (o["usual"] if o and (n in fresh or o["dep"] == t["dep"]) else None)}
-            fresh.add(n)
+            f = fresh.get(n)
+            if not f or t["price"] < f["price"]:
+                fresh[n] = {**t, "usual": t["usual"] or (f or {}).get("usual")}
+            else:
+                f["usual"] = f["usual"] or t["usual"]
+    for n, t in fresh.items():  # a cheaper fare seen in the last 3 days stays, on its own dates
+        o = best.get(n)
+        if not (o and o["price"] < t["price"] and o["checked"] >= ago(3)):
+            best[n] = {**t, "usual": t["usual"] or (o["usual"] if o and o["dep"] == t["dep"] else None)}
     if not ok:
         sys.exit("Nothing could be refreshed, so the old prices stay. " + "; ".join(notes))
     own = usual_from_history(today)
@@ -172,7 +192,7 @@ def refresh():
             notes.append(f"stay in {place}: {e}")
 
     new = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "home": c["home"], "home_country": home,
-           "currency": c["currency"], "ground_from": tue.isoformat(), "areas_checked": done, "ground": g, "trips": trips,
+           "currency": c["currency"], "ground_from": tue.isoformat(), "areas_checked": done, "origin_used": use, "resting": rest, "ground": g, "trips": trips,
            "stays": stays, "notes": notes}
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(new, ensure_ascii=False, indent=1), "utf-8")
@@ -182,8 +202,8 @@ def refresh():
         w = csv.writer(f)
         if head:
             w.writerow(["checked", "place", "country", "depart", "return", "price", "currency", "stops", "airline"])
-        w.writerows([today, t["place"], t["country"], t["dep"], t["ret"], t["price"], c["currency"], t["stops"], t["airline"]] for t in trips if norm(t["place"] + t["country"]) in fresh)
-    print(f"{len(fresh)} fares refreshed, {len(trips)} places listed, {ok} of {len(jobs)} fare searches worked. " + "; ".join(notes))
+        w.writerows([today, t["place"], t["country"], t["dep"], t["ret"], t["price"], c["currency"], t["stops"], t["airline"]] for t in fresh.values())
+    print(f"{len(fresh)} fares refreshed, {len(trips)} places listed, {ok} of {len(wide) + len(turn)} fare searches worked. " + "; ".join(notes))
 
 
 def serve():

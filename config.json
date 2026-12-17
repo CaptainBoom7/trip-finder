@@ -21,5 +21,6 @@
   "keep_per_group": 12,
   "keep_searches_in_reserve": 5,
   "areas_per_run": 3,
-  "forget_after_days": 21
+  "forget_after_days": 21,
+  "airports": "YYZ,YTZ"
 }
