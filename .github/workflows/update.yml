@@ -1,7 +1,7 @@
 name: Update prices
 on:
   schedule:
-    - cron: "37 10 * * *"   # every day at 10:37 UTC, early morning in Toronto
+    - cron: "17 7 * * *"   # every day at 07:17 UTC, the middle of the night in Toronto, because GitHub can start hours late
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,12 +14,14 @@ concurrency:
 jobs:
   site:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - name: Refresh prices
         if: github.event_name != 'push'
         env:
@@ -37,5 +39,18 @@ jobs:
       - name: Build site
         run: mkdir -p _site && cp index.html prices.json _site/
       - uses: actions/upload-pages-artifact@v5
+      # GitHub sometimes cannot find the upload right away, so publishing gets three tries
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.deploy2.outcome == 'failure'
+        run: sleep 240
+      - id: deploy3
+        if: steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v5
