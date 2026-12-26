@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T14:45+00:00",
+ "updated": "2026-12-26T14:09+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
  "ground_from": "2027-01-19",
  "areas_checked": {
-  "United States": "2026-12-23",
+  "United States": "2026-12-26",
   "Caribbean": "2026-12-23",
   "Canada": "2026-12-25",
   "Mexico": "2026-12-23",
@@ -14,8 +14,8 @@
   "Europe": "2026-12-24",
   "Africa": "2026-12-25",
   "Middle East": "2026-12-25",
-  "Asia": "2026-12-22",
-  "Oceania": "2026-12-22"
+  "Asia": "2026-12-26",
+  "Oceania": "2026-12-26"
  },
  "origin_used": {
   "week deals": 0,
@@ -129,43 +129,43 @@
    "place": "Halifax",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-01-15",
-   "ret": "2027-01-22",
-   "price": 175,
+   "dep": "2027-01-25",
+   "ret": "2027-01-27",
+   "price": 173,
    "usual": 216,
    "stops": 0,
    "minutes": 135,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Fort Lauderdale",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-03-08",
-   "ret": "2027-03-16",
-   "price": 190,
+   "dep": "2027-01-28",
+   "ret": "2027-02-04",
+   "price": 184,
    "usual": null,
    "stops": 0,
    "minutes": 195,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "place": "Miami",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-03-04",
-   "ret": "2027-03-10",
-   "price": 190,
-   "usual": 307,
+   "dep": "2027-01-28",
+   "ret": "2027-02-04",
+   "price": 184,
+   "usual": 292,
    "stops": 0,
    "minutes": 195,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Abbotsford",
@@ -238,6 +238,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Moncton",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-04-16",
+   "ret": "2027-04-23",
+   "price": 271,
+   "usual": 436,
+   "stops": 0,
+   "minutes": 120,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Vancouver",
    "country": "Canada",
    "region": "Canada",
@@ -252,18 +266,32 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Moncton",
+   "place": "Charlottetown",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-04-16",
-   "ret": "2027-04-23",
-   "price": 277,
-   "usual": 436,
+   "dep": "2027-05-23",
+   "ret": "2027-05-28",
+   "price": 278,
+   "usual": 366,
    "stops": 0,
-   "minutes": 120,
+   "minutes": 135,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Tampa",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-03-05",
+   "ret": "2027-03-11",
+   "price": 281,
+   "usual": null,
+   "stops": 0,
+   "minutes": 190,
+   "airline": "Air Canada and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Edmonton",
@@ -294,60 +322,18 @@
    "checked": "2026-12-23"
   },
   {
-   "place": "Charlottetown",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-05-07",
-   "ret": "2027-05-10",
-   "price": 288,
-   "usual": 402,
-   "stops": 0,
-   "minutes": 135,
-   "airline": "Flair Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Tampa",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-03-01",
-   "ret": "2027-03-08",
-   "price": 295,
-   "usual": null,
-   "stops": 0,
-   "minutes": 190,
-   "airline": "Air Canada and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
-   "place": "New York",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-06",
-   "ret": "2027-01-08",
-   "price": 300,
-   "usual": 362,
-   "stops": 1,
-   "minutes": 109,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "St. John's",
    "country": "Canada",
    "region": "Canada",
    "dep": "2027-04-07",
    "ret": "2027-04-12",
-   "price": 301,
+   "price": 291,
    "usual": 411,
    "stops": 0,
    "minutes": 195,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Regina",
@@ -364,46 +350,18 @@
    "checked": "2026-12-22"
   },
   {
-   "place": "Boston",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-10",
-   "ret": "2027-01-12",
-   "price": 326,
-   "usual": 386,
-   "stops": 1,
-   "minutes": 238,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-20"
-  },
-  {
-   "place": "Washington, D.C.",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-12",
-   "ret": "2027-01-14",
-   "price": 327,
-   "usual": 343,
-   "stops": 1,
-   "minutes": 239,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-20"
-  },
-  {
    "place": "Montego Bay",
    "country": "Jamaica",
    "region": "Caribbean",
    "dep": "2027-02-25",
    "ret": "2027-03-03",
-   "price": 338,
+   "price": 335,
    "usual": 493,
    "stops": 0,
    "minutes": 260,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Kelowna",
@@ -479,15 +437,15 @@
    "place": "Worcester",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-08",
-   "ret": "2027-01-15",
+   "dep": "2027-01-10",
+   "ret": "2027-01-17",
    "price": 366,
    "usual": 540,
    "stops": 1,
    "minutes": 344,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Puerto Vallarta",
@@ -495,13 +453,13 @@
    "region": "Mexico",
    "dep": "2027-01-19",
    "ret": "2027-01-21",
-   "price": 367,
+   "price": 366,
    "usual": 515,
    "stops": 0,
    "minutes": 330,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Austin",
@@ -515,7 +473,7 @@
    "minutes": 548,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Nashville",
@@ -530,6 +488,34 @@
    "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-23"
+  },
+  {
+   "place": "Washington, D.C.",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-24",
+   "ret": "2027-01-30",
+   "price": 370,
+   "usual": null,
+   "stops": 0,
+   "minutes": 90,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Baltimore",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-24",
+   "ret": "2027-01-30",
+   "price": 370,
+   "usual": null,
+   "stops": 0,
+   "minutes": 90,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Liberia",
@@ -574,20 +560,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Baltimore",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-24",
-   "ret": "2027-01-31",
-   "price": 381,
-   "usual": null,
-   "stops": 0,
-   "minutes": 90,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Sault Ste. Marie",
    "country": "Canada",
    "region": "Canada",
@@ -630,6 +602,34 @@
    "checked": "2026-12-23"
   },
   {
+   "place": "Portland",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-29",
+   "ret": "2027-02-04",
+   "price": 398,
+   "usual": null,
+   "stops": 2,
+   "minutes": 704,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Guadalajara",
+   "country": "Mexico",
+   "region": "Mexico",
+   "dep": "2027-01-18",
+   "ret": "2027-01-25",
+   "price": 401,
+   "usual": 648,
+   "stops": 0,
+   "minutes": 330,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Providenciales",
    "country": "Turks & Caicos Islands",
    "region": "Caribbean",
@@ -658,18 +658,18 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Guadalajara",
+   "place": "Mexico City",
    "country": "Mexico",
    "region": "Mexico",
-   "dep": "2027-01-18",
-   "ret": "2027-01-25",
-   "price": 406,
-   "usual": 648,
+   "dep": "2027-02-07",
+   "ret": "2027-02-14",
+   "price": 410,
+   "usual": 726,
    "stops": 0,
-   "minutes": 330,
+   "minutes": 320,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Québec City",
@@ -684,34 +684,6 @@
    "airline": "Porter Airlines",
    "src": "Google Flights",
    "checked": "2026-12-25"
-  },
-  {
-   "place": "Mexico City",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2027-02-07",
-   "ret": "2027-02-14",
-   "price": 416,
-   "usual": 726,
-   "stops": 0,
-   "minutes": 320,
-   "airline": "Flair Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Portland",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-29",
-   "ret": "2027-02-04",
-   "price": 421,
-   "usual": null,
-   "stops": 2,
-   "minutes": 704,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
   },
   {
    "place": "London, Ontario",
@@ -800,6 +772,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "New York",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-08",
+   "ret": "2027-01-14",
+   "price": 452,
+   "usual": null,
+   "stops": 0,
+   "minutes": 94,
+   "airline": "Porter Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "London",
    "country": "Canada",
    "region": "Canada",
@@ -828,18 +814,46 @@
    "checked": "2026-12-23"
   },
   {
+   "place": "San Francisco",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-24",
+   "ret": "2027-02-01",
+   "price": 464,
+   "usual": null,
+   "stops": 1,
+   "minutes": 555,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Curaçao",
    "country": "Curaçao",
    "region": "Caribbean",
    "dep": "2027-01-17",
    "ret": "2027-01-20",
-   "price": 467,
-   "usual": 593,
+   "price": 469,
+   "usual": 615,
    "stops": 1,
    "minutes": 590,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Los Angeles",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-15",
+   "ret": "2027-01-21",
+   "price": 469,
+   "usual": null,
+   "stops": 0,
+   "minutes": 334,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "San Juan",
@@ -889,13 +903,13 @@
    "region": "United States",
    "dep": "2027-06-10",
    "ret": "2027-06-13",
-   "price": 488,
+   "price": 489,
    "usual": 615,
    "stops": 0,
    "minutes": 130,
    "airline": "Sun Country Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Victoria",
@@ -968,18 +982,60 @@
    "checked": "2026-12-23"
   },
   {
-   "place": "San Francisco",
+   "place": "San Antonio",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-22",
-   "ret": "2027-01-31",
-   "price": 511,
+   "dep": "2027-05-02",
+   "ret": "2027-05-08",
+   "price": 503,
    "usual": null,
    "stops": 0,
-   "minutes": 360,
+   "minutes": 223,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Seattle",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 506,
+   "usual": null,
+   "stops": 0,
+   "minutes": 337,
+   "airline": "Alaska",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Phoenix",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-15",
+   "ret": "2027-01-21",
+   "price": 507,
+   "usual": null,
+   "stops": 0,
+   "minutes": 308,
    "airline": "Porter Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Myrtle Beach",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-12",
+   "ret": "2027-02-18",
+   "price": 510,
+   "usual": null,
+   "stops": 1,
+   "minutes": 254,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Deer Lake",
@@ -997,6 +1053,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Santa Barbara",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 515,
+   "usual": null,
+   "stops": 1,
+   "minutes": 486,
+   "airline": "United",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Brandon",
    "country": "Canada",
    "region": "Canada",
@@ -1011,20 +1081,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Phoenix",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-07",
-   "ret": "2027-01-14",
-   "price": 518,
-   "usual": null,
-   "stops": 0,
-   "minutes": 308,
-   "airline": "Porter Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Grande Prairie",
    "country": "Canada",
    "region": "Canada",
@@ -1037,20 +1093,6 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-22"
-  },
-  {
-   "place": "Myrtle Beach",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 520,
-   "usual": null,
-   "stops": 1,
-   "minutes": 293,
-   "airline": "United",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
   },
   {
    "place": "Medellín",
@@ -1079,20 +1121,6 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-25"
-  },
-  {
-   "place": "San Antonio",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-07",
-   "ret": "2027-01-13",
-   "price": 547,
-   "usual": null,
-   "stops": 1,
-   "minutes": 376,
-   "airline": "United",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
   },
   {
    "place": "Terrace",
@@ -1151,6 +1179,20 @@
    "checked": "2026-12-22"
   },
   {
+   "place": "Boston",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-08",
+   "ret": "2027-01-14",
+   "price": 557,
+   "usual": null,
+   "stops": 0,
+   "minutes": 102,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Raleigh",
    "country": "United States",
    "region": "United States",
@@ -1169,15 +1211,29 @@
    "place": "Honolulu",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-30",
-   "ret": "2027-02-06",
-   "price": 565,
+   "dep": "2027-01-23",
+   "ret": "2027-01-30",
+   "price": 564,
    "usual": null,
    "stops": 2,
-   "minutes": 1004,
+   "minutes": 1033,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Asheville",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 567,
+   "usual": null,
+   "stops": 1,
+   "minutes": 327,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Lisbon",
@@ -1208,34 +1264,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Seattle",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-30",
-   "ret": "2027-02-06",
-   "price": 578,
-   "usual": null,
-   "stops": 1,
-   "minutes": 440,
-   "airline": "Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
-   "place": "Milan",
-   "country": "Italy",
-   "region": "Europe",
-   "dep": "2027-01-22",
-   "ret": "2027-01-29",
-   "price": 580,
-   "usual": 932,
-   "stops": 1,
-   "minutes": 750,
-   "airline": "Condor",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "Mazatlán",
    "country": "Mexico",
    "region": "Mexico",
@@ -1253,15 +1281,29 @@
    "place": "Palm Springs",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-16",
-   "ret": "2027-01-23",
-   "price": 583,
+   "dep": "2027-01-09",
+   "ret": "2027-01-16",
+   "price": 582,
    "usual": null,
    "stops": 1,
-   "minutes": 602,
-   "airline": "American",
+   "minutes": 442,
+   "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Houston",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-14",
+   "ret": "2027-02-20",
+   "price": 582,
+   "usual": null,
+   "stops": 0,
+   "minutes": 233,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Sydney, Nova Scotia",
@@ -1293,18 +1335,18 @@
    "checked": "2026-12-23"
   },
   {
-   "place": "Los Angeles",
+   "place": "Denver",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-21",
-   "ret": "2027-01-28",
-   "price": 587,
+   "dep": "2027-02-14",
+   "ret": "2027-02-21",
+   "price": 591,
    "usual": null,
-   "stops": 1,
-   "minutes": 1037,
-   "airline": "American",
+   "stops": 0,
+   "minutes": 235,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "place": "Cozumel",
@@ -1332,7 +1374,7 @@
    "minutes": 350,
    "airline": "Air Transat",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "San José",
@@ -1349,20 +1391,6 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Santa Barbara",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-14",
-   "ret": "2027-01-21",
-   "price": 599,
-   "usual": null,
-   "stops": 1,
-   "minutes": 460,
-   "airline": "United",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Kamloops",
    "country": "Canada",
    "region": "Canada",
@@ -1375,6 +1403,20 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-22"
+  },
+  {
+   "place": "St. Louis",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-18",
+   "price": 599,
+   "usual": null,
+   "stops": 0,
+   "minutes": 136,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Fort-de-France",
@@ -1391,18 +1433,32 @@
    "checked": "2026-12-23"
   },
   {
+   "place": "Atlanta",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-14",
+   "ret": "2027-02-23",
+   "price": 600,
+   "usual": null,
+   "stops": 1,
+   "minutes": 266,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Lima",
    "country": "Peru",
    "region": "South America",
    "dep": "2026-12-30",
-   "ret": "2027-01-01",
+   "ret": "2027-01-02",
    "price": 602,
    "usual": 1301,
    "stops": 1,
    "minutes": 597,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Cranbrook",
@@ -1446,6 +1502,20 @@
    "url": "https://kiwi.com/u/ggbkktttvt",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Philadelphia",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 612,
+   "usual": null,
+   "stops": 0,
+   "minutes": 96,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Huatulco",
@@ -1505,34 +1575,6 @@
    "checked": "2026-12-23"
   },
   {
-   "place": "Asheville",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 622,
-   "usual": null,
-   "stops": 2,
-   "minutes": 428,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
-   "place": "Houston",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-14",
-   "ret": "2027-01-21",
-   "price": 633,
-   "usual": null,
-   "stops": 0,
-   "minutes": 233,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Penticton",
    "country": "Canada",
    "region": "Canada",
@@ -1559,6 +1601,34 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-22"
+  },
+  {
+   "place": "Charlotte",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 636,
+   "usual": null,
+   "stops": 1,
+   "minutes": 130,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Kailua-Kona",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-18",
+   "ret": "2027-02-24",
+   "price": 636,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1249,
+   "airline": "Air Canada and United",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Cartagena",
@@ -1601,6 +1671,34 @@
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-23"
+  },
+  {
+   "place": "Dallas",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 639,
+   "usual": null,
+   "stops": 1,
+   "minutes": 220,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Manta",
+   "country": "Ecuador",
+   "region": "South America",
+   "dep": "2027-01-09",
+   "ret": "2027-01-18",
+   "price": 639,
+   "usual": 937,
+   "stops": 1,
+   "minutes": 532,
+   "airline": "COPA",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Vienna",
@@ -1657,6 +1755,20 @@
    "airline": null,
    "src": "Google Flights",
    "checked": "2026-12-23"
+  },
+  {
+   "place": "Milan",
+   "country": "Italy",
+   "region": "Europe",
+   "dep": "2027-01-22",
+   "ret": "2027-01-29",
+   "price": 650,
+   "usual": 952,
+   "stops": 1,
+   "minutes": 750,
+   "airline": "Condor",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Flores",
@@ -1741,6 +1853,20 @@
    "airline": "Condor",
    "src": "Google Flights",
    "checked": "2026-12-24"
+  },
+  {
+   "place": "Porto",
+   "country": "Portugal",
+   "region": "Europe",
+   "dep": "2027-04-18",
+   "ret": "2027-04-20",
+   "price": 662,
+   "usual": 857,
+   "stops": 1,
+   "minutes": 625,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Saint Croix",
@@ -1841,20 +1967,6 @@
    "checked": "2026-12-23"
   },
   {
-   "place": "St. Louis",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-24",
-   "ret": "2027-02-02",
-   "price": 679,
-   "usual": null,
-   "stops": 1,
-   "minutes": 136,
-   "airline": "American and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Georgetown",
    "country": "Guyana",
    "region": "South America",
@@ -1881,6 +1993,20 @@
    "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-23"
+  },
+  {
+   "place": "Pittsburgh",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-04-18",
+   "ret": "2027-04-24",
+   "price": 683,
+   "usual": null,
+   "stops": 1,
+   "minutes": 81,
+   "airline": "Air Canada and United",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Prince Rupert",
@@ -1911,18 +2037,18 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Denver",
+   "place": "New Orleans",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 696,
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 695,
    "usual": null,
    "stops": 1,
-   "minutes": 364,
+   "minutes": 351,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "place": "Saguenay",
@@ -1942,15 +2068,15 @@
    "place": "Anchorage",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-02-06",
-   "ret": "2027-02-13",
+   "dep": "2027-01-09",
+   "ret": "2027-01-16",
    "price": 700,
    "usual": null,
    "stops": 2,
-   "minutes": 746,
+   "minutes": 771,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "place": "Guayaquil",
@@ -2023,20 +2149,6 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Atlanta",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-03-28",
-   "ret": "2027-04-06",
-   "price": 720,
-   "usual": null,
-   "stops": 1,
-   "minutes": 140,
-   "airline": "American and Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Fort McMurray",
    "country": "Canada",
    "region": "Canada",
@@ -2065,20 +2177,6 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Philadelphia",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-03-27",
-   "ret": "2027-04-03",
-   "price": 722,
-   "usual": null,
-   "stops": 0,
-   "minutes": 103,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Cardiff",
    "country": "United Kingdom",
    "region": "Europe",
@@ -2090,7 +2188,7 @@
    "minutes": 425,
    "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Whitehorse",
@@ -2135,6 +2233,20 @@
    "checked": "2026-12-22"
   },
   {
+   "place": "Detroit",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-04-18",
+   "ret": "2027-04-26",
+   "price": 724,
+   "usual": null,
+   "stops": 1,
+   "minutes": 83,
+   "airline": "American and Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "San Pedro Sula",
    "country": "Honduras",
    "region": "Central America",
@@ -2161,6 +2273,20 @@
    "airline": "Avianca",
    "src": "Google Flights",
    "checked": "2026-12-24"
+  },
+  {
+   "place": "Madeira",
+   "country": "Portugal",
+   "region": "Europe",
+   "dep": "2027-04-23",
+   "ret": "2027-04-29",
+   "price": 727,
+   "usual": 1154,
+   "stops": 1,
+   "minutes": 880,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Seville",
@@ -2202,7 +2328,7 @@
    "minutes": 1060,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Naples",
@@ -2286,7 +2412,7 @@
    "minutes": 880,
    "airline": null,
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Saint Kitts",
@@ -2332,20 +2458,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Charlotte",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-15",
-   "ret": "2027-02-23",
-   "price": 744,
-   "usual": null,
-   "stops": 1,
-   "minutes": 125,
-   "airline": "American and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Stockholm",
    "country": "Sweden",
    "region": "Europe",
@@ -2372,20 +2484,6 @@
    "airline": "Avianca, COPA, and United",
    "src": "Google Flights",
    "checked": "2026-12-24"
-  },
-  {
-   "place": "Kailua-Kona",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-21",
-   "ret": "2027-01-27",
-   "price": 747,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1244,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Coxen Hole",
@@ -2555,7 +2653,7 @@
    "minutes": 910,
    "airline": "KLM",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Glasgow",
@@ -2625,7 +2723,7 @@
    "minutes": 1005,
    "airline": "KLM",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Málaga",
@@ -2643,20 +2741,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Dallas",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-07",
-   "ret": "2027-01-13",
-   "price": 778,
-   "usual": null,
-   "stops": 1,
-   "minutes": 228,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Barcelona",
    "country": "Spain",
    "region": "Europe",
@@ -2669,6 +2753,20 @@
    "airline": "Condor",
    "src": "Google Flights",
    "checked": "2026-12-21"
+  },
+  {
+   "place": "Charleston",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-03-11",
+   "ret": "2027-03-17",
+   "price": 781,
+   "usual": null,
+   "stops": 1,
+   "minutes": 311,
+   "airline": "American and Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Comayagua",
@@ -2725,6 +2823,20 @@
    "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-23"
+  },
+  {
+   "place": "Manchester",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "dep": "2027-04-14",
+   "ret": "2027-04-18",
+   "price": 791,
+   "usual": 1025,
+   "stops": 1,
+   "minutes": 775,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Marrakesh",
@@ -2786,15 +2898,15 @@
    "place": "Savannah",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-03-20",
-   "ret": "2027-03-27",
-   "price": 801,
+   "dep": "2027-03-06",
+   "ret": "2027-03-13",
+   "price": 800,
    "usual": null,
    "stops": 1,
    "minutes": 255,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "place": "Chihuahua",
@@ -2853,34 +2965,6 @@
    "checked": "2026-12-17"
   },
   {
-   "place": "Detroit",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-04-04",
-   "ret": "2027-04-11",
-   "price": 814,
-   "usual": null,
-   "stops": 1,
-   "minutes": 84,
-   "airline": "American and Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
-   "place": "Porto",
-   "country": "Portugal",
-   "region": "Europe",
-   "dep": "2027-02-12",
-   "ret": "2027-02-20",
-   "price": 819,
-   "usual": null,
-   "stops": 0,
-   "minutes": 415,
-   "airline": "Air Transat",
-   "src": "Google Flights",
-   "checked": "2026-12-24"
-  },
-  {
    "place": "São Paulo",
    "country": "Brazil",
    "region": "South America",
@@ -2921,34 +3005,6 @@
    "airline": "Condor",
    "src": "Google Flights",
    "checked": "2026-12-24"
-  },
-  {
-   "place": "Pittsburgh",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-03-12",
-   "ret": "2027-03-18",
-   "price": 833,
-   "usual": null,
-   "stops": 1,
-   "minutes": 78,
-   "airline": "Air Canada and United",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
-   "place": "New Orleans",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-03-25",
-   "ret": "2027-03-31",
-   "price": 835,
-   "usual": null,
-   "stops": 1,
-   "minutes": 194,
-   "airline": "American and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
   },
   {
    "place": "Olbia",
@@ -3004,7 +3060,7 @@
    "minutes": 711,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Loreto",
@@ -3019,20 +3075,6 @@
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-23"
-  },
-  {
-   "place": "Manchester",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "dep": "2027-05-31",
-   "ret": "2027-06-08",
-   "price": 844,
-   "usual": null,
-   "stops": 0,
-   "minutes": 410,
-   "airline": "Air Transat",
-   "src": "Google Flights",
-   "checked": "2026-12-24"
   },
   {
    "place": "Lanzarote",
@@ -3105,20 +3147,6 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Madeira",
-   "country": "Portugal",
-   "region": "Europe",
-   "dep": "2027-04-03",
-   "ret": "2027-04-11",
-   "price": 864,
-   "usual": null,
-   "stops": 1,
-   "minutes": 750,
-   "airline": "Iberia",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
    "place": "Governor's Harbour",
    "country": "Bahamas",
    "region": "Caribbean",
@@ -3184,20 +3212,6 @@
    "usual": null,
    "stops": 1,
    "minutes": 621,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
-   "place": "Charleston",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-12",
-   "ret": "2027-02-21",
-   "price": 870,
-   "usual": null,
-   "stops": 1,
-   "minutes": 272,
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-23"
@@ -3327,7 +3341,7 @@
    "minutes": 830,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Kauai",
@@ -3370,7 +3384,7 @@
    "minutes": 685,
    "airline": null,
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Puerto Escondido",
@@ -3584,6 +3598,20 @@
    "checked": "2026-12-23"
   },
   {
+   "place": "Salt Lake City",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-03-11",
+   "ret": "2027-03-17",
+   "price": 949,
+   "usual": null,
+   "stops": 1,
+   "minutes": 397,
+   "airline": "American and United",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Montevideo",
    "country": "Uruguay",
    "region": "South America",
@@ -3610,20 +3638,6 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-24"
-  },
-  {
-   "place": "Salt Lake City",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-05-06",
-   "ret": "2027-05-12",
-   "price": 959,
-   "usual": null,
-   "stops": 0,
-   "minutes": 270,
-   "airline": "Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
   },
   {
    "place": "Bucaramanga",
@@ -3669,6 +3683,20 @@
    "checked": "2026-12-24"
   },
   {
+   "place": "Fairbanks",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-04-29",
+   "ret": "2027-05-05",
+   "price": 966,
+   "usual": null,
+   "stops": 1,
+   "minutes": 626,
+   "airline": "United",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Nice",
    "country": "France",
    "region": "Europe",
@@ -3681,20 +3709,6 @@
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
    "checked": "2026-12-21"
-  },
-  {
-   "place": "Fairbanks",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-04-29",
-   "ret": "2027-05-05",
-   "price": 967,
-   "usual": null,
-   "stops": 1,
-   "minutes": 626,
-   "airline": "United",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
   },
   {
    "place": "Brussels",
@@ -3878,7 +3892,7 @@
    "minutes": 825,
    "airline": "Austrian",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Donostia / San Sebastián",
@@ -3892,7 +3906,7 @@
    "minutes": 830,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Salvador",
@@ -3921,6 +3935,20 @@
    "airline": "Iberia",
    "src": "Google Flights",
    "checked": "2026-12-25"
+  },
+  {
+   "place": "Granada",
+   "country": "Spain",
+   "region": "Europe",
+   "dep": "2027-03-29",
+   "ret": "2027-04-04",
+   "price": 1016,
+   "usual": 1826,
+   "stops": 1,
+   "minutes": 840,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Buenos Aires",
@@ -4035,20 +4063,6 @@
    "checked": "2026-12-23"
   },
   {
-   "place": "Granada",
-   "country": "Spain",
-   "region": "Europe",
-   "dep": "2027-02-19",
-   "ret": "2027-02-27",
-   "price": 1030,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1070,
-   "airline": "Aer Lingus and Iberia",
-   "src": "Google Flights",
-   "checked": "2026-12-24"
-  },
-  {
    "place": "Tijuana",
    "country": "Mexico",
    "region": "Mexico",
@@ -4088,7 +4102,7 @@
    "minutes": 1335,
    "airline": null,
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Tallinn",
@@ -4177,6 +4191,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Tbilisi",
+   "country": "Georgia",
+   "region": "Middle East",
+   "dep": "2027-02-07",
+   "ret": "2027-02-15",
+   "price": 1048,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1460,
+   "airline": "Air Canada and Lufthansa",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Istanbul",
    "country": "Türkiye",
    "region": "Middle East",
@@ -4189,6 +4217,20 @@
    "airline": "Aegean and Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-25"
+  },
+  {
+   "place": "Tokyo",
+   "country": "Japan",
+   "region": "Asia",
+   "dep": "2027-02-25",
+   "ret": "2027-03-04",
+   "price": 1055,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1015,
+   "airline": "WestJet and ZIPAIR Tokyo",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Paramaribo",
@@ -4289,20 +4331,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Tokyo",
-   "country": "Japan",
-   "region": "Asia",
-   "dep": "2027-06-14",
-   "ret": "2027-06-17",
-   "price": 1081,
-   "usual": 2046,
-   "stops": 0,
-   "minutes": 790,
-   "airline": "ZIPAIR Tokyo",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "Kirkenes",
    "country": "Norway",
    "region": "Europe",
@@ -4388,20 +4416,6 @@
    "url": "https://kiwi.com/u/2d785j5bq3",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Hilo",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-24",
-   "ret": "2027-01-31",
-   "price": 1117,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1805,
-   "airline": "Alaska",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Tirana",
@@ -4532,6 +4546,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Federal Territory of Kuala Lumpur",
+   "country": "Malaysia",
+   "region": "Asia",
+   "dep": "2027-02-26",
+   "ret": "2027-03-06",
+   "price": 1160,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1975,
+   "airline": "Saudia",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Kuala Lumpur",
    "country": "Malaysia",
    "region": "Asia",
@@ -4560,20 +4588,6 @@
    "url": "https://kiwi.com/u/kx3zumyxp8",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Federal Territory of Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "Asia",
-   "dep": "2027-02-26",
-   "ret": "2027-03-06",
-   "price": 1161,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1975,
-   "airline": "Saudia",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Agadir",
@@ -4639,13 +4653,13 @@
    "region": "Asia",
    "dep": "2027-05-02",
    "ret": "2027-05-11",
-   "price": 1195,
+   "price": 1192,
    "usual": 1858,
    "stops": 2,
    "minutes": 1835,
    "airline": null,
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Córdoba",
@@ -4662,21 +4676,21 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Sharjah",
+   "place": "Dubai",
    "country": "United Arab Emirates",
    "region": "Middle East",
    "dep": "2027-01-25",
    "ret": "2027-02-01",
-   "price": 1205,
+   "price": 1204,
    "usual": null,
    "stops": 1,
    "minutes": 1315,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
-   "place": "Dubai",
+   "place": "Sharjah",
    "country": "United Arab Emirates",
    "region": "Middle East",
    "dep": "2027-01-25",
@@ -4736,15 +4750,15 @@
    "place": "Denpasar",
    "country": "Indonesia",
    "region": "Asia",
-   "dep": "2027-03-07",
-   "ret": "2027-03-15",
-   "price": 1252,
+   "dep": "2027-05-03",
+   "ret": "2027-05-10",
+   "price": 1249,
    "usual": null,
    "stops": 2,
-   "minutes": 2410,
+   "minutes": 1775,
    "airline": "Air Canada and Philippine Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Antalya",
@@ -4752,13 +4766,13 @@
    "region": "Middle East",
    "dep": "2027-01-03",
    "ret": "2027-01-12",
-   "price": 1252,
+   "price": 1251,
    "usual": null,
    "stops": 1,
    "minutes": 765,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Ankara",
@@ -4845,6 +4859,20 @@
    "checked": "2026-12-24"
   },
   {
+   "place": "Hilo",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-03-25",
+   "ret": "2027-03-31",
+   "price": 1294,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1181,
+   "airline": "Alaska",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Tel Aviv-Yafo",
    "country": "Israel",
    "region": "Middle East",
@@ -4856,7 +4884,7 @@
    "minutes": 635,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Virgin Gorda",
@@ -4871,20 +4899,6 @@
    "airline": "Cape Air, Tradewind Aviation, and United",
    "src": "Google Flights",
    "checked": "2026-12-23"
-  },
-  {
-   "place": "Hanoi",
-   "country": "Vietnam",
-   "region": "Asia",
-   "dep": "2027-05-03",
-   "ret": "2027-05-10",
-   "price": 1310,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1885,
-   "airline": "Air Canada, Philippine Airlines, and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Knock",
@@ -4912,7 +4926,7 @@
    "minutes": 1040,
    "airline": "Azores Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Busan",
@@ -4943,18 +4957,18 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Seoul",
-   "country": "South Korea",
+   "place": "Beijing",
+   "country": "China",
    "region": "Asia",
-   "dep": "2027-02-04",
-   "ret": "2027-02-10",
-   "price": 1324,
+   "dep": "2027-01-18",
+   "ret": "2027-01-24",
+   "price": 1323,
    "usual": null,
-   "stops": 1,
-   "minutes": 1215,
-   "airline": "Jeju Air and Air Canada",
+   "stops": 2,
+   "minutes": 1455,
+   "airline": "Korean Air and WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Fortaleza",
@@ -5015,6 +5029,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Seoul",
+   "country": "South Korea",
+   "region": "Asia",
+   "dep": "2027-02-04",
+   "ret": "2027-02-10",
+   "price": 1344,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1215,
+   "airline": "Jeju Air and Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Punta Arenas",
    "country": "Chile",
    "region": "South America",
@@ -5037,24 +5065,24 @@
    "price": 1344,
    "usual": null,
    "stops": 2,
-   "minutes": 1760,
+   "minutes": 1455,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Bahrain",
    "country": "Bahrain",
    "region": "Middle East",
-   "dep": "2027-02-12",
-   "ret": "2027-02-20",
-   "price": 1350,
+   "dep": "2027-01-24",
+   "ret": "2027-02-01",
+   "price": 1352,
    "usual": null,
    "stops": 1,
-   "minutes": 1035,
-   "airline": "Saudia",
+   "minutes": 1265,
+   "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Abu Dhabi",
@@ -5062,13 +5090,13 @@
    "region": "Middle East",
    "dep": "2027-02-01",
    "ret": "2027-02-10",
-   "price": 1353,
+   "price": 1352,
    "usual": null,
    "stops": 1,
    "minutes": 1215,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "place": "Kuwait City",
@@ -5155,6 +5183,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Hanoi",
+   "country": "Vietnam",
+   "region": "Asia",
+   "dep": "2027-05-03",
+   "ret": "2027-05-10",
+   "price": 1358,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1885,
+   "airline": "Air Canada, Philippine Airlines, and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Manila",
    "country": "Philippines",
    "region": "Asia",
@@ -5166,7 +5208,7 @@
    "minutes": 1325,
    "airline": "Korean Air",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Hurghada",
@@ -5197,20 +5239,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Osaka",
-   "country": "Japan",
-   "region": "Asia",
-   "dep": "2027-02-15",
-   "ret": "2027-02-23",
-   "price": 1384,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1215,
-   "airline": "Air Canada and United",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "Luxor",
    "country": "Egypt",
    "region": "Africa",
@@ -5223,6 +5251,20 @@
    "airline": "Air Canada, Austrian, and Edelweiss Air",
    "src": "Google Flights",
    "checked": "2026-12-25"
+  },
+  {
+   "place": "Shanghai",
+   "country": "China",
+   "region": "Asia",
+   "dep": "2027-02-04",
+   "ret": "2027-02-10",
+   "price": 1394,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1345,
+   "airline": "Korean Air and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Conakry",
@@ -5281,20 +5323,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Beijing",
-   "country": "China",
-   "region": "Asia",
-   "dep": "2027-05-17",
-   "ret": "2027-05-24",
-   "price": 1408,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1440,
-   "airline": "Korean Air and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "Sharm El-Sheikh",
    "country": "Egypt",
    "region": "Africa",
@@ -5321,20 +5349,6 @@
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
    "checked": "2026-12-25"
-  },
-  {
-   "place": "Singapore",
-   "country": "Singapore",
-   "region": "Asia",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 1417,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1405,
-   "airline": "Korean Air",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Timișoara",
@@ -5366,18 +5380,18 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Hong Kong",
-   "country": "Hong Kong",
+   "place": "Osaka",
+   "country": "Japan",
    "region": "Asia",
-   "dep": "2027-06-18",
-   "ret": "2027-06-23",
-   "price": 1426,
-   "usual": 2047,
-   "stops": 2,
-   "minutes": 1800,
-   "airline": "Philippine Airlines",
+   "dep": "2027-02-15",
+   "ret": "2027-02-23",
+   "price": 1433,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1215,
+   "airline": "Air Canada and United",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Moscow",
@@ -5406,6 +5420,34 @@
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
    "checked": "2026-12-25"
+  },
+  {
+   "place": "Jaipur",
+   "country": "India",
+   "region": "Asia",
+   "dep": "2027-02-04",
+   "ret": "2027-02-12",
+   "price": 1441,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1105,
+   "airline": "Etihad",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Singapore",
+   "country": "Singapore",
+   "region": "Asia",
+   "dep": "2027-01-31",
+   "ret": "2027-02-08",
+   "price": 1442,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1690,
+   "airline": "Korean Air",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Yaoundé",
@@ -5439,15 +5481,43 @@
    "place": "Mumbai",
    "country": "India",
    "region": "Asia",
-   "dep": "2027-02-20",
-   "ret": "2027-03-01",
-   "price": 1451,
+   "dep": "2027-04-23",
+   "ret": "2027-04-30",
+   "price": 1453,
    "usual": null,
    "stops": 1,
-   "minutes": 1220,
-   "airline": "Saudia",
+   "minutes": 1540,
+   "airline": "Scandinavian Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "region": "Asia",
+   "dep": "2027-02-01",
+   "ret": "2027-02-09",
+   "price": 1453,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1935,
+   "airline": "Turkish Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Taipei City",
+   "country": "Taiwan",
+   "region": "Asia",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 1456,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1275,
+   "airline": "Air Canada and EVA Air",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Taipei",
@@ -5463,20 +5533,6 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Taipei City",
-   "country": "Taiwan",
-   "region": "Asia",
-   "dep": "2027-01-21",
-   "ret": "2027-01-27",
-   "price": 1457,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1275,
-   "airline": "Air Canada and EVA Air",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Niamey",
@@ -5507,34 +5563,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Bengaluru",
-   "country": "India",
-   "region": "Asia",
-   "dep": "2027-01-25",
-   "ret": "2027-02-03",
-   "price": 1460,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1675,
-   "airline": "Air Canada and SWISS",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Tbilisi",
-   "country": "Georgia",
-   "region": "Middle East",
-   "dep": "2027-02-07",
-   "ret": "2027-02-15",
-   "price": 1461,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1225,
-   "airline": "Turkish Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "Nairobi",
    "country": "Kenya",
    "region": "Africa",
@@ -5547,6 +5575,34 @@
    "airline": "Air Canada and Brussels Airlines",
    "src": "Google Flights",
    "checked": "2026-12-25"
+  },
+  {
+   "place": "Bangkok",
+   "country": "Thailand",
+   "region": "Asia",
+   "dep": "2027-02-04",
+   "ret": "2027-02-11",
+   "price": 1466,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1475,
+   "airline": "Turkish Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Bengaluru",
+   "country": "India",
+   "region": "Asia",
+   "dep": "2027-01-23",
+   "ret": "2027-01-29",
+   "price": 1471,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1595,
+   "airline": "Air Canada and Emirates",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Durban",
@@ -5592,18 +5648,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Bangkok",
-   "country": "Thailand",
-   "region": "Asia",
-   "dep": "2027-02-27",
-   "ret": "2027-03-05",
+   "place": "Juneau",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-12",
+   "ret": "2027-02-18",
    "price": 1477,
    "usual": null,
-   "stops": 1,
-   "minutes": 1900,
-   "airline": "Saudia",
+   "stops": 2,
+   "minutes": 584,
+   "airline": "American and Alaska",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Kigali",
@@ -5662,32 +5718,46 @@
    "checked": "2026-12-24"
   },
   {
+   "place": "Surabaya",
+   "country": "Indonesia",
+   "region": "Asia",
+   "dep": "2027-02-08",
+   "ret": "2027-02-15",
+   "price": 1501,
+   "usual": null,
+   "stops": 3,
+   "minutes": 2375,
+   "airline": "Air Canada, Singapore Airlines, and United",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Djibouti",
    "country": "Djibouti",
    "region": "Other",
    "dep": "2027-01-25",
    "ret": "2027-02-02",
-   "price": 1504,
+   "price": 1503,
    "usual": 2374,
    "stops": 1,
    "minutes": 1120,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
-   "place": "Jaipur",
-   "country": "India",
+   "place": "Hong Kong",
+   "country": "Hong Kong",
    "region": "Asia",
-   "dep": "2027-05-09",
-   "ret": "2027-05-17",
-   "price": 1510,
+   "dep": "2027-01-31",
+   "ret": "2027-02-08",
+   "price": 1506,
    "usual": null,
    "stops": 1,
-   "minutes": 1225,
-   "airline": "Etihad",
+   "minutes": 1370,
+   "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "São Vicente",
@@ -5720,6 +5790,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "New Delhi",
+   "country": "India",
+   "region": "Asia",
+   "dep": "2027-05-06",
+   "ret": "2027-05-14",
+   "price": 1517,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1745,
+   "airline": "Cathay Pacific and Ethiopian",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Sibiu",
    "country": "Romania",
    "region": "Europe",
@@ -5735,18 +5819,32 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Da Nang",
-   "country": "Vietnam",
+   "place": "Hyderabad",
+   "country": "India",
    "region": "Asia",
-   "dep": "2027-05-23",
-   "ret": "2027-05-31",
-   "price": 1525,
+   "dep": "2027-02-25",
+   "ret": "2027-03-03",
+   "price": 1527,
    "usual": null,
    "stops": 2,
-   "minutes": 1295,
-   "airline": "Delta and Korean Air",
+   "minutes": 1570,
+   "airline": "Air Canada and Emirates",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Chennai",
+   "country": "India",
+   "region": "Asia",
+   "dep": "2027-01-28",
+   "ret": "2027-02-04",
+   "price": 1534,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1700,
+   "airline": "Ethiopian",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Addis Ababa",
@@ -5763,46 +5861,18 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Hyderabad",
-   "country": "India",
+   "place": "Da Nang",
+   "country": "Vietnam",
    "region": "Asia",
-   "dep": "2027-04-01",
-   "ret": "2027-04-10",
-   "price": 1537,
+   "dep": "2027-04-04",
+   "ret": "2027-04-13",
+   "price": 1547,
    "usual": null,
    "stops": 2,
-   "minutes": 1705,
-   "airline": "Ethiopian",
+   "minutes": 2175,
+   "airline": "Alaska and China Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Chennai",
-   "country": "India",
-   "region": "Asia",
-   "dep": "2027-01-28",
-   "ret": "2027-02-04",
-   "price": 1537,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1700,
-   "airline": "Ethiopian",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Shanghai",
-   "country": "China",
-   "region": "Asia",
-   "dep": "2027-01-21",
-   "ret": "2027-01-27",
-   "price": 1544,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1265,
-   "airline": "Korean Air",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Cape Town",
@@ -5819,18 +5889,18 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Juneau",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 1549,
+   "place": "Harbin",
+   "country": "China",
+   "region": "Asia",
+   "dep": "2027-02-28",
+   "ret": "2027-03-08",
+   "price": 1552,
    "usual": null,
-   "stops": 2,
-   "minutes": 1182,
-   "airline": "Alaska",
+   "stops": 3,
+   "minutes": 2190,
+   "airline": "Air Canada and Air China",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "place": "Chiang Mai",
@@ -5892,20 +5962,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Surabaya",
-   "country": "Indonesia",
-   "region": "Asia",
-   "dep": "2027-02-08",
-   "ret": "2027-02-15",
-   "price": 1558,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2375,
-   "airline": "Air Canada, Singapore Airlines, and United",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "Brunswick",
    "country": "United States",
    "region": "United States",
@@ -5946,7 +6002,7 @@
    "minutes": 1865,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Kilimanjaro",
@@ -5995,7 +6051,7 @@
    "place": "Tivat",
    "country": "Montenegro",
    "region": "Europe",
-   "dep": "2027-03-28",
+   "dep": "2027-03-27",
    "ret": "2027-04-05",
    "price": 1574,
    "usual": 2620,
@@ -6003,7 +6059,7 @@
    "minutes": 830,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "place": "Ulaanbaatar",
@@ -6017,7 +6073,7 @@
    "minutes": 1425,
    "airline": "Condor and MIAT",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Fernando de Noronha",
@@ -6046,6 +6102,20 @@
    "airline": "Air North",
    "src": "Google Flights",
    "checked": "2026-12-22"
+  },
+  {
+   "place": "Nadi",
+   "country": "Fiji",
+   "region": "Oceania",
+   "dep": "2027-02-25",
+   "ret": "2027-03-04",
+   "price": 1593,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1200,
+   "airline": "Fiji Airways and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Yangon",
@@ -6104,34 +6174,6 @@
    "url": "https://kiwi.com/u/mw9n6kkrrk",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Harbin",
-   "country": "China",
-   "region": "Asia",
-   "dep": "2027-03-01",
-   "ret": "2027-03-08",
-   "price": 1603,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2190,
-   "airline": "Air Canada and Air China",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Ho Chi Minh City",
-   "country": "Vietnam",
-   "region": "Asia",
-   "dep": "2027-04-05",
-   "ret": "2027-04-12",
-   "price": 1606,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1590,
-   "airline": "Air Canada and ANA",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Lahore",
@@ -6234,6 +6276,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Goa",
+   "country": "India",
+   "region": "Asia",
+   "dep": "2027-04-01",
+   "ret": "2027-04-08",
+   "price": 1634,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1185,
+   "airline": "Qatar Airways",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Macao",
    "country": "Macao",
    "region": "Asia",
@@ -6245,21 +6301,21 @@
    "minutes": 1965,
    "airline": "Delta, Korean Air, and WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Melbourne",
    "country": "Australia",
    "region": "Oceania",
-   "dep": "2027-02-22",
-   "ret": "2027-03-03",
-   "price": 1639,
+   "dep": "2027-01-31",
+   "ret": "2027-02-08",
+   "price": 1663,
    "usual": null,
    "stops": 2,
-   "minutes": 1555,
-   "airline": "Air Canada and Virgin Australia",
+   "minutes": 1670,
+   "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Windhoek",
@@ -6318,32 +6374,32 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Nadi",
-   "country": "Fiji",
+   "place": "Apia",
+   "country": "Samoa",
    "region": "Oceania",
-   "dep": "2027-01-31",
-   "ret": "2027-02-07",
-   "price": 1712,
+   "dep": "2027-02-20",
+   "ret": "2027-02-26",
+   "price": 1704,
    "usual": null,
-   "stops": 1,
-   "minutes": 1680,
-   "airline": "Air Canada and Fiji Airways",
+   "stops": 2,
+   "minutes": 1505,
+   "airline": "Alaska, Fiji Airways, and WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Phuket",
    "country": "Thailand",
    "region": "Asia",
-   "dep": "2027-03-04",
-   "ret": "2027-03-10",
+   "dep": "2027-04-12",
+   "ret": "2027-04-19",
    "price": 1727,
    "usual": null,
    "stops": 1,
-   "minutes": 1985,
+   "minutes": 1925,
    "airline": "Cathay Pacific",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Aqaba",
@@ -6360,32 +6416,18 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "New Delhi",
-   "country": "India",
+   "place": "Kathmandu",
+   "country": "Nepal",
    "region": "Asia",
-   "dep": "2027-04-02",
-   "ret": "2027-04-10",
-   "price": 1738,
+   "dep": "2027-01-24",
+   "ret": "2027-02-01",
+   "price": 1736,
    "usual": null,
    "stops": 1,
-   "minutes": 1675,
-   "airline": "EVA Air",
+   "minutes": 1700,
+   "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Adelaide",
-   "country": "Australia",
-   "region": "Oceania",
-   "dep": "2027-02-22",
-   "ret": "2027-03-03",
-   "price": 1740,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1710,
-   "airline": "Air Canada and Virgin Australia",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Aracaju",
@@ -6403,6 +6445,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Kolkata",
+   "country": "India",
+   "region": "Asia",
+   "dep": "2027-01-31",
+   "ret": "2027-02-07",
+   "price": 1744,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1675,
+   "airline": "IndiGo and Turkish Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Mauritius",
    "country": "Mauritius",
    "region": "Africa",
@@ -6418,32 +6474,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Kochi",
-   "country": "India",
+   "place": "Krong Siem Reap",
+   "country": "Cambodia",
    "region": "Asia",
-   "dep": "2027-02-20",
-   "ret": "2027-03-01",
-   "price": 1754,
+   "dep": "2027-02-25",
+   "ret": "2027-03-03",
+   "price": 1770,
    "usual": null,
-   "stops": 1,
-   "minutes": 1760,
-   "airline": "Saudia",
+   "stops": 3,
+   "minutes": 2150,
+   "airline": "Air Canada, Bangkok Airways, Singapore Airlines, and United",
    "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Cairns",
-   "country": "Australia",
-   "region": "Oceania",
-   "dep": "2027-01-31",
-   "ret": "2027-02-08",
-   "price": 1760,
-   "usual": 2868,
-   "stops": 2,
-   "minutes": 1843,
-   "airline": "Qantas",
-   "src": "Google Flights",
-   "checked": "2026-12-21"
+   "checked": "2026-12-26"
   },
   {
    "place": "Bujumbura",
@@ -6458,34 +6500,6 @@
    "airline": "Air Canada and Kenya Airways",
    "src": "Google Flights",
    "checked": "2026-12-25"
-  },
-  {
-   "place": "Goa",
-   "country": "India",
-   "region": "Asia",
-   "dep": "2027-04-01",
-   "ret": "2027-04-08",
-   "price": 1776,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1185,
-   "airline": "Qatar Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Canberra",
-   "country": "Australia",
-   "region": "Oceania",
-   "dep": "2027-02-21",
-   "ret": "2027-03-02",
-   "price": 1776,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1780,
-   "airline": "Air Canada and Virgin Australia",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Karachi",
@@ -6531,6 +6545,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Kochi",
+   "country": "India",
+   "region": "Asia",
+   "dep": "2027-04-05",
+   "ret": "2027-04-12",
+   "price": 1795,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1510,
+   "airline": "Air Canada and Emirates",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Salalah",
    "country": "Oman",
    "region": "Middle East",
@@ -6548,15 +6576,15 @@
    "place": "Tahiti",
    "country": "French Polynesia",
    "region": "Oceania",
-   "dep": "2027-02-19",
+   "dep": "2027-02-18",
    "ret": "2027-02-26",
-   "price": 1803,
+   "price": 1800,
    "usual": null,
    "stops": 2,
    "minutes": 1377,
    "airline": "Air France and Delta",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Iqaluit",
@@ -6586,20 +6614,6 @@
    "url": "https://kiwi.com/u/xy3tcb5j25",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Hobart",
-   "country": "Australia",
-   "region": "Oceania",
-   "dep": "2027-02-11",
-   "ret": "2027-02-17",
-   "price": 1814,
-   "usual": 2672,
-   "stops": 2,
-   "minutes": 1653,
-   "airline": "Qantas",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Gaziantep",
@@ -6647,32 +6661,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Krong Siem Reap",
-   "country": "Cambodia",
-   "region": "Asia",
-   "dep": "2027-03-18",
-   "ret": "2027-03-24",
-   "price": 1842,
-   "usual": null,
-   "stops": 2,
-   "minutes": 2070,
-   "airline": "Air Canada, Singapore Airlines, and United",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Gold Coast",
+   "place": "Adelaide",
    "country": "Australia",
    "region": "Oceania",
-   "dep": "2027-02-22",
-   "ret": "2027-03-03",
-   "price": 1844,
+   "dep": "2027-04-01",
+   "ret": "2027-04-09",
+   "price": 1838,
    "usual": null,
-   "stops": 2,
-   "minutes": 1575,
-   "airline": "Air Canada and Virgin Australia",
+   "stops": 1,
+   "minutes": 1760,
+   "airline": "Qatar Airways",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Tashkent",
@@ -6688,20 +6688,6 @@
    "url": "https://kiwi.com/u/6xkm5uw78c",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Kolkata",
-   "country": "India",
-   "region": "Asia",
-   "dep": "2027-04-01",
-   "ret": "2027-04-07",
-   "price": 1864,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1620,
-   "airline": "Air Canada and Emirates",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Kazan",
@@ -6731,20 +6717,6 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Apia",
-   "country": "Samoa",
-   "region": "Oceania",
-   "dep": "2027-02-20",
-   "ret": "2027-02-26",
-   "price": 1877,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1505,
-   "airline": "Alaska, Fiji Airways, and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Mersin",
@@ -6936,6 +6908,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Gold Coast",
+   "country": "Australia",
+   "region": "Oceania",
+   "dep": "2027-02-20",
+   "ret": "2027-03-01",
+   "price": 1957,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1685,
+   "airline": "Fiji Airways and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Kayseri",
    "country": "Türkiye",
    "region": "Middle East",
@@ -7014,55 +7000,41 @@
    "region": "Oceania",
    "dep": "2027-01-25",
    "ret": "2027-02-01",
-   "price": 2025,
+   "price": 2024,
    "usual": null,
    "stops": 2,
    "minutes": 1575,
    "airline": "Delta and Korean Air",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
-   "place": "Wellington",
-   "country": "New Zealand",
-   "region": "Oceania",
-   "dep": "2027-04-26",
-   "ret": "2027-05-03",
-   "price": 2065,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1690,
-   "airline": "Qantas and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Christchurch",
-   "country": "New Zealand",
-   "region": "Oceania",
-   "dep": "2027-04-19",
-   "ret": "2027-04-27",
-   "price": 2071,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1870,
-   "airline": "Qantas and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Kathmandu",
-   "country": "Nepal",
+   "place": "Ko Samui",
+   "country": "Thailand",
    "region": "Asia",
-   "dep": "2027-04-11",
-   "ret": "2027-04-19",
-   "price": 2076,
+   "dep": "2027-04-29",
+   "ret": "2027-05-06",
+   "price": 2037,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1590,
+   "airline": "Bangkok Airways and Qatar Airways",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Auckland",
+   "country": "New Zealand",
+   "region": "Oceania",
+   "dep": "2027-03-07",
+   "ret": "2027-03-16",
+   "price": 2056,
    "usual": null,
    "stops": 1,
-   "minutes": 1375,
-   "airline": "Emirates and flydubai",
+   "minutes": 1775,
+   "airline": "Air Canada, Air New Zealand, and United",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "El Calafate",
@@ -7090,35 +7062,21 @@
    "minutes": 1715,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
-   "place": "Ko Samui",
-   "country": "Thailand",
-   "region": "Asia",
-   "dep": "2027-04-26",
-   "ret": "2027-05-05",
-   "price": 2099,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1590,
-   "airline": "Bangkok Airways and Qatar Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Auckland",
+   "place": "Christchurch",
    "country": "New Zealand",
    "region": "Oceania",
-   "dep": "2027-02-18",
-   "ret": "2027-02-24",
-   "price": 2113,
+   "dep": "2027-04-19",
+   "ret": "2027-04-26",
+   "price": 2105,
    "usual": null,
    "stops": 2,
-   "minutes": 1640,
-   "airline": "Fiji Airways and WestJet",
+   "minutes": 2165,
+   "airline": "Air New Zealand and Qatar Airways",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Erzurum",
@@ -7136,6 +7094,34 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Wellington",
+   "country": "New Zealand",
+   "region": "Oceania",
+   "dep": "2027-04-24",
+   "ret": "2027-05-03",
+   "price": 2128,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1855,
+   "airline": "Fiji Airways and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Queenstown",
+   "country": "New Zealand",
+   "region": "Oceania",
+   "dep": "2027-04-19",
+   "ret": "2027-04-27",
+   "price": 2158,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1735,
+   "airline": "Air Canada and Air New Zealand",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Mogadishu",
    "country": "Somalia",
    "region": "Africa",
@@ -7150,6 +7136,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Udaipur",
+   "country": "India",
+   "region": "Asia",
+   "dep": "2027-03-28",
+   "ret": "2027-04-04",
+   "price": 2192,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1960,
+   "airline": "Air India and Etihad",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Freetown",
    "country": "Sierra Leone",
    "region": "Africa",
@@ -7162,20 +7162,6 @@
    "airline": "Royal Air Maroc and British Airways",
    "src": "Google Flights",
    "checked": "2026-12-25"
-  },
-  {
-   "place": "Perth",
-   "country": "Australia",
-   "region": "Oceania",
-   "dep": "2027-04-29",
-   "ret": "2027-05-05",
-   "price": 2207,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1715,
-   "airline": "Air Canada and Qantas",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Astana",
@@ -7193,18 +7179,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Queenstown",
-   "country": "New Zealand",
+   "place": "Koror",
+   "country": "Palau",
    "region": "Oceania",
-   "dep": "2027-04-19",
-   "ret": "2027-04-27",
-   "price": 2213,
+   "dep": "2027-02-13",
+   "ret": "2027-02-20",
+   "price": 2217,
    "usual": null,
    "stops": 2,
-   "minutes": 1815,
-   "airline": "Qantas and WestJet",
+   "minutes": 1695,
+   "airline": "Air Canada, Alaska, and China Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Constanța",
@@ -7222,18 +7208,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Koror",
-   "country": "Palau",
+   "place": "Hobart",
+   "country": "Australia",
    "region": "Oceania",
-   "dep": "2027-01-30",
-   "ret": "2027-02-06",
-   "price": 2221,
-   "usual": 3206,
-   "stops": 2,
-   "minutes": 1880,
-   "airline": "Alaska and China Airlines",
+   "dep": "2027-03-08",
+   "ret": "2027-03-15",
+   "price": 2237,
+   "usual": null,
+   "stops": 3,
+   "minutes": 2120,
+   "airline": "Porter Airlines, Qatar Airways, and Virgin Australia",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Rankin Inlet",
@@ -7250,6 +7236,34 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Perth",
+   "country": "Australia",
+   "region": "Oceania",
+   "dep": "2027-02-15",
+   "ret": "2027-02-22",
+   "price": 2307,
+   "usual": null,
+   "stops": 1,
+   "minutes": 2000,
+   "airline": "Cathay Pacific",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Funafuti",
+   "country": "Tuvalu",
+   "region": "Oceania",
+   "dep": "2027-04-01",
+   "ret": "2027-04-09",
+   "price": 2307,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1720,
+   "airline": "Fiji Airways and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Darwin",
    "country": "Australia",
    "region": "Oceania",
@@ -7264,18 +7278,60 @@
    "checked": "2026-12-24"
   },
   {
-   "place": "Udaipur",
-   "country": "India",
-   "region": "Asia",
-   "dep": "2027-03-25",
-   "ret": "2027-04-02",
-   "price": 2317,
+   "place": "Dunedin",
+   "country": "New Zealand",
+   "region": "Oceania",
+   "dep": "2027-02-18",
+   "ret": "2027-02-24",
+   "price": 2347,
    "usual": null,
-   "stops": 3,
-   "minutes": 1970,
-   "airline": "Air India, Porter Airlines, and Qatar Airways",
+   "stops": 2,
+   "minutes": 2070,
+   "airline": "Air Canada and Air New Zealand",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Canberra",
+   "country": "Australia",
+   "region": "Oceania",
+   "dep": "2027-03-08",
+   "ret": "2027-03-15",
+   "price": 2376,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1780,
+   "airline": "Air Canada and Virgin Australia",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Sitka",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2026-12-31",
+   "ret": "2027-01-06",
+   "price": 2394,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1253,
+   "airline": "Alaska",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Gan",
+   "country": "Maldives",
+   "region": "Asia",
+   "dep": "2027-01-31",
+   "ret": "2027-02-06",
+   "price": 2399,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1890,
+   "airline": "Air Canada, Qatar Airways, and SriLankan",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Chittagong",
@@ -7345,39 +7401,39 @@
    "ret": "2027-03-09",
    "price": 2463,
    "usual": null,
-   "stops": 2,
-   "minutes": 2810,
+   "stops": 3,
+   "minutes": 2730,
    "airline": "Air Canada, United, and Air Tahiti",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
-   "place": "Funafuti",
-   "country": "Tuvalu",
+   "place": "Cairns",
+   "country": "Australia",
    "region": "Oceania",
-   "dep": "2027-02-20",
-   "ret": "2027-02-26",
-   "price": 2561,
+   "dep": "2027-03-29",
+   "ret": "2027-04-06",
+   "price": 2539,
    "usual": null,
    "stops": 2,
-   "minutes": 1705,
-   "airline": "Air Canada, Fiji Airways, and WestJet",
+   "minutes": 1585,
+   "airline": "Air Canada and Virgin Australia",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
-   "place": "Gan",
-   "country": "Maldives",
-   "region": "Asia",
-   "dep": "2027-01-24",
-   "ret": "2027-01-30",
-   "price": 2570,
+   "place": "Rarotonga",
+   "country": "Cook Islands",
+   "region": "Oceania",
+   "dep": "2027-02-22",
+   "ret": "2027-03-01",
+   "price": 2581,
    "usual": null,
-   "stops": 3,
-   "minutes": 2030,
-   "airline": "Porter Airlines, Qatar Airways, and SriLankan",
+   "stops": 2,
+   "minutes": 1615,
+   "airline": "Air New Zealand and United",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Savusavu",
@@ -7395,18 +7451,46 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Rotorua",
+   "country": "New Zealand",
+   "region": "Oceania",
+   "dep": "2027-02-01",
+   "ret": "2027-02-08",
+   "price": 2596,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1425,
+   "airline": "Air New Zealand, United, and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Kiritimati",
+   "country": "Kiribati",
+   "region": "Oceania",
+   "dep": "2027-01-11",
+   "ret": "2027-01-20",
+   "price": 2659,
+   "usual": null,
+   "stops": 2,
+   "minutes": 2140,
+   "airline": "Air Canada and Fiji Airways",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Varanasi",
    "country": "India",
    "region": "Asia",
    "dep": "2027-01-31",
-   "ret": "2027-02-06",
-   "price": 2656,
+   "ret": "2027-02-07",
+   "price": 2682,
    "usual": null,
    "stops": 3,
    "minutes": 1990,
-   "airline": "Air India, Porter Airlines, and Qatar Airways",
+   "airline": "Air Canada, Air India, Porter Airlines, and Qatar Airways",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Nosy Be",
@@ -7451,20 +7535,6 @@
    "checked": "2026-12-18"
   },
   {
-   "place": "Rarotonga",
-   "country": "Cook Islands",
-   "region": "Oceania",
-   "dep": "2027-02-25",
-   "ret": "2027-03-03",
-   "price": 2740,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1690,
-   "airline": "Air Canada and Air New Zealand",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "Ndola",
    "country": "Zambia",
    "region": "Africa",
@@ -7485,13 +7555,13 @@
    "region": "Oceania",
    "dep": "2026-12-31",
    "ret": "2027-01-09",
-   "price": 2779,
+   "price": 2778,
    "usual": null,
-   "stops": 4,
-   "minutes": 1995,
-   "airline": "United and Air Tahiti",
+   "stops": 3,
+   "minutes": 2010,
+   "airline": "Air Canada, United, and Air Tahiti",
    "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-26"
   },
   {
    "place": "Boa Vista",
@@ -7507,20 +7577,6 @@
    "url": "https://kiwi.com/u/h8pvngp7tw",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Dunedin",
-   "country": "New Zealand",
-   "region": "Oceania",
-   "dep": "2027-02-06",
-   "ret": "2027-02-13",
-   "price": 2794,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1805,
-   "airline": "Fiji Airways, Air New Zealand, and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-18"
   },
   {
    "place": "Samarkand",
@@ -7567,6 +7623,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Rotuma",
+   "country": "Fiji",
+   "region": "Oceania",
+   "dep": "2027-01-11",
+   "ret": "2027-01-20",
+   "price": 2853,
+   "usual": null,
+   "stops": 3,
+   "minutes": 1475,
+   "airline": "Air Canada and Fiji Airways",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Suva",
    "country": "Fiji",
    "region": "Oceania",
@@ -7595,20 +7665,6 @@
    "url": "https://kiwi.com/u/xmdgg7pcb9",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Rotorua",
-   "country": "New Zealand",
-   "region": "Oceania",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 2920,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1500,
-   "airline": "Air Canada and Air New Zealand",
-   "src": "Google Flights",
-   "checked": "2026-12-18"
   },
   {
    "place": "Tartu",
@@ -7729,6 +7785,34 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Pohnpei",
+   "country": "Micronesia",
+   "region": "Oceania",
+   "dep": "2026-12-31",
+   "ret": "2027-01-06",
+   "price": 4052,
+   "usual": null,
+   "stops": 4,
+   "minutes": 2147,
+   "airline": "Air Canada and United",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Chuuk",
+   "country": "Micronesia",
+   "region": "Oceania",
+   "dep": "2026-12-31",
+   "ret": "2027-01-06",
+   "price": 4059,
+   "usual": null,
+   "stops": 5,
+   "minutes": 2007,
+   "airline": "United",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Pond Inlet",
    "country": "Canada",
    "region": "Canada",
@@ -7743,6 +7827,34 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Alice Springs",
+   "country": "Australia",
+   "region": "Oceania",
+   "dep": "2026-12-31",
+   "ret": "2027-01-06",
+   "price": 4213,
+   "usual": null,
+   "stops": 3,
+   "minutes": 2115,
+   "airline": "Air Canada and Qantas",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
+   "place": "Niue",
+   "country": "Niue",
+   "region": "Oceania",
+   "dep": "2026-12-31",
+   "ret": "2027-01-08",
+   "price": 4331,
+   "usual": null,
+   "stops": 2,
+   "minutes": 2140,
+   "airline": "Air Canada and Air New Zealand",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
+  },
+  {
    "place": "Resolute",
    "country": "Canada",
    "region": "Canada",
@@ -7755,6 +7867,20 @@
    "airline": "Canadian North and Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-25"
+  },
+  {
+   "place": "Norfolk Island",
+   "country": "Norfolk Island",
+   "region": "Oceania",
+   "dep": "2026-12-31",
+   "ret": "2027-01-06",
+   "price": 5016,
+   "usual": null,
+   "stops": 3,
+   "minutes": 1960,
+   "airline": "Air Canada and Qantas",
+   "src": "Google Flights",
+   "checked": "2026-12-26"
   },
   {
    "place": "Tamanrasset",
@@ -7780,18 +7906,18 @@
    "checked": "2026-12-24"
   },
   "niagarafallscanada": {
-   "name": "Cannery Lofts Niagara",
-   "rating": 4.6,
-   "night": 62.5,
+   "name": "Advance Inn",
+   "rating": 3.5,
+   "night": 44.5,
    "taxes": true,
-   "checked": "2026-12-16"
+   "checked": "2026-12-26"
   },
   "montrealcanada": {
-   "name": "Capsule Residence",
-   "rating": 3.6,
-   "night": 37,
+   "name": "Auberge Alt Hostel",
+   "rating": 4.5,
+   "night": 24.5,
    "taxes": true,
-   "checked": "2026-12-16"
+   "checked": "2026-12-26"
   },
   "londoncanada": {
    "name": "LuxSpace Properties",
