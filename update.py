@@ -649,7 +649,7 @@ def newsletter():
         who = f'<a href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral">{e(p[1] or "Unsplash")}</a>'
         link = f'{url}#/trip/{norm(t["place"] + t["country"])}'
         return (f'<h2 style="font:700 22px Arial,sans-serif;margin:28px 0 8px">{e(t["place"])}, {e(t["country"])}'
-                f'{f" <span style=color:#b3261e>{off(t)}% off</span>" if off(t) >= 15 else ""}</h2>'
+                f'{f" <span style=color:#b3261e>{off(t)}% below usual</span>" if off(t) >= 15 else ""}</h2>'
                 f'<a href="{e(link)}"><img src="{e(p[0])}&w=1200&h=720&fit=crop&auto=format&q=70" width="560" alt="{e(t["place"])}" style="width:100%;max-width:560px;border-radius:12px;display:block"></a>'
                 f'<p style="font:12px Arial,sans-serif;color:#777;margin:4px 0 8px">Photo: {who} / Unsplash</p>'
                 f'<p style="font:16px/1.5 Arial,sans-serif;margin:0 0 10px"><b>{money(t["price"])} return</b>{usual}, {day(t["dep"])} to {day(t["ret"])}{", nonstop" if t.get("stops") == 0 else ""}</p>'
@@ -677,6 +677,16 @@ def newsletter():
 # extra departure cities for guide pages: (Travelpayouts city code, name). Toronto's guides come from the nightly prices.
 GUIDE_FROM = [("NYC", "New York"), ("LON", "London"), ("LAX", "Los Angeles"), ("CHI", "Chicago"), ("YVR", "Vancouver"),
               ("YMQ", "Montreal"), ("BOS", "Boston"), ("SFO", "San Francisco"), ("SYD", "Sydney")]
+FONT_CSS = """@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(FONTSbarlow-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(FONTSbarlow-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(FONTSbarlow-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(FONTSbarlow-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(FONTSbarlow-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(FONTSbarlow-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(FONTSbarlow-semi-condensed-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(FONTSbarlow-semi-condensed-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(FONTSbarlow-semi-condensed-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(FONTSbarlow-semi-condensed-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}"""
 GUIDE_CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#13120d);--card:light-dark(#f6f5f1,#1f1d16);--ink:light-dark(#161513,#f5f1e4);--dim:light-dark(#5b574d,#b8b09c);--line:light-dark(#e3e0d7,#37332a)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,"Helvetica Neue",Arial,sans-serif}a{color:inherit}
 h1,h2,.br b{font-family:"Barlow Semi Condensed",Barlow,Arial,sans-serif;line-height:1.1}.w{max-width:1000px;margin:0 auto;padding:0 20px}
@@ -886,9 +896,8 @@ def guides():
         f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}">'
         f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}"><meta property="og:type" content="website">'
         + (f'<meta property="og:image" content="{e(img)}"><meta name="twitter:card" content="summary_large_image">' if img else "")
-        + f'<link rel="icon" href="{e(url)}favicon.svg"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">'
-        f'<style>{GUIDE_CSS}</style>{TPJS}</head><body><header><div class="w"><a class="br" href="{e(url)}">{LOGO}<b>Elective Travels</b></a>'
+        + f'<link rel="icon" href="{e(url)}favicon.svg">'
+        f'<style>{FONT_CSS.replace("FONTS", url + "fonts/")}{GUIDE_CSS}</style>{TPJS}</head><body><header><div class="w"><a class="br" href="{e(url)}">{LOGO}<b>Elective Travels</b></a>'
         f'<a class="cta alt" href="{e(url)}guides/">All places</a></div></header><main class="w">')
     foot = (f'</main><footer><div class="w"><p>Prices are return fares for 1 adult, found automatically and not guaranteed: always check the final price on the booking site. '
             'Some links earn us a commission at no extra cost to you.</p>'
@@ -950,7 +959,7 @@ def guides():
                     + f'<h2>Questions</h2>{"".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faq)}'
                     + '</div><aside class="box">'
                     + f'<div><span class="big">{money(t["price"])}</span>{was} return</div>'
-                    + (f'<span class="tag off">{off}% off</span>' if off >= 15 else "") + ('<span class="tag">Lowest price in 60 days</span>' if t.get("low60") else "")
+                    + (f'<span class="tag off">{off}% below usual</span>' if off >= 15 else "") + ('<span class="tag">Lowest we have seen in 60 days</span>' if t.get("low60") else "")
                     + f'<p>{day(t["dep"])} to {day(t["ret"])}, {nights} nights<br><span class="src">{e(how)}</span></p>'
                     + f'<div class="btns"><a class="cta" href="{e(app)}">See dates and book</a><a class="cta alt" href="{e(fly)}" target="_blank" rel="noopener sponsored">Book the flight</a></div>'
                     + '<ul class="lst">'
@@ -1072,8 +1081,8 @@ def card():
     pill(60, 60, "ELECTIVE TRAVELS", bold(34), gold, ink)
     if off(t) >= 15:
         f = bold(40)
-        w = dr.textlength(f"{off(t)}% OFF", font=f) + 40
-        pill(W - 60 - w, 56, f"{off(t)}% OFF", f, (200, 16, 46), white)
+        w = dr.textlength(f"{off(t)}% BELOW USUAL", font=f) + 40
+        pill(W - 60 - w, 56, f"{off(t)}% BELOW USUAL", f, (200, 16, 46), white)
     place, size = t["place"].split(",")[0], 150
     while dr.textlength(place, font=bold(size)) > W - 120 and size > 70:
         size -= 6
