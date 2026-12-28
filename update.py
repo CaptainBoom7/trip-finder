@@ -808,9 +808,17 @@ def multi():
     back = {}
     for c in ends:
         back[c] = fares(**{"from": c[3], "to": home})
+    import math
+    hp = next((c for c in pl.values() if c[0] == home), None)
+    def near(c):  # flying to a city a short train ride from home makes no sense (Toronto to Ottawa)
+        p = next((x for x in pl.values() if x[0] == c[3]), None)
+        if not (hp and p and p[4] is not None and hp[4] is not None):
+            return False
+        a1, a2, dl = math.radians(hp[4]), math.radians(p[4]), math.radians(p[5] - hp[5])
+        return 6371 * math.acos(min(1, math.sin(a1) * math.sin(a2) + math.cos(a1) * math.cos(a2) * math.cos(dl))) < 450
     found = []
     for path, hours in paths:
-        if path[0][3] == home or path[-1][3] == home:
+        if path[0][3] == home or path[-1][3] == home or near(path[0]) or near(path[-1]):
             continue
         nights = [3] * len(path) if len(path) < 4 else [3, 2, 2, 3]
         n = sum(nights)
