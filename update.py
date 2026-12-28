@@ -14,7 +14,7 @@ import csv, re, datetime as dt, json, os, pathlib, statistics, sys, time, unicod
 
 ROOT = pathlib.Path(__file__).resolve().parent
 API = os.environ.get("SERPAPI_URL", "https://serpapi.com")
-OUT, LOG = ROOT / "prices.json", ROOT / "history.csv"
+OUT, LOG, PHOTOS = ROOT / "prices.json", ROOT / "history.csv", ROOT / "photos.json"
 load = lambda p: json.loads(p.read_text("utf-8"))
 norm = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if c.isalnum())
 day = dt.date.fromisoformat
@@ -269,7 +269,7 @@ def photos():
     if not k:
         sys.exit("No Unsplash key. Add the UNSPLASH_KEY secret on GitHub, or save the key in ~/.trip-finder-unsplash.")
     c, d, today = load(ROOT / "config.json"), load(OUT), dt.date.today()
-    have = d.get("photos", {})
+    have = load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})  # photos live in their own file, so the hourly photo run never touches prices
     old, retry = (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat(), (today - dt.timedelta(7)).isoformat()
     want_n, keep_n = c.get("photos_min", 5), c.get("photos_max", 8)
     off = lambda t: 1 - t["price"] / t["usual"] if t.get("usual") else 0
@@ -286,9 +286,12 @@ def photos():
     cap, calls, left, limit, done = c.get("photo_searches_per_run", 4000), 0, 99, 50, 0
     text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
                                *[t.get("title", "") for t in x.get("tags") or []]])
+    bare = sum(1 for p, co, _ in todo if not (have.get(norm(p + co)) or {}).get("p"))
     for p, co, where in todo:
         if calls >= cap or left <= 1:
             break
+        had = bool((have.get(norm(p + co)) or {}).get("p"))
+        bare -= 0 if had else 1
         name = p.split(",")[0].strip()
         want, home = norm(name), co in ("Canada", "United States")
         hint = norm(where or co) if home and want in SAME_NAME else ""
@@ -300,6 +303,8 @@ def photos():
         try:
             for i, q in enumerate(queries):
                 if (i and len(got) + len(night) >= keep_n and "nightlife" not in q) or calls >= cap or left <= 1:
+                    break
+                if i and len(got) >= 1 and left - 1 <= min(bare, cap - calls):  # more searches here would leave places with no photo at all
                     break
                 calls += 1
                 res, left, limit = unsplash(q, k)
@@ -336,10 +341,9 @@ def photos():
         have[norm(p + co)] = {"checked": today.isoformat(), "n": 2, "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
                                                            (x.get("user") or {}).get("username") or ""] for x in pick]}
         done += 1
-    d["photos"] = have
-    tmp = OUT.with_suffix(".tmp")
-    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
-    tmp.replace(OUT)
+    tmp = PHOTOS.with_suffix(".tmp")
+    tmp.write_text(json.dumps(have, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    tmp.replace(PHOTOS)
     full = sum(1 for v in have.values() if len(v["p"]) >= want_n)
     print(f"Photos: {done} places checked with {calls} calls ({left} left this hour). {full} of {len(have)} places have {want_n}+ photos.")
 
@@ -371,15 +375,17 @@ def tags():
     seen, todo = set(), []
     for t in d["trips"] + d.get("ground", {}).get("trips", []):
         kk = norm(t["place"] + t["country"])
-        if kk in seen or (kk in have and have[kk].get("checked", "") >= old):
+        h = have.get(kk) or {}
+        if kk in seen or (h.get("n") == 2 and h.get("checked", "") >= (old if "v" in h else (today - dt.timedelta(14)).isoformat())):
             continue
         seen.add(kk)
         a = (ap.get(kk) or "").split(":")
         city, st = ((a[1] if len(a) > 1 else "").split(", ") + [""])[:2]
         p = re.sub(r" (Municipality|Province)$", "", t["place"].split(",")[0])
         home = t["country"] in ("Canada", "United States")
-        cand = ([f"{city} ({st})"] if st else []) + ([f"{p} ({t.get('where')})"] if t.get("where") else []) + [f"{p} ({t['country']})"]
-        cand += [] if home and (st or t.get("where")) else [p]
+        shared = home and norm(p) in SAME_NAME  # London, Ontario must not get London, England's guide
+        cand = ([f"{city} ({st})"] if st else []) + ([city] if city and city != p and not (home and norm(city) in SAME_NAME) else [])
+        cand += ([f"{p} ({t.get('where')})"] if t.get("where") else []) + [f"{p} ({t['country']})"] + ([] if shared else [p])
         todo.append((kk, cand))
     done = 0
     for i in range(0, min(len(todo), 400), 10):
@@ -407,12 +413,12 @@ def tags():
                 if not x.get("revisions"):
                     cut_off = True  # the answer was too big and left this page out: try again next run
                 elif len(body) > 3000:
-                    have[kk] = {"checked": today.isoformat(), "v": x["title"], **interest(body)}
+                    have[kk] = {"checked": today.isoformat(), "n": 2, "v": x["title"], **interest(body)}
                     done += 1
                     break
             else:
                 if not cut_off:
-                    have[kk] = {"checked": today.isoformat()}
+                    have[kk] = {"checked": today.isoformat(), "n": 2}
         time.sleep(1)
     d["tags"] = have
     tmp = OUT.with_suffix(".tmp")
@@ -468,7 +474,7 @@ def card():
     """card.png (1080 x 1350) and caption.txt for the day's best trip, to post on Instagram, TikTok or Shorts."""
     from PIL import Image, ImageDraw, ImageFont, ImageOps
     d, today = load(OUT), dt.date.today().isoformat()
-    photos, home = d.get("photos", {}), d.get("home", "Toronto")
+    photos, home = (load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})), d.get("home", "Toronto")
     off = lambda t: round((1 - t["price"] / t["usual"]) * 100) if t.get("usual") else 0
     pic = lambda t: (photos.get(norm(t["place"] + t["country"])) or {}).get("p") or []
     trips = [t for t in d["trips"] if t["dep"] > today and t["country"] != d.get("home_country", "Canada")]
