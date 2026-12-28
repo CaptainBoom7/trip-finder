@@ -699,7 +699,7 @@ h1{font-size:clamp(34px,6vw,56px);margin:24px 0 6px}.sub{color:var(--dim);margin
 h2{font-size:28px;margin:34px 0 10px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:15px}.src{font-size:13px;color:var(--dim)}
 .sim{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.sim a{padding:14px;border:1px solid var(--line);border-radius:12px;text-decoration:none}.sim b{display:block}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}footer{margin-top:50px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--dim)}footer a{margin-right:14px;display:inline-block}
-.idx{columns:3 220px;gap:24px}.idx a{display:flex;justify-content:space-between;gap:8px;padding:5px 0;text-decoration:none;break-inside:avoid;border-bottom:1px solid var(--line)}"""
+.idx{columns:3 220px;gap:24px}.idx a{display:flex;justify-content:space-between;gap:8px;padding:5px 0;text-decoration:none;break-inside:avoid;border-bottom:1px solid var(--line)}.hk{font:700 21px/1.25 'Barlow Semi Condensed',sans-serif;margin:4px 0 8px}"""
 LOGO = ('<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#ffd500"/><path fill="#161513" d="M18 13H59a3 3 0 0 1 3 3V48a3 3 0 0 1-3 3H18L2 38V26Z"/>'
         '<circle cx="11.5" cy="32" r="3.4" fill="#ffd500"/><path fill="#ffd500" fill-rule="evenodd" d="M19 22H28V42H23.2V27H19ZM36 22H41.5a4 4 0 0 1 4 4V38a4 4 0 0 1-4 4H36a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4ZM37 26.6V37.4H40.5V26.6ZM48 22H57V42H52.2V27H48Z"/></svg>')
 # the same privacy rule as the app: the partner script loads after an OK, or outside Europe unless the visitor said no
@@ -707,6 +707,29 @@ TPJS = ("<script>(function(){try{var c=JSON.parse(localStorage.getItem('et-conse
         "eu=!z||/^(Europe\\/|UTC|GMT|Etc\\/)/.test(z)||/^Atlantic\\/(Canary|Madeira|Azores|Reykjavik|Faroe)$/.test(z)||/^Asia\\/(Nicosia|Famagusta)$/.test(z);"
         "if(c==='all'||(!eu&&c!=='nec'&&!navigator.globalPrivacyControl)){var s=document.createElement('script');s.async=1;s.setAttribute('data-cmp-ab','2');"
         "s.src='https://tp-em.com/NjI3Mjkw.js?t=627290';document.head.appendChild(s)}}catch(e){}})()</script>")
+LIKEP = {"beach": "the beaches", "night": "the nightlife", "nature": "the views", "adventure": "the hikes", "food": "the food", "fashion": "the shopping",
+         "history": "the old streets", "arts": "the live music and art", "sports": "the game days", "chill": "the slow days"}
+NEG = re.compile(r"povert|slum|shanty|unemploy|crime|criminal|murder|violen|danger|unsafe|pollut|homeless|corrupt|\bwars?\b|earthquake|disaster|drug|cartel|gang|terror|robber|theft|kidnap|prostitut|squalid|filth|dirty|ugly|boring|depress|declin|decay|neglect|avoid|scam|beggar|riot|protest|massacre|genocide|conquista|slaver|coloni[sz]|refugee|famine|epidemic|disease|stuffy|dusty|drab|bland|gritty|seedy|run-down|sketchy|shabby|grim\b|unwise|caution|careful|beware|warn|harass|pickpocket", re.I)
+DRY = re.compile(r"population|inhabitants|million (?:people|residents)|residents|\((?:19|20)\d\d\)|metropolitan|metro area|census|county seat|square (?:km|kilomet|mile)|economic hub|transportation|seaway|agricultur|industr", re.I)
+FUN = re.compile(r"beach|nightlife|\bbars?\b|\bclubs?\b|party|food|cuisine|festival|music|\bart|vibrant|lively|famous|known for|best|beautiful|stunning|popular|\bfun\b|young|student|cheap|budget|surf|hik|island|lake|mountain|views?\b|market|shopping|culture|charm|relax|warm|sun|theme park|museum|canal|river|park", re.I)
+
+
+def upbeat(text, n=3):
+    """The guide intro, upbeat: the opening sentence plus the liveliest others, without gloomy lines (poverty, crime, wars) or dry ones (population, census)."""
+    t = re.sub(r"\b(St|Dr|Mt|Ave|e\.g|i\.e|approx|ca|vs|U\.S|Jr|Ft)\.|(?<=\d)\.(?=\d)|\b[A-Z]\.(?=\s?[A-Z]\.|,)", lambda m: m.group(0).replace(".", "\u2024"), text or "")
+    a = [x.strip().replace("\u2024", ".") for x in re.findall(r"[^.!?]+(?:[.!?]+[\"')]?(?=\s|$)|$)", t)]
+    ok = [(i, x) for i, x in enumerate(a) if 25 < len(x) < 300 and re.match(r"[A-Z0-9\"'(]", x) and not NEG.search(x) and not DRY.search(x)]
+    best = sorted(ok, key=lambda z: -(len(FUN.findall(z[1])) + (2 if z[0] == 0 else 0)))[:n]
+    return " ".join(x for _, x in sorted(best))
+
+
+def hook(g):
+    """'Come for the beaches, stay for the nightlife.' Museums and history show up in every guide, so they count for less here."""
+    w = {"arts": .5, "history": .6}
+    p = [LIKEP[k] for k, v in sorted(((k, g.get(k, 0) * w.get(k, 1)) for k in LIKEP), key=lambda z: -z[1]) if v >= 1.5][:3]
+    return "" if not p else f"Come for {p[0]}." if len(p) == 1 else f"Come for {p[0]}, stay for {' and '.join(p[1:])}."
+
+
 NICE = {"beach": "Beaches", "night": "Nightlife", "nature": "Nature", "adventure": "Outdoor adventure", "food": "Food", "fashion": "Shopping",
         "history": "History and culture", "arts": "Arts and music", "sports": "Sports", "chill": "Chill and wellness"}
 
@@ -925,7 +948,9 @@ def guides():
                         if st.get("name") else f"https://www.booking.com/searchresults.html?ss={urllib.parse.quote(t['place'] + ', ' + t['country'])}&checkin={t['dep']}&checkout={t['ret']}&group_adults=1&no_rooms=1&group_children=0&selected_currency={cur}")
             app = f"{url}#/trip/{kk}" if not sub else f"{url}?from={origin}#/trip/{kk}"
             img = (pics[0][0] + "&w=1600&h=800&fit=crop&auto=format&q=70") if pics else ""
-            likes = [NICE[x] for x, v in sorted(((x, g.get(x, 0)) for x in NICE), key=lambda z: -z[1]) if v >= 1.5][:4]
+            lk = [x for x, v in sorted(((x, g.get(x, 0)) for x in NICE), key=lambda z: -z[1]) if v >= 1.5][:4]
+            likes, hk, intro = [NICE[x] for x in lk], hook(g), upbeat(g.get("intro"))
+            fun = sorted(g.get("sights") or [], key=lambda z: {"do": 0, "drink": 1, "see": 2}.get(z[0], 3))
             sim = sorted((x for x in regions.get(t.get("region") or "Other", []) if x is not t), key=lambda x: abs(x["price"] - t["price"]))[:6]
             local = t["country"] == home_country
             title = f"Cheap flights from {home} to {t['place']}, {t['country']}: {money(t['price'])} return | Elective Travels"
@@ -952,10 +977,10 @@ def guides():
                     + (f'<figure class="hero"><img src="{e(img)}" alt="{e((pics[0][5] if len(pics[0]) > 5 and pics[0][5] else t["place"]))}" width="1600" height="800">{credit}</figure>' if img else "")
                     + f'<h1>Cheap trips to {e(t["place"])}</h1><p class="sub">{e(t["country"])} · return from {e(home)} · prices checked {dt.date.fromisoformat(t.get("checked") or today.isoformat()).strftime("%B %-d, %Y")}</p>'
                     + '<div class="grid"><div>'
-                    + (f'<h2>About {e(t["place"])}</h2><p>{e(g["intro"])}</p><p class="src">From <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, '
-                       'shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Shortened.</p>' if g.get("intro") and g.get("v") else "")
-                    + (f'<h2>Good for</h2><div class="chips">{"".join(f"<span>{e(x)}</span>" for x in likes)}</div>' if likes else "")
-                    + (f'<h2>Worth seeing and doing</h2><ul>{"".join(f"<li>{e(n)}</li>" for _, n in g["sights"])}</ul>' if g.get("sights") else "")
+                    + (f'<h2>Why go to {e(t["place"])}</h2>' + (f'<p class="hk">{e(hk)}</p>' if hk else '') + f'<p>{e(intro)}</p><p class="src">From <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, '
+                       'shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Shortened.</p>' if intro and g.get("v") else "")
+                    + (f'<h2>Best for</h2><div class="chips">{"".join(f"<span>{e(x)}</span>" for x in likes)}</div>' if likes else "")
+                    + (f'<h2>Things to do in {e(t["place"])}</h2><ul>{"".join(f"<li>{e(n)}</li>" for _, n in fun)}</ul>' if fun else "")
                     + f'<h2>Questions</h2>{"".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faq)}'
                     + '</div><aside class="box">'
                     + f'<div><span class="big">{money(t["price"])}</span>{was} return</div>'
