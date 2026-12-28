@@ -68,7 +68,7 @@ jobs:
           cp places.json photos.json candidates.json review.html _site/ 2>/dev/null || true
           cp -r guides _site/ 2>/dev/null || true
           cp -r fonts _site/ 2>/dev/null || true
-          cp sitemap.xml favicon.svg world.svg now.json multi.json sw.js manifest.json icon-192.png icon-512.png _site/ 2>/dev/null || true
+          cp sitemap.xml robots.txt favicon.svg world.svg now.json multi.json sw.js manifest.json icon-192.png icon-512.png _site/ 2>/dev/null || true
           cp google*.html _site/ 2>/dev/null || true
           cp card.png caption.txt newsletter.html _site/ 2>/dev/null || true
       - uses: actions/upload-pages-artifact@v5
