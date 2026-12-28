@@ -278,6 +278,8 @@ def unsplash(q, k, page=1):
             return json.load(r).get("results", []), int(h.get("X-Ratelimit-Remaining") or 99), int(h.get("X-Ratelimit-Limit") or 50)
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Unsplash said {e.code}" + (" (check the UNSPLASH_KEY secret)" if e.code in (401, 403) else " (hourly limit)" if e.code == 429 else ""))
+    except (OSError, ValueError) as e:  # dropped connection or bad reply: stop searching this run, keep what was found
+        raise RuntimeError(f"Unsplash could not be reached: {e}")
 
 
 CANDS = ROOT / "candidates.json"
@@ -315,6 +317,13 @@ def photos():
     votes, cands = picks(c), (load(CANDS) if CANDS.exists() else {})
     reviewed = lambda kk: bool((votes.get(kk) or {}).get("y") or (votes.get(kk) or {}).get("n"))
     voted = lambda kk: {str(x[4]) for x in (votes.get(kk) or {}).get("y", []) if len(x) > 4} | {str(i) for i in (votes.get(kk) or {}).get("n", [])}
+    approve = c.get("photos_need_approval", True)
+    if approve:  # nothing goes on the site until you say yes: earlier automatic picks become photos to review instead
+        for kk in [x for x in have if not reviewed(x)]:
+            cc = cands.setdefault(kk, {"pg": 1, "c": []})
+            ids = {pid(x[0]) for x in cc["c"]}
+            cc["c"] = ([(list(x[:4]) + ["", "", "", ""])[:4] + ["", ""] for x in have[kk].get("p", []) if pid(x[0]) not in ids] + cc["c"])[:30]
+            del have[kk]
     ap = json.loads(re.search(r"const AP=(\{.*?\});", (ROOT / "index.html").read_text("utf-8")).group(1))
     lum = lambda h: (lambda r, g, b: (.299 * r + .587 * g + .114 * b) / 255)(*[int(h[i:i + 2], 16) for i in (1, 3, 5)]) if re.fullmatch(r"#[0-9a-fA-F]{6}", h or "") else .5
     old, retry = (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat(), (today - dt.timedelta(7)).isoformat()
@@ -329,12 +338,12 @@ def photos():
         if kk in seen:
             continue
         seen.add(kk)
-        auto = not reviewed(kk) and (not h or h.get("n") != 3 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry))
+        auto = not approve and not reviewed(kk) and (not h or h.get("n") != 3 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry))
         cc = cands.get(kk)  # photos for you to review: needed once per place, and again when you have voted on them all without 5 yeses
-        more = cc is None or (reviewed(kk) and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", [])))
+        more = cc is None or (not cc.get("c") and cc.get("pg", 1) < 8) or (reviewed(kk) and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", [])))
         if auto or more:
             todo.append((p, co, where, auto))
-    todo.sort(key=lambda x: (not reviewed(norm(x[0] + x[1])), len((have.get(norm(x[0] + x[1])) or {}).get("p", [])) >= 3, not x[3]))  # places you are reviewing, then places with no photos
+    todo.sort(key=lambda x: (not reviewed(norm(x[0] + x[1])), bool((cands.get(norm(x[0] + x[1])) or {}).get("c")) or len((have.get(norm(x[0] + x[1])) or {}).get("p", [])) >= 3, not x[3]))  # places you are reviewing, then places with nothing to show
     cap, calls, left, limit, done = c.get("photo_searches_per_run", 4000), 0, 99, 50, 0
     text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
                                *[t.get("title", "") for t in x.get("tags") or []]])
@@ -354,9 +363,10 @@ def photos():
         party = want in PARTY and not (home and want in SAME_NAME)
         queries = [f"{name} {where or co}"] + ([f"{name} nightlife"] if party else []) + [f"{name} {hint or 'city'}", f"{name} {hint} travel".replace("  ", " ")]
         got, night, ids, kk = [], [], set(), norm(p + co)
-        page = 1 if auto or kk not in cands else cands[kk].get("pg", 1) + 1
+        n = 1 if auto or kk not in cands else cands[kk].get("pg", 1) + 1  # how many times this place has been searched for review photos
+        page = 1 if n == 1 else (n - 1) // len(queries) + 1
         if not auto:
-            queries = queries[:1]  # only more photos to review: one search, the next page of results
+            queries = [queries[(n - 1) % len(queries)]]  # one search: each new try uses the next wording, then the next page of results
         try:
             for i, q in enumerate(queries):
                 if (i and len(got) + len(night) >= keep_n and "nightlife" not in q) or calls >= cap or left <= 1:
@@ -382,7 +392,7 @@ def photos():
         new_c = [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "", (x.get("user") or {}).get("username") or "",
                   (x.get("links") or {}).get("download_location", ""), (x.get("alt_description") or x.get("description") or "")[:90]] for x in night + got]
         have_ids = {pid(x[0]) for x in old_c}
-        cands[kk] = {"pg": page, "c": (old_c + [x for x in new_c if pid(x[0]) not in have_ids and pid(x[0]) not in no])[:30]}
+        cands[kk] = {"pg": n, "c": (old_c + [x for x in new_c if pid(x[0]) not in have_ids and pid(x[0]) not in no])[:30]}
         if not auto:
             done += 1
             continue
@@ -402,7 +412,7 @@ def photos():
                     calls += 1
                     urllib.request.urlopen(urllib.request.Request((x.get("links") or {}).get("download_location", ""),
                                            headers={"Authorization": f"Client-ID {k}", "User-Agent": "trip-finder/1.0"}), timeout=20).close()
-                except (urllib.error.URLError, ValueError, TimeoutError):
+                except (OSError, ValueError):  # any network hiccup: skip it, never stop the run
                     pass
         have[norm(p + co)] = {"checked": today.isoformat(), "n": 3, "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
                                                            (x.get("user") or {}).get("username") or ""] for x in pick]}
@@ -419,7 +429,7 @@ def photos():
                             calls += 1
                             urllib.request.urlopen(urllib.request.Request(dl, headers={"Authorization": f"Client-ID {k}", "User-Agent": "trip-finder/1.0"}), timeout=20).close()
                             used.add(i)
-                        except (urllib.error.URLError, ValueError, TimeoutError):
+                        except (OSError, ValueError):  # any network hiccup: skip it, never stop the run
                             pass
             have[kk] = {"checked": today.isoformat(), "n": 3, "p": ys, "r": 1, "dl": sorted(used)}
     tmp = PHOTOS.with_suffix(".tmp")

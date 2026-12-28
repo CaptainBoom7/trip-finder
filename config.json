@@ -98,5 +98,7 @@
   "1567784055803-b9d0a50d88e3",
   "1745651492599-2ff7fd545911"
  ],
- "_photo_block_how": "Photos that do not show the place. Paste the number from a photo's address (after photo-) to hide it for good."
+ "_photo_block_how": "Photos that do not show the place. Paste the number from a photo's address (after photo-) to hide it for good.",
+ "photos_need_approval": true,
+ "_photos_need_approval_help": "true: only photos you said yes to on review.html go on the site. false: the site picks photos itself until you vote."
 }
