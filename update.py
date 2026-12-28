@@ -693,7 +693,7 @@ LOGO = ('<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64
 TPJS = ("<script>(function(){try{var c=JSON.parse(localStorage.getItem('et-consent')||'null'),z=Intl.DateTimeFormat().resolvedOptions().timeZone||'',"
         "eu=!z||/^(Europe\\/|UTC|GMT|Etc\\/)/.test(z)||/^Atlantic\\/(Canary|Madeira|Azores|Reykjavik|Faroe)$/.test(z)||/^Asia\\/(Nicosia|Famagusta)$/.test(z);"
         "if(c==='all'||(!eu&&c!=='nec'&&!navigator.globalPrivacyControl)){var s=document.createElement('script');s.async=1;s.setAttribute('data-cmp-ab','2');"
-        "s.src='https://tp-em.com/NjI2Nzky.js?t=626792';document.head.appendChild(s)}}catch(e){}})()</script>")
+        "s.src='https://tp-em.com/NjI3Mjkw.js?t=627290';document.head.appendChild(s)}}catch(e){}})()</script>")
 NICE = {"beach": "Beaches", "night": "Nightlife", "nature": "Nature", "adventure": "Outdoor adventure", "food": "Food", "fashion": "Shopping",
         "history": "History and culture", "arts": "Arts and music", "sports": "Sports", "chill": "Chill and wellness"}
 
