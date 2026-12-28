@@ -26,7 +26,7 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         env:
-          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
+          UNSPLASH_KEY: ${{ secrets.UNSPLASH_KEY }}
         run: python3 update.py --photos
       - name: Refresh prices
         if: github.event_name != 'push'
