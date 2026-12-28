@@ -41,13 +41,18 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: python3 update.py --places
+      - name: Price multi-city trips
+        if: github.event_name != 'push'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python3 update.py --multi
       - name: Save prices
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add prices.json history.csv
-          for f in places.json photos.json candidates.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in places.json photos.json candidates.json multi.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet || git commit -m "Update prices"
           git pull --rebase
           git push
@@ -62,7 +67,7 @@ jobs:
           mkdir -p _site && cp index.html prices.json config.json _site/
           cp places.json photos.json candidates.json review.html _site/ 2>/dev/null || true
           cp -r guides _site/ 2>/dev/null || true
-          cp sitemap.xml favicon.svg world.svg now.json sw.js manifest.json icon-192.png icon-512.png _site/ 2>/dev/null || true
+          cp sitemap.xml favicon.svg world.svg now.json multi.json sw.js manifest.json icon-192.png icon-512.png _site/ 2>/dev/null || true
           cp google*.html _site/ 2>/dev/null || true
           cp card.png caption.txt newsletter.html _site/ 2>/dev/null || true
       - uses: actions/upload-pages-artifact@v5
