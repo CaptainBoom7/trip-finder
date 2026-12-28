@@ -701,6 +701,156 @@ NICE = {"beach": "Beaches", "night": "Nightlife", "nature": "Nature", "adventure
         "history": "History and culture", "arts": "Arts and music", "sports": "Sports", "chill": "Chill and wellness"}
 
 
+# overland legs for multi-city trips: (city, country, city, country, mode, hours by the usual fastest bus, train or ferry)
+LEGS = [
+ ("Barcelona","Spain","Nice","France","train",7.5),("Barcelona","Spain","Valencia","Spain","train",3),("Barcelona","Spain","Madrid","Spain","train",2.5),
+ ("Barcelona","Spain","Marseille","France","train",4.5),("Madrid","Spain","Valencia","Spain","train",2),("Madrid","Spain","Seville","Spain","train",2.5),
+ ("Madrid","Spain","Granada","Spain","train",3.5),("Madrid","Spain","Málaga","Spain","train",2.5),("Seville","Spain","Granada","Spain","bus",3),
+ ("Seville","Spain","Málaga","Spain","train",2),("Granada","Spain","Málaga","Spain","bus",1.5),("Seville","Spain","Lisbon","Portugal","bus",7),
+ ("Lisbon","Portugal","Porto","Portugal","train",3),("Lisbon","Portugal","Faro","Portugal","bus",3),("Madrid","Spain","Lisbon","Portugal","bus",8),
+ ("Paris","France","Brussels","Belgium","train",1.5),("Paris","France","London","United Kingdom","train",2.5),("Paris","France","Amsterdam","Netherlands","train",3.5),
+ ("Paris","France","Lyon","France","train",2),("Paris","France","Bordeaux","France","train",2),("Paris","France","Strasbourg","France","train",2),
+ ("Lyon","France","Nice","France","train",5),("Lyon","France","Geneva","Switzerland","train",2),("Lyon","France","Marseille","France","train",2),
+ ("Nice","France","Marseille","France","train",2.5),("Nice","France","Milan","Italy","train",5),("Brussels","Belgium","Amsterdam","Netherlands","train",2),
+ ("Brussels","Belgium","London","United Kingdom","train",2),("Amsterdam","Netherlands","Berlin","Germany","train",6),("Amsterdam","Netherlands","Cologne","Germany","train",3),
+ ("Cologne","Germany","Frankfurt","Germany","train",1),("Frankfurt","Germany","Munich","Germany","train",3.5),("Berlin","Germany","Prague","Czechia","train",4.5),
+ ("Berlin","Germany","Hamburg","Germany","train",2),("Hamburg","Germany","Copenhagen","Denmark","train",5),("Copenhagen","Denmark","Stockholm","Sweden","train",5),
+ ("Stockholm","Sweden","Oslo","Norway","train",6),("Oslo","Norway","Bergen","Norway","train",7),("Munich","Germany","Prague","Czechia","bus",4.5),
+ ("Munich","Germany","Salzburg","Austria","train",1.5),("Munich","Germany","Vienna","Austria","train",4),("Munich","Germany","Zurich","Switzerland","train",3.5),
+ ("Zurich","Switzerland","Milan","Italy","train",3.5),("Zurich","Switzerland","Geneva","Switzerland","train",3),("Prague","Czechia","Vienna","Austria","train",4),
+ ("Prague","Czechia","Kraków","Poland","bus",7),("Vienna","Austria","Budapest","Hungary","train",2.5),("Vienna","Austria","Salzburg","Austria","train",2.5),
+ ("Vienna","Austria","Bratislava","Slovakia","train",1),("Budapest","Hungary","Bratislava","Slovakia","train",2.5),("Budapest","Hungary","Zagreb","Croatia","bus",5),
+ ("Budapest","Hungary","Kraków","Poland","bus",7),("Kraków","Poland","Warsaw","Poland","train",2.5),("Warsaw","Poland","Berlin","Germany","train",5.5),
+ ("Zagreb","Croatia","Ljubljana","Slovenia","train",2.5),("Ljubljana","Slovenia","Venice","Italy","bus",3.5),("Zagreb","Croatia","Split","Croatia","bus",5),
+ ("Split","Croatia","Dubrovnik","Croatia","bus",4.5),("Dubrovnik","Croatia","Kotor","Montenegro","bus",2.5),("Milan","Italy","Venice","Italy","train",2.5),
+ ("Venice","Italy","Florence","Italy","train",2),("Florence","Italy","Rome","Italy","train",1.5),("Rome","Italy","Naples","Italy","train",1.5),
+ ("Milan","Italy","Florence","Italy","train",2),("Milan","Italy","Rome","Italy","train",3),("Bologna","Italy","Venice","Italy","train",1.5),
+ ("Bologna","Italy","Milan","Italy","train",1),("Bologna","Italy","Florence","Italy","train",1),("London","United Kingdom","Edinburgh","United Kingdom","train",4.5),
+ ("London","United Kingdom","Manchester","United Kingdom","train",2),("Edinburgh","United Kingdom","Glasgow","United Kingdom","train",1),
+ ("Manchester","United Kingdom","Edinburgh","United Kingdom","train",3.5),("Dublin","Ireland","Belfast","United Kingdom","bus",2),
+ ("Athens","Greece","Thessaloniki","Greece","train",4.5),
+ ("New York","United States","Boston","United States","bus",4),("New York","United States","Philadelphia","United States","train",1.5),
+ ("New York","United States","Washington, D.C.","United States","train",3.5),("Philadelphia","United States","Washington, D.C.","United States","train",2),
+ ("Boston","United States","Montreal","Canada","bus",7),("Montreal","Canada","Quebec City","Canada","train",3),("Montreal","Canada","Ottawa","Canada","train",2),
+ ("Los Angeles","United States","San Diego","United States","train",3),("Los Angeles","United States","Las Vegas","United States","bus",5),
+ ("Vancouver","Canada","Seattle","United States","bus",4),("Seattle","United States","Portland","United States","train",3.5),("Vancouver","Canada","Victoria","Canada","ferry",3.5),
+ ("Miami","United States","Orlando","United States","bus",4),("Orlando","United States","Tampa","United States","bus",1.5),("Miami","United States","Key West","United States","bus",4.5),
+ ("Cancún","Mexico","Tulum","Mexico","bus",2),("Cancún","Mexico","Playa del Carmen","Mexico","bus",1),("Playa del Carmen","Mexico","Tulum","Mexico","bus",1),
+ ("Mexico City","Mexico","Oaxaca","Mexico","bus",6.5),("Mexico City","Mexico","Puebla","Mexico","bus",2),("Mexico City","Mexico","Guadalajara","Mexico","bus",7),
+ ("Cartagena","Colombia","Santa Marta","Colombia","bus",4.5),("Buenos Aires","Argentina","Montevideo","Uruguay","ferry",2.5),
+ ("Rio de Janeiro","Brazil","São Paulo","Brazil","bus",6),("Santiago","Chile","Valparaíso","Chile","bus",1.5),
+ ("Tokyo","Japan","Osaka","Japan","train",2.5),("Tokyo","Japan","Kyoto","Japan","train",2.5),("Osaka","Japan","Kyoto","Japan","train",0.5),
+ ("Osaka","Japan","Hiroshima","Japan","train",1.5),("Seoul","South Korea","Busan","South Korea","train",2.5),("Taipei","Taiwan","Kaohsiung","Taiwan","train",1.5),
+ ("Hong Kong","Hong Kong","Macau","Macau","ferry",1),("Bangkok","Thailand","Pattaya","Thailand","bus",2),("Bangkok","Thailand","Siem Reap","Cambodia","bus",8),
+ ("Kuala Lumpur","Malaysia","Singapore","Singapore","bus",5),("Kuala Lumpur","Malaysia","Penang","Malaysia","bus",5),
+ ("Ho Chi Minh City","Vietnam","Phnom Penh","Cambodia","bus",6.5),("Dubai","United Arab Emirates","Abu Dhabi","United Arab Emirates","bus",2),
+ ("Sydney","Australia","Canberra","Australia","bus",3.5)]
+
+
+def multi():
+    """multi.json: multi-city trips from the home city (fly into the first city, bus, train or ferry between the others, fly home from the last), priced each night with one-way fares from the helper worker."""
+    d, today = load(OUT), dt.date.today()
+    cfg = load(ROOT / "config.json")
+    api = (cfg.get("site", {}).get("api") or "").rstrip("/")
+    if not api.startswith("https://"):
+        return print("Multi-city trips skipped: no helper address in config.json")
+    cur, home = d.get("currency", "CAD"), "YTO"  # the home city's code (origin_used is a record of searched areas, not a code)
+    ap = json.loads(re.search(r"const AP=(\{.*?\});", (ROOT / "index.html").read_text("utf-8")).group(1))
+    pl = {}
+    for c in (load(ROOT / "places.json").get("c", []) if (ROOT / "places.json").exists() else []):
+        pl.setdefault(norm(c[1]) + norm(c[2]), c)
+    trips = {norm(t["place"] + t["country"]): t for t in d.get("trips", [])}
+    short = {norm(t["place"].split(",")[0]) + norm(t["country"]): k for k, t in trips.items()}
+    alias = {"quebeccitycanada": "quebeccanada", "czechia": "czechrepublic"}
+    def city(name, country):  # -> (key, display name, airport city code or "")
+        k = norm(name + country)
+        k = k if k in trips else short.get(k, k)
+        t = trips.get(k)
+        code = (t or {}).get("code3") or (ap.get(k) or "").split(":")[0]
+        if not code:
+            p = pl.get(norm(name) + norm(country)) or pl.get(alias.get(k, "")) or pl.get(norm(name) + alias.get(norm(country), ""))
+            code = p[0] if p else ""
+        return k, (t or {}).get("place", name), country, code
+    graph = {}
+    for a, ac, b, bc, mode, hours in LEGS:
+        A, B = city(a, ac), city(b, bc)
+        graph.setdefault(A, []).append((B, mode, hours))
+        graph.setdefault(B, []).append((A, mode, hours))
+    calls = [0]
+    def fares(**q):  # one-way fares on one route: [(date, price, row)]
+        calls[0] += 1
+        u = f"{api}/prices?" + urllib.parse.urlencode({"cur": cur.lower(), "ow": 1, **q})
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "trip-finder/1.0"}), timeout=90) as r:
+                rows = json.load(r).get("t", [])
+        except (OSError, ValueError) as x:
+            print("Multi-city fares skipped:", x)
+            return []
+        time.sleep(1)  # gentle on the fare data: about 170 checks a night
+        return [(x["dep"], x["p"], x) for x in rows if x.get("p") and str(x.get("dep", "")) > (today + dt.timedelta(3)).isoformat()]
+    paths = []
+    def walk(path, hours):
+        if 2 <= len(path) <= 4 and path[0][3] and path[-1][3]:
+            paths.append((list(path), hours))
+        if len(path) == 4:
+            return
+        for nxt, mode, h in graph.get(path[-1], []):
+            if nxt not in path and hours + h <= 16:
+                walk(path + [nxt], hours + h)
+    for start in graph:
+        walk([start], 0)
+    ends = sorted({p[-1] for p, _ in paths}, key=lambda c: c[1])
+    if not paths:
+        return print("Multi-city trips skipped: no routes")
+    outbound = {}
+    for c in sorted({p[0] for p, _ in paths}, key=lambda c: c[1]):
+        outbound[c] = fares(**{"from": home, "to": c[3]})
+    back = {}
+    for c in ends:
+        back[c] = fares(**{"from": c[3], "to": home})
+    found = []
+    for path, hours in paths:
+        if path[0][3] == home or path[-1][3] == home:
+            continue
+        nights = [3] * len(path) if len(path) < 4 else [3, 2, 2, 3]
+        n = sum(nights)
+        best = None
+        for o in outbound.get(path[0], []):
+            for r in back.get(path[-1], []):
+                gap = (dt.date.fromisoformat(r[0][:10]) - dt.date.fromisoformat(o[0][:10])).days
+                if n - 1 <= gap <= n + 3 and (not best or o[1] + r[1] < best[0]):
+                    best = (o[1] + r[1], o, r, gap)
+        if not best:
+            continue
+        total, o, r, gap = best
+        legs, cities = [], []
+        for i, c in enumerate(path):
+            cities.append({"k": c[0], "name": c[1], "country": c[2], "code": c[3], "nights": nights[i] + (gap - n if i == len(path) - 1 else 0)})
+            if i < len(path) - 1:
+                nxt = path[i + 1]
+                mode, h = next((m, hh) for x, m, hh in graph[c] if x == nxt)
+                legs.append({"type": "ground", "from": c[1], "to": nxt[1], "mode": mode, "hours": h})
+        fly = lambda f, a, b: {"type": "fly", "from": a, "to": b, "date": f[0][:10], "price": f[1], "stops": f[2].get("stops"), "air": f[2].get("air") or "", "url": f[2].get("url") or ""}
+        found.append({"id": "-".join(norm(c[1]) for c in path), "cities": cities, "legs": [fly(o, d.get("home", "Toronto"), path[0][1])] + legs + [fly(r, path[-1][1], d.get("home", "Toronto"))],
+                      "total": total, "dep": o[0][:10], "ret": r[0][:10], "nights": gap, "hours": hours, "region": (trips.get(path[0][0]) or {}).get("region") or (pl.get(norm(path[0][1]) + norm(path[0][2])) or ["", "", "", ""])[3] or ""})
+    found.sort(key=lambda t: (t["total"], -len(t["cities"])))
+    pick, used, first = [], {}, {}
+    per = {2: 0, 3: 0, 4: 0}
+    for t in found:  # variety: each city in at most 4 trips, each first city at most 2
+        ks = [c["k"] for c in t["cities"]]
+        if per[len(ks)] >= 20 or first.get(ks[0], 0) >= 2 or any(used.get(k, 0) >= 4 for k in ks) or any(sorted(ks) == sorted(c["k"] for c in p["cities"]) for p in pick):
+            continue
+        pick.append(t)
+        per[len(ks)] += 1
+        first[ks[0]] = first.get(ks[0], 0) + 1
+        for k in ks:
+            used[k] = used.get(k, 0) + 1
+        if len(pick) >= 60:
+            break
+    (ROOT / "multi.json").write_text(json.dumps({"updated": today.isoformat(), "currency": cur, "home": d.get("home", "Toronto"), "trips": pick}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    print(f"Multi-city: {len(pick)} trips from {len(found)} that fit, {len(paths)} routes, {calls[0]} price checks")
+
+
 def guides():
     """guides/: one page per destination (with today's price, dates, stay, things to do and photos), an index and sitemap.xml, so search engines can find the site."""
     import html, shutil
@@ -715,7 +865,7 @@ def guides():
     cur, k = ("USD", rate) if rate else (d.get("currency", "CAD"), 1)
     money = lambda v: {"USD": "$", "CAD": "CA$"}.get(cur, cur + " ") + f"{round(v * k):,}"
     day = lambda s: dt.date.fromisoformat(s).strftime("%a, %b %-d")
-    home, origin = d.get("home", "Toronto"), d.get("origin_used") or "YTO"
+    home, origin = d.get("home", "Toronto"), "YTO"
     ap = json.loads(re.search(r"const AP=(\{.*?\});", (ROOT / "index.html").read_text("utf-8")).group(1))
     tg, stays = d.get("tags", {}), d.get("stays", {})
     trips = [t for t in d.get("trips", []) if t["dep"] > today.isoformat()]
@@ -957,4 +1107,4 @@ def serve():
 
 
 if __name__ == "__main__":
-    {"--photos": photos, "--card": card, "--guides": guides, "--serve": serve, "--tags": tags, "--places": places}.get(next((x for x in sys.argv[1:] if x.startswith("--") and x != "--force"), ""), refresh)()
+    {"--photos": photos, "--card": card, "--guides": guides, "--multi": multi, "--serve": serve, "--tags": tags, "--places": places}.get(next((x for x in sys.argv[1:] if x.startswith("--") and x != "--force"), ""), refresh)()
