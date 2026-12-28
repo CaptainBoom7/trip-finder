@@ -35,7 +35,7 @@
   "photos_max": 8,
   "photos_refresh_days": 90,
   "site": {
-    "api": "",
+    "api": "https://elective-api.aaryan15me.workers.dev",
     "email": "",
     "newsletter_url": "",
     "affiliates": {
