@@ -1,0 +1,45 @@
+name: Add photos
+on:
+  schedule:
+    - cron: "41 * * * *"   # every hour, so places get photos within a day instead of a month
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Add photos
+        id: add
+        env:
+          UNSPLASH_KEY: ${{ secrets.UNSPLASH_KEY }}
+        run: |
+          python3 update.py --photos
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add photos.json
+          if git diff --cached --quiet; then echo "new=0" >> "$GITHUB_OUTPUT"; else git commit -m "Add photos" && git pull --rebase && git push && echo "new=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Make today's social card
+        if: steps.add.outputs.new == '1'
+        continue-on-error: true
+        run: (python3 -c "import PIL" 2>/dev/null || python3 -m pip install --quiet --break-system-packages pillow || sudo apt-get install -y -q python3-pil) && python3 update.py --card
+      - name: Build site
+        if: steps.add.outputs.new == '1'
+        run: |
+          mkdir -p _site && cp index.html prices.json config.json _site/
+          cp places.json photos.json card.png caption.txt _site/ 2>/dev/null || true
+      - if: steps.add.outputs.new == '1'
+        uses: actions/upload-pages-artifact@v5
+      - if: steps.add.outputs.new == '1'
+        uses: actions/deploy-pages@v5
+ 
