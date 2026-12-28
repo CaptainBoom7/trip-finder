@@ -105,7 +105,7 @@ def stay(place, country, a, b, c, k, inclusive=False):
     for x in d.get("properties", []):
         t = x.get("total_rate") or {}
         v = t.get("extracted_after_taxes_fees") or t.get("extracted_lowest")
-        if v and (x.get("reviews") or 0) >= 20 and (x.get("overall_rating") or 0) >= 3.5:
+        if v and (x.get("reviews") or 0) >= 20 and (x.get("overall_rating") or 0) >= 3.5 and not re.search(r"\b(women|woman|female|ladies|girls)\b", x.get("name") or "", re.I):  # not a women-only hostel as everyone's default
             rows.append((v / (2 if inclusive else 1), x))
     if not rows:
         return None
