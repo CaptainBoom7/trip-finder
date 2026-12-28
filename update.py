@@ -17,6 +17,59 @@ API = os.environ.get("SERPAPI_URL", "https://serpapi.com")
 OUT, LOG, PHOTOS = ROOT / "prices.json", ROOT / "history.csv", ROOT / "photos.json"
 load = lambda p: json.loads(p.read_text("utf-8"))
 norm = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if c.isalnum())
+_PRE = re.compile(r"^(?:Federal Territory of|Heroica|Krong|Mount|Santiago de|City of|Municipality of) ", re.I)
+_SUF = re.compile(r"(?:,\s*(?:Ontario|Quebec|Nova Scotia|New Brunswick|Manitoba|Saskatchewan|Alberta|British Columbia|Newfoundland and Labrador|Prince Edward Island|[A-Z][a-z]+ [A-Z][a-z]+ State)| City| Island|-Yafo| Municipality| Province)$")
+
+
+KEEP = {"Québec City", "Quebec City"}  # better known by the longer name
+
+
+def namer(*lists):
+    """canon(place, country): one name per place, so 'Taipei City' and 'Taipei', or 'Mauritius Island' and 'Mauritius', are one trip.
+    A word is dropped only when the shorter name is itself a place we know in that country, so 'Sioux City' or 'Mexico City' keep theirs.
+    When the shorter name is also a place in another country (London, Sydney), the longer one ('London, Ontario') is kept instead."""
+    known = {(p.strip(), c) for rows in lists for p, c in rows}
+    keys = {norm(p + c) for p, c in known}
+    where = {}
+    for p, c in known:
+        where.setdefault(norm(p), set()).add(c)
+    alias = {}
+    for p, c in known:
+        q = p
+        for _ in range(2):
+            r = _PRE.sub("", _SUF.sub("", q)).strip()
+            if r == q or len(r) < 3 or norm(r + c) not in keys or q in KEEP:
+                break
+            q = r
+        if q != p:
+            if where.get(norm(q), set()) - {c}:
+                alias.setdefault(norm(q + c), p)  # 'London' in Canada becomes 'London, Ontario'
+            else:
+                alias[norm(p + c)] = q
+    return lambda place, country: alias.get(norm(place.strip() + country), place.strip())
+
+
+def known_names(old):
+    rows = [(t["place"], t["country"]) for t in old.get("trips", [])]
+    if (ROOT / "places.json").exists():
+        rows += [(c[1], c[2]) for c in load(ROOT / "places.json").get("c", [])]
+    if LOG.exists():
+        with LOG.open(encoding="utf-8", newline="") as f:
+            rows += [(r["place"], r["country"]) for r in csv.DictReader(f)]
+    return rows
+
+
+def outlier(t, med):
+    """Fares nobody would call cheap: 3 or more stops, or far above what the region usually costs."""
+    m = med.get(t.get("region") or "Other")
+    return (t.get("stops") or 0) >= 3 or t["price"] > 6000 or bool(m and t["price"] > 2.5 * m)
+
+
+def region_medians(trips):
+    by = {}
+    for t in trips:
+        by.setdefault(t.get("region") or "Other", []).append(t["price"])
+    return {r: statistics.median(v) for r, v in by.items() if len(v) >= 5}
 day = dt.date.fromisoformat
 tidy = lambda land, place: place if land == "Caribbean Netherlands" else land.replace("St. ", "Saint ")  # one spelling per country
 
@@ -86,18 +139,18 @@ def explore(area, origin, c, k, regions, today):
     return [fare(x, x.get("start_date"), x.get("end_date"), x.get("flight_price"), regions, area, today) for x in d.get("destinations", [])]
 
 
-def usual_from_history(today):
+def usual_from_history(today, cn=lambda p, c: p):
     """Median price per place over the last 180 days, for places seen on at least 10 different days."""
     seen = {}
     if LOG.exists():
         with LOG.open(encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
                 if (today - day(r["checked"])).days <= 180:
-                    seen.setdefault(norm(r["place"] + r["country"]), {}).setdefault(r["checked"], []).append(float(r["price"]))
+                    seen.setdefault(norm(cn(r["place"], r["country"]) + r["country"]), {}).setdefault(r["checked"], []).append(float(r["price"]))
     return {p: statistics.median(min(v) for v in d.values()) for p, d in seen.items() if len(d) >= 10}
 
 
-def lows_from_history(today, days=60):
+def lows_from_history(today, days=60, cn=lambda p, c: p):
     """Lowest daily price per place over the last 60 days, and on how many days it was seen (today not included)."""
     seen = {}
     if LOG.exists():
@@ -105,7 +158,7 @@ def lows_from_history(today, days=60):
             for r in csv.DictReader(f):
                 age = (today - day(r["checked"])).days
                 if 0 < age <= days:
-                    d = seen.setdefault(norm(r["place"] + r["country"]), {})
+                    d = seen.setdefault(norm(cn(r["place"], r["country"]) + r["country"]), {})
                     d[r["checked"]] = min(d.get(r["checked"], 1e9), float(r["price"]))
     return {p: (min(d.values()), len(d)) for p, d in seen.items()}
 
@@ -153,6 +206,16 @@ def refresh():
     c, g, k = load(ROOT / "config.json"), load(ROOT / "ground.json"), key()
     old = load(OUT) if OUT.exists() else {"trips": [], "stays": {}}
     today = dt.date.today()
+    cn = namer(known_names(old))
+    for t in old["trips"]:
+        n = cn(t["place"], t["country"])
+        if n != t["place"]:  # move what we know under the old name (Wikivoyage text, stays) to the one name
+            a, b = norm(t["place"] + t["country"]), norm(n + t["country"])
+            for part in ("tags", "stays", "packs"):
+                box = old.get(part) or {}
+                if a in box and b not in box:
+                    box[b] = box.pop(a)
+            t["place"] = n
     try:
         left = get("account.json", k).get("total_searches_left")
     except RuntimeError as e:
@@ -169,8 +232,10 @@ def refresh():
     wide = [n for n in ("week deals", "short deals") if rest.get(n, "") <= ago(7)]  # a deals search that found nothing rests for a week
     turn = sorted(c["areas"], key=lambda a: done.get(a, ""))[:c["areas_per_run"] + 2 - len(wide)]  # regions take turns, oldest first
 
-    best = {norm(t["place"] + t["country"]): t for t in old["trips"]
-            if t["dep"] > today.isoformat() and t.get("checked", "") >= ago(c["forget_after_days"]) and sane(t["dep"], t["ret"], t["minutes"])}
+    best = {}
+    for t in sorted(old["trips"], key=lambda t: (t.get("checked", ""), -t["price"])):  # one trip per place: the most recently checked wins
+        if t["dep"] > today.isoformat() and t.get("checked", "") >= ago(c["forget_after_days"]) and sane(t["dep"], t["ret"], t["minutes"]):
+            best[norm(t["place"] + t["country"])] = t
     origins, notes, ok, fresh = [c["departure_id"], c["airports"]], [], 0, {}
     for name in wide + turn:
         rows, why, first = [], "not searched, monthly limit is close", use.get(name, 0)
@@ -197,6 +262,7 @@ def refresh():
             continue
         ok += 1
         for t in rows:
+            t["place"] = cn(t["place"], t["country"])
             n = norm(t["place"] + t["country"])
             f = fresh.get(n)
             if not f or t["price"] < f["price"]:
@@ -209,14 +275,18 @@ def refresh():
             best[n] = {**t, "usual": t["usual"] or (o["usual"] if o and o["dep"] == t["dep"] else None)}
     if not ok:
         sys.exit("Nothing could be refreshed, so the old prices stay. " + "; ".join(notes))
-    own, low = usual_from_history(today), lows_from_history(today)
+    own, low = usual_from_history(today, cn), lows_from_history(today, cn=cn)
     for n, t in best.items():
         t["usual"] = t.get("usual") or own.get(n)
         lo = low.get(n)
         t.pop("low60", None)
         if lo and lo[1] >= 7 and t["price"] <= lo[0]:
             t["low60"] = 1  # as cheap as or cheaper than any day in the last 60 (seen on at least 7 days)
-    trips = sorted(best.values(), key=lambda t: t["price"])
+    med = region_medians(best.values())
+    gone = [t["place"] for t in best.values() if outlier(t, med)]
+    trips = sorted((t for t in best.values() if not outlier(t, med)), key=lambda t: t["price"])
+    if gone:
+        notes.append(f"left out {len(gone)} fares that are not cheap (3+ stops or far above their region): " + ", ".join(gone[:12]))
 
     stays, home = old.get("stays", {}), c["home_country"]
     tue = next_tuesday(today)
@@ -699,7 +769,7 @@ h1{font-size:clamp(34px,6vw,56px);margin:24px 0 6px}.sub{color:var(--dim);margin
 h2{font-size:28px;margin:34px 0 10px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:15px}.src{font-size:13px;color:var(--dim)}
 .sim{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.sim a{padding:14px;border:1px solid var(--line);border-radius:12px;text-decoration:none}.sim b{display:block}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}footer{margin-top:50px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--dim)}footer a{margin-right:14px;display:inline-block}
-.idx{columns:3 220px;gap:24px}.idx a{display:flex;justify-content:space-between;gap:8px;padding:5px 0;text-decoration:none;break-inside:avoid;border-bottom:1px solid var(--line)}.hk{font:700 21px/1.25 'Barlow Semi Condensed',sans-serif;margin:4px 0 8px}"""
+.idx{columns:3 220px;gap:24px}.idx a{display:flex;justify-content:space-between;gap:8px;padding:5px 0;text-decoration:none;break-inside:avoid;border-bottom:1px solid var(--line)}.hk{font:700 21px/1.25 'Barlow Semi Condensed',sans-serif;margin:4px 0 8px}.dt{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:15px}.dt th,.dt td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}.dt th{color:var(--dim);font-weight:600}.dt td:last-child,.dt th:last-child{text-align:right}h3{font-size:17px;margin:18px 0 4px}"""
 LOGO = ('<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#ffd500"/><path fill="#161513" d="M18 13H59a3 3 0 0 1 3 3V48a3 3 0 0 1-3 3H18L2 38V26Z"/>'
         '<circle cx="11.5" cy="32" r="3.4" fill="#ffd500"/><path fill="#ffd500" fill-rule="evenodd" d="M19 22H28V42H23.2V27H19ZM36 22H41.5a4 4 0 0 1 4 4V38a4 4 0 0 1-4 4H36a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4ZM37 26.6V37.4H40.5V26.6ZM48 22H57V42H52.2V27H48Z"/></svg>')
 # the same privacy rule as the app: the partner script loads after an OK, or outside Europe unless the visitor said no
@@ -909,14 +979,31 @@ def guides():
     home, origin = d.get("home", "Toronto"), "YTO"
     ap = json.loads(re.search(r"const AP=(\{.*?\});", (ROOT / "index.html").read_text("utf-8")).group(1))
     tg, stays = d.get("tags", {}), d.get("stays", {})
-    trips = [t for t in d.get("trips", []) if t["dep"] > today.isoformat()]
+    cn = namer(known_names(d))
+    one = {}
+    for t in sorted((t for t in d.get("trips", []) if t["dep"] > today.isoformat()), key=lambda t: (t.get("checked", ""), -t["price"])):
+        t = {**t, "place": cn(t["place"], t["country"])}
+        one[norm(t["place"] + t["country"])] = t  # one page per place, the most recently checked fare
+    med = region_medians(one.values())
+    trips = [t for t in one.values() if not outlier(t, med)]
+    logged = {}  # what each place cost on each day we checked it, for the price history on its page
+    if LOG.exists():
+        with LOG.open(encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                logged.setdefault(norm(cn(r["place"], r["country"]) + r["country"]), []).append(r)
+    pl = {c[0]: c for c in load(ROOT / "places.json").get("c", [])} if (ROOT / "places.json").exists() else {}
+    def km(a, b):
+        import math
+        (y1, x1), (y2, x2) = [(math.radians(p[4]), math.radians(p[5])) for p in (a, b)]
+        return round(6371 * 2 * math.asin(math.sqrt(math.sin((y2 - y1) / 2) ** 2 + math.cos(y1) * math.cos(y2) * math.sin((x2 - x1) / 2) ** 2)))
     slug = lambda x: re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower().replace("&", " and ")))
     out = ROOT / "guides"
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir()
-    head = lambda title, desc, canon, img="": (
+    head = lambda title, desc, canon, img="", hide=False: (
         '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-        f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}">'
+        + ('<meta name="robots" content="noindex,follow">' if hide else '')
+        + f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}">'
         f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}"><meta property="og:type" content="website">'
         + (f'<meta property="og:image" content="{e(img)}"><meta name="twitter:card" content="summary_large_image">' if img else "")
         + f'<link rel="icon" href="{e(url)}favicon.svg">'
@@ -926,6 +1013,51 @@ def guides():
             'Some links earn us a commission at no extra cost to you.</p>'
             f'<p><a href="{e(url)}">Elective Travels</a><a href="{e(url)}#/about">About</a><a href="{e(url)}#/privacy">Privacy</a><a href="{e(url)}#/cookies">Cookies</a>'
             f'<a href="{e(url)}#/terms">Terms</a><a href="{e(url)}#/disclosure">Affiliate disclosure</a><a href="{e(url)}#/contact">Contact</a></p></div></footer></body></html>')
+    def daily(rows):
+        by = {}
+        for r in rows:
+            by[r["checked"]] = min(by.get(r["checked"], 1e9), float(r["price"]))
+        return by
+
+    def cheap_month(rows):
+        by = {}
+        for r in rows:
+            if r["depart"] > today.isoformat():
+                m = r["depart"][:7]
+                by[m] = min(by.get(m, 1e9), float(r["price"]))
+        if len(by) < 2:
+            return ""
+        m = min(by, key=by.get)
+        return (f"Of the dates we have tracked, leaving in {dt.date.fromisoformat(m + '-01').strftime('%B %Y')} has been cheapest, from {money(by[m])} return. "
+                "Fares change every day, so check the dates above.")
+
+    def hist_html(rows, t):
+        """What this trip has cost each day we checked it, and the cheapest other dates seen lately: numbers only this page has."""
+        by = daily(rows)
+        if len(by) < 3:
+            return ""
+        v = sorted(by.values())
+        lo, hi, mid = v[0], v[-1], statistics.median(v)
+        first = min(by)
+        now = by.get(max(by))
+        alt, got = [], set()
+        for r in sorted((r for r in rows if r["depart"] > today.isoformat() and r["checked"] >= (today - dt.timedelta(14)).isoformat()), key=lambda r: float(r["price"])):
+            k2 = (r["depart"], r["return"])
+            if k2 in got or k2 == (t["dep"], t["ret"]) or float(r["price"]) < t["price"]:  # a cheaper fare seen days ago may be gone
+                continue
+            got.add(k2)
+            alt.append(r)
+            if len(alt) == 5:
+                break
+        note = ("That is the lowest we have seen." if t["price"] <= lo else
+                f"That is {round((1 - t['price'] / mid) * 100)}% below the typical fare we have seen." if t["price"] < mid * .95 else
+                "That is about the typical fare we have seen." if t["price"] <= mid * 1.05 else
+                "That is above the typical fare we have seen, so it may be worth waiting.")
+        rowsh = "".join(f"<tr><td>{day(r['depart'])} to {day(r['return'])}</td><td>{(dt.date.fromisoformat(r['return']) - dt.date.fromisoformat(r['depart'])).days} nights</td><td>{money(float(r['price']))}</td></tr>" for r in alt)
+        return (f'<h2>What this trip has cost</h2><p>We have checked fares from {e(home)} to {e(t["place"])} on {len(by)} days since {dt.date.fromisoformat(first).strftime("%B %-d")}. '
+                f'The cheapest return fare on each day ranged from {money(lo)} to {money(hi)}, and was usually about {money(mid)}. The fare above is {money(t["price"])}. {note}</p>'
+                + (f'<h3>More dates we found lately</h3><table class="dt"><tr><th>Dates</th><th>Stay</th><th>Return fare</th></tr>{rowsh}</table>' if alt else ""))
+
     def build(trips, home, origin, sub, home_country):
         """One guide page per trip in trips, written to guides/<sub>. Returns [(path, trip)]."""
         regions, done = {}, []
@@ -951,6 +1083,12 @@ def guides():
             lk = [x for x, v in sorted(((x, g.get(x, 0)) for x in NICE), key=lambda z: -z[1]) if v >= 1.5][:4]
             likes, hk, intro = [NICE[x] for x in lk], hook(g), upbeat(g.get("intro"))
             fun = sorted(g.get("sights") or [], key=lambda z: {"do": 0, "drink": 1, "see": 2}.get(z[0], 3))
+            rich = bool(intro and g.get("v")) and (len(fun) >= 3 or bool(pics))  # pages with little of their own are kept out of search until they have more
+            o, dst = pl.get("YYZ" if origin == "YTO" else origin), pl.get(code)
+            dist = km(o, dst) if o and dst and len(o) > 5 and len(dst) > 5 else 0
+            hist = "" if sub else hist_html(logged.get(kk) or [], t)
+            rich = rich or (len(daily(logged.get(kk) or [])) >= 7 and "<table" in hist)  # or a week of its own price history
+            when = cheap_month(logged.get(kk) or []) if not sub else ""
             sim = sorted((x for x in regions.get(t.get("region") or "Other", []) if x is not t), key=lambda x: abs(x["price"] - t["price"]))[:6]
             local = t["country"] == home_country
             title = f"Cheap flights from {home} to {t['place']}, {t['country']}: {money(t['price'])} return | Elective Travels"
@@ -962,6 +1100,8 @@ def guides():
                     + (f" That is {off}% below the usual price of about {money(t['usual'])}." if off >= 15 else f" A typical fare on this route is about {money(t['usual'])}." if t.get("usual") else "")),
                    (f"Is there a nonstop flight from {home} to {t['place']}?", "Yes, the fare above is nonstop." if t.get("stops") == 0 else
                     f"The cheapest fare we found has {t['stops']} stop{'s' if t['stops'] > 1 else ''}. Nonstop flights may cost more or may not run." if t.get("stops") else "Check the booking site for the route and stops."),
+                   *([(f"When is the cheapest time to fly from {home} to {t['place']}?", when)] if when else []),
+                   *([(f"How far is {t['place']} from {home}?", f"About {dist:,} km as the crow flies" + (f", around {t['minutes'] // 60}h {t['minutes'] % 60:02d}m in the air each way on the fare above." if t.get("minutes") else "."))] if dist else []),
                    (f"Where can I stay in {t['place']} on a budget?", f"{st['name']} is about {money(st['night'])} a night" + (f", rated {st['rating']} of 5" if st.get("rating") else "") + "." if st.get("name") else
                     f"Compare hostels and hotels for your dates on Booking.com.")]
             ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
@@ -973,7 +1113,7 @@ def guides():
                 p = pics[0]
                 at = "@" + p[3] if len(p) > 3 and re.fullmatch(r"[\w-]+", p[3] or "") else ""
                 credit = f'<a class="cr" href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral" target="_blank" rel="noopener">Photo: {e(p[1] or "Unsplash")} / Unsplash</a>'
-            body = (head(title, desc, f"{url}guides/{sub}{kk}.html", img)
+            body = (head(title, desc, f"{url}guides/{sub}{kk}.html", img, not rich)
                     + (f'<figure class="hero"><img src="{e(img)}" alt="{e((pics[0][5] if len(pics[0]) > 5 and pics[0][5] else t["place"]))}" width="1600" height="800">{credit}</figure>' if img else "")
                     + f'<h1>Cheap trips to {e(t["place"])}</h1><p class="sub">{e(t["country"])} · return from {e(home)} · prices checked {dt.date.fromisoformat(t.get("checked") or today.isoformat()).strftime("%B %-d, %Y")}</p>'
                     + '<div class="grid"><div>'
@@ -981,6 +1121,7 @@ def guides():
                        'shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Shortened.</p>' if intro and g.get("v") else "")
                     + (f'<h2>Best for</h2><div class="chips">{"".join(f"<span>{e(x)}</span>" for x in likes)}</div>' if likes else "")
                     + (f'<h2>Things to do in {e(t["place"])}</h2><ul>{"".join(f"<li>{e(n)}</li>" for _, n in fun)}</ul>' if fun else "")
+                    + hist
                     + f'<h2>Questions</h2>{"".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faq)}'
                     + '</div><aside class="box">'
                     + f'<div><span class="big">{money(t["price"])}</span>{was} return</div>'
@@ -999,7 +1140,7 @@ def guides():
                     + (f'<h2>Similar trips</h2><div class="sim">{simh}</div>' if sim else "")
                     + f'<script type="application/ld+json">{ldj}</script>' + foot)
             (out / sub / f"{kk}.html").write_text(body, "utf-8")
-            done.append((sub + kk, t))
+            done.append((sub + kk, t, rich))
         return done
 
     by_region = {}
@@ -1054,8 +1195,10 @@ def guides():
                                          f"{url}guides/") + f'<h1>Every destination</h1><p class="sub">Return fares from {e(home)} for 1 adult, in {cur}, checked {today.strftime("%B %-d, %Y")}.</p>'
                                          + (f'<h2>Leaving from another city</h2><div class="sim">' + "".join(f'<a href="{sub}"><b>From {e(c)}</b>{n} places</a>' for c, sub, n in more) + '</div>' if more else "") + rows + foot, "utf-8")
     sm = [f"<url><loc>{e(url)}</loc><lastmod>{today}</lastmod></url>", f"<url><loc>{e(url)}guides/</loc><lastmod>{today}</lastmod></url>"]
-    sm += [f"<url><loc>{e(url)}guides/{kk}.html</loc><lastmod>{today}</lastmod></url>" for kk, _ in done]
+    sm += [f"<url><loc>{e(url)}guides/{kk}.html</loc><lastmod>{t.get('checked') or today}</lastmod></url>" for kk, t, rich in done if rich]
     sm += [f"<url><loc>{e(url)}guides/{sub}</loc><lastmod>{today}</lastmod></url>" for _, sub, _ in more]
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {url}sitemap.xml\n", "utf-8")
+    print(f"Guides in search: {sum(1 for x in done if x[2])} of {len(done)} (the rest have too little of their own yet)")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(sm) + "</urlset>\n", "utf-8")
     (ROOT / "now.json").write_text(json.dumps({"cur": d.get("currency", "CAD"), "updated": d.get("updated"),  # today's price per trip, for the price-drop alerts
                                                "p": {norm(t["place"] + t["country"]): t["price"] for t in trips}}, separators=(",", ":")), "utf-8")
