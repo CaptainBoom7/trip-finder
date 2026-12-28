@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:45+00:00",
+ "updated": "2026-12-28T03:05+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
@@ -7,12 +7,12 @@
  "areas_checked": {
   "United States": "2026-12-26",
   "Caribbean": "2026-12-27",
-  "Canada": "2026-12-25",
+  "Canada": "2026-12-28",
   "Mexico": "2026-12-27",
   "Central America": "2026-12-27",
   "South America": "2026-12-28",
   "Europe": "2026-12-28",
-  "Africa": "2026-12-25",
+  "Africa": "2026-12-28",
   "Middle East": "2026-12-25",
   "Asia": "2026-12-26",
   "Oceania": "2026-12-26"
@@ -171,15 +171,15 @@
    "place": "Abbotsford",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 228,
+   "dep": "2027-02-25",
+   "ret": "2027-03-03",
+   "price": 220,
    "usual": null,
    "stops": 0,
    "minutes": 320,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Orlando",
@@ -199,9 +199,9 @@
    "place": "Thunder Bay",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-04-15",
-   "ret": "2027-04-20",
-   "price": 256,
+   "dep": "2027-04-25",
+   "ret": "2027-05-04",
+   "price": 246,
    "usual": 341,
    "stops": 0,
    "minutes": 110,
@@ -213,15 +213,15 @@
    "place": "Calgary",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-03-07",
-   "ret": "2027-03-12",
+   "dep": "2027-02-05",
+   "ret": "2027-02-14",
    "price": 256,
-   "usual": 224,
+   "usual": null,
    "stops": 0,
    "minutes": 280,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "place": "Saint John",
@@ -235,7 +235,7 @@
    "minutes": 115,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Moncton",
@@ -269,15 +269,15 @@
    "place": "Vancouver",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-03-07",
-   "ret": "2027-03-09",
-   "price": 272,
-   "usual": 237,
+   "dep": "2027-01-31",
+   "ret": "2027-02-08",
+   "price": 271,
+   "usual": null,
    "stops": 0,
    "minutes": 330,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "place": "Charlottetown",
@@ -290,6 +290,20 @@
    "stops": 0,
    "minutes": 135,
    "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Montreal",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
+   "price": 279,
+   "usual": null,
+   "stops": 0,
+   "minutes": 75,
+   "airline": "Porter Airlines",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -311,15 +325,15 @@
    "place": "Edmonton",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-04-23",
-   "ret": "2027-04-26",
-   "price": 283,
-   "usual": 263,
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
+   "price": 281,
+   "usual": null,
    "stops": 0,
-   "minutes": 255,
+   "minutes": 275,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "place": "West Palm Beach",
@@ -350,6 +364,34 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Ottawa",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-17",
+   "ret": "2027-01-24",
+   "price": 300,
+   "usual": null,
+   "stops": 0,
+   "minutes": 70,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Kelowna",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-04-01",
+   "ret": "2027-04-08",
+   "price": 307,
+   "usual": null,
+   "stops": 0,
+   "minutes": 305,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Montego Bay",
    "country": "Jamaica",
    "region": "Caribbean",
@@ -362,34 +404,6 @@
    "airline": "Flair Airlines",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Kelowna",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-04-01",
-   "ret": "2027-04-08",
-   "price": 339,
-   "usual": null,
-   "stops": 0,
-   "minutes": 295,
-   "airline": "Air Canada and Porter Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Ottawa",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 345,
-   "usual": null,
-   "stops": 0,
-   "minutes": 70,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "San Francisco",
@@ -431,7 +445,7 @@
    "minutes": 90,
    "airline": "Porter Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Greater Sudbury",
@@ -445,7 +459,7 @@
    "minutes": 70,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Aruba",
@@ -560,20 +574,6 @@
    "checked": "2026-12-27"
   },
   {
-   "place": "Montreal",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 374,
-   "usual": null,
-   "stops": 0,
-   "minutes": 75,
-   "airline": "Porter Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
    "place": "Punta Cana",
    "country": "Dominican Republic",
    "region": "Caribbean",
@@ -605,15 +605,15 @@
    "place": "Sault Ste. Marie",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-01-15",
-   "ret": "2027-01-21",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
    "price": 382,
    "usual": null,
    "stops": 0,
    "minutes": 85,
    "airline": "Porter Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Chicago",
@@ -628,6 +628,20 @@
    "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-23"
+  },
+  {
+   "place": "Québec City",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
+   "price": 396,
+   "usual": null,
+   "stops": 0,
+   "minutes": 100,
+   "airline": "Porter Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Portland",
@@ -672,6 +686,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Comox",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-17",
+   "ret": "2027-01-26",
+   "price": 403,
+   "usual": null,
+   "stops": 1,
+   "minutes": 460,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Mexico City",
    "country": "Mexico",
    "region": "Mexico",
@@ -686,18 +714,18 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Québec City",
+   "place": "Victoria",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-01-14",
-   "ret": "2027-01-21",
-   "price": 414,
+   "dep": "2027-01-17",
+   "ret": "2027-01-26",
+   "price": 410,
    "usual": null,
-   "stops": 0,
-   "minutes": 94,
-   "airline": "Porter Airlines",
+   "stops": 1,
+   "minutes": 515,
+   "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Phoenix",
@@ -729,6 +757,48 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Yellowknife",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
+   "price": 423,
+   "usual": null,
+   "stops": 1,
+   "minutes": 495,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Fredericton",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "price": 424,
+   "usual": null,
+   "stops": 1,
+   "minutes": 304,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Grande Prairie",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
+   "price": 425,
+   "usual": null,
+   "stops": 1,
+   "minutes": 445,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Belize City",
    "country": "Belize",
    "region": "Central America",
@@ -757,6 +827,20 @@
    "checked": "2026-12-23"
   },
   {
+   "place": "Brandon",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-28",
+   "ret": "2027-02-03",
+   "price": 434,
+   "usual": null,
+   "stops": 2,
+   "minutes": 595,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Windsor",
    "country": "Canada",
    "region": "Canada",
@@ -768,7 +852,7 @@
    "minutes": 70,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Fort Myers",
@@ -784,20 +868,6 @@
    "url": "https://kiwi.com/u/ps9sn5mn5g",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Fredericton",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-11",
-   "ret": "2027-01-17",
-   "price": 451,
-   "usual": null,
-   "stops": 1,
-   "minutes": 304,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "New York",
@@ -825,7 +895,7 @@
    "minutes": 50,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Grand Cayman",
@@ -840,6 +910,34 @@
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-27"
+  },
+  {
+   "place": "Terrace",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-28",
+   "ret": "2027-02-03",
+   "price": 457,
+   "usual": null,
+   "stops": 2,
+   "minutes": 815,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Kamloops",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 458,
+   "usual": null,
+   "stops": 1,
+   "minutes": 430,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "San Juan",
@@ -898,6 +996,20 @@
    "checked": "2026-12-27"
   },
   {
+   "place": "Prince George",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
+   "price": 478,
+   "usual": null,
+   "stops": 1,
+   "minutes": 460,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Nassau",
    "country": "Bahamas",
    "region": "Caribbean",
@@ -926,20 +1038,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Comox",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-17",
-   "ret": "2027-01-26",
-   "price": 482,
-   "usual": null,
-   "stops": 1,
-   "minutes": 428,
-   "airline": "Air Canada and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
    "place": "San José del Cabo",
    "country": "Mexico",
    "region": "Mexico",
@@ -966,34 +1064,6 @@
    "airline": "Sun Country Airlines",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Victoria",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 495,
-   "usual": null,
-   "stops": 1,
-   "minutes": 330,
-   "airline": "Air Canada and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Yellowknife",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-16",
-   "ret": "2027-01-22",
-   "price": 496,
-   "usual": null,
-   "stops": 1,
-   "minutes": 495,
-   "airline": "Air Canada and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Kingston",
@@ -1038,6 +1108,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Cranbrook",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-22",
+   "ret": "2027-01-28",
+   "price": 507,
+   "usual": null,
+   "stops": 2,
+   "minutes": 570,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Myrtle Beach",
    "country": "United States",
    "region": "United States",
@@ -1065,6 +1149,20 @@
    "url": "https://kiwi.com/u/k6zg57d8b4",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Sydney",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-17",
+   "ret": "2027-01-25",
+   "price": 511,
+   "usual": null,
+   "stops": 1,
+   "minutes": 290,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Santa Barbara",
@@ -1095,32 +1193,18 @@
    "checked": "2026-12-27"
   },
   {
-   "place": "Brandon",
+   "place": "Fort St. John",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-01-21",
-   "ret": "2027-01-28",
+   "dep": "2027-01-28",
+   "ret": "2027-02-03",
    "price": 518,
    "usual": null,
    "stops": 2,
-   "minutes": 470,
+   "minutes": 945,
    "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Grande Prairie",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 519,
-   "usual": null,
-   "stops": 1,
-   "minutes": 445,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
+   "checked": "2026-12-28"
   },
   {
    "place": "Manta",
@@ -1137,6 +1221,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Penticton",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-30",
+   "ret": "2027-02-05",
+   "price": 530,
+   "usual": null,
+   "stops": 2,
+   "minutes": 800,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Montrose",
    "country": "United States",
    "region": "United States",
@@ -1149,20 +1247,6 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Terrace",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 548,
-   "usual": null,
-   "stops": 2,
-   "minutes": 815,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Grenada",
@@ -1191,20 +1275,6 @@
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-27"
-  },
-  {
-   "place": "Prince George",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 554,
-   "usual": null,
-   "stops": 1,
-   "minutes": 825,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Boston",
@@ -1290,20 +1360,6 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-27"
-  },
-  {
-   "place": "Sydney",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 575,
-   "usual": null,
-   "stops": 0,
-   "minutes": 150,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Medellín",
@@ -1405,6 +1461,20 @@
    "checked": "2026-12-27"
   },
   {
+   "place": "Fort McMurray",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-28",
+   "ret": "2027-02-03",
+   "price": 592,
+   "usual": null,
+   "stops": 2,
+   "minutes": 380,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Rio Hato",
    "country": "Panama",
    "region": "Central America",
@@ -1431,20 +1501,6 @@
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-27"
-  },
-  {
-   "place": "Kamloops",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 599,
-   "usual": null,
-   "stops": 1,
-   "minutes": 435,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "St. Louis",
@@ -1501,20 +1557,6 @@
    "airline": "Arajet",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Cranbrook",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-04",
-   "price": 604,
-   "usual": null,
-   "stops": 2,
-   "minutes": 570,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Anguilla",
@@ -1615,34 +1657,6 @@
    "airline": "Air Transat",
    "src": "Google Flights",
    "checked": "2026-12-27"
-  },
-  {
-   "place": "Penticton",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-16",
-   "ret": "2027-01-22",
-   "price": 633,
-   "usual": null,
-   "stops": 2,
-   "minutes": 800,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
-   "place": "Fort St. John",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 633,
-   "usual": null,
-   "stops": 2,
-   "minutes": 945,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Charlotte",
@@ -2006,7 +2020,7 @@
    "minutes": 475,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Saint Kitts",
@@ -2104,7 +2118,7 @@
    "minutes": 242,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Vienna",
@@ -2247,20 +2261,6 @@
    "checked": "2026-12-27"
   },
   {
-   "place": "Fort McMurray",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 720,
-   "usual": null,
-   "stops": 3,
-   "minutes": 755,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
-  },
-  {
    "place": "Copenhagen",
    "country": "Denmark",
    "region": "Europe",
@@ -2310,11 +2310,11 @@
    "ret": "2027-03-12",
    "price": 723,
    "usual": null,
-   "stops": 2,
+   "stops": 1,
    "minutes": 440,
    "airline": "Air North and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Long Beach",
@@ -2387,6 +2387,20 @@
    "checked": "2026-12-27"
   },
   {
+   "place": "Madeira",
+   "country": "Portugal",
+   "region": "Europe",
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "price": 726,
+   "usual": null,
+   "stops": 1,
+   "minutes": 645,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Managua",
    "country": "Nicaragua",
    "region": "Central America",
@@ -2399,20 +2413,6 @@
    "airline": "Avianca",
    "src": "Google Flights",
    "checked": "2026-12-27"
-  },
-  {
-   "place": "Madeira",
-   "country": "Portugal",
-   "region": "Europe",
-   "dep": "2027-04-23",
-   "ret": "2027-04-29",
-   "price": 727,
-   "usual": 1154,
-   "stops": 1,
-   "minutes": 880,
-   "airline": "Tap Air Portugal",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
   },
   {
    "place": "Cagliari",
@@ -2856,15 +2856,15 @@
    "place": "Casablanca",
    "country": "Morocco",
    "region": "Africa",
-   "dep": "2027-04-09",
-   "ret": "2027-04-16",
+   "dep": "2027-04-08",
+   "ret": "2027-04-14",
    "price": 785,
    "usual": null,
    "stops": 1,
-   "minutes": 745,
+   "minutes": 720,
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Terceira Island",
@@ -2881,6 +2881,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Marrakesh",
+   "country": "Morocco",
+   "region": "Africa",
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "price": 787,
+   "usual": null,
+   "stops": 1,
+   "minutes": 745,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Manchester",
    "country": "United Kingdom",
    "region": "Europe",
@@ -2893,20 +2907,6 @@
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Marrakesh",
-   "country": "Morocco",
-   "region": "Africa",
-   "dep": "2027-02-25",
-   "ret": "2027-03-03",
-   "price": 793,
-   "usual": null,
-   "stops": 1,
-   "minutes": 745,
-   "airline": "Tap Air Portugal",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Tobago",
@@ -4160,7 +4160,7 @@
    "minutes": 1175,
    "airline": "Air Canada, SWISS, United, and Edelweiss Air",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Menorca",
@@ -4181,14 +4181,14 @@
    "country": "Morocco",
    "region": "Africa",
    "dep": "2027-04-02",
-   "ret": "2027-04-09",
+   "ret": "2027-04-08",
    "price": 1047,
    "usual": null,
    "stops": 1,
    "minutes": 1310,
    "airline": "Air France, Transavia, and KLM",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Tbilisi",
@@ -4239,7 +4239,7 @@
    "dep": "2027-02-25",
    "ret": "2027-03-04",
    "price": 1055,
-   "usual": null,
+   "usual": 1084.0,
    "stops": 1,
    "minutes": 1015,
    "airline": "WestJet and ZIPAIR Tokyo",
@@ -4320,15 +4320,15 @@
    "place": "Algiers",
    "country": "Algeria",
    "region": "Africa",
-   "dep": "2027-04-11",
-   "ret": "2027-04-20",
+   "dep": "2027-04-19",
+   "ret": "2027-04-25",
    "price": 1073,
    "usual": null,
    "stops": 2,
    "minutes": 1430,
    "airline": "Iberia and Vueling",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Mexicali",
@@ -4391,14 +4391,14 @@
    "country": "Tunisia",
    "region": "Africa",
    "dep": "2027-01-24",
-   "ret": "2027-01-30",
+   "ret": "2027-02-02",
    "price": 1094,
    "usual": null,
    "stops": 1,
    "minutes": 910,
    "airline": "Air Canada and Lufthansa",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Augusta, Georgia",
@@ -4514,7 +4514,7 @@
    "minutes": 1265,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Paphos",
@@ -4615,7 +4615,7 @@
    "minutes": 810,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Cluj-Napoca",
@@ -4643,6 +4643,20 @@
    "stops": 2,
    "minutes": 2225,
    "airline": null,
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Dawson City",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-03-06",
+   "ret": "2027-03-12",
+   "price": 1186,
+   "usual": null,
+   "stops": 4,
+   "minutes": 1450,
+   "airline": "Air North",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -4831,6 +4845,20 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Sal",
+   "country": "Cape Verde",
+   "region": "Africa",
+   "dep": "2027-01-18",
+   "ret": "2027-01-26",
+   "price": 1253,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1280,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Beirut",
    "country": "Lebanon",
    "region": "Middle East",
@@ -4982,7 +5010,7 @@
    "minutes": 1395,
    "airline": "Air Canada and United",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Beijing",
@@ -5264,7 +5292,7 @@
    "minutes": 865,
    "airline": "Air Canada, SWISS, and Edelweiss Air",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Lagos",
@@ -5272,13 +5300,13 @@
    "region": "Africa",
    "dep": "2027-01-29",
    "ret": "2027-02-07",
-   "price": 1375,
+   "price": 1374,
    "usual": null,
    "stops": 1,
-   "minutes": 880,
+   "minutes": 1565,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Luxor",
@@ -5309,6 +5337,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Sharm El-Sheikh",
+   "country": "Egypt",
+   "region": "Africa",
+   "dep": "2027-03-18",
+   "ret": "2027-03-24",
+   "price": 1396,
+   "usual": null,
+   "stops": 2,
+   "minutes": 885,
+   "airline": "Air Canada, Austrian, and Edelweiss Air",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Conakry",
    "country": "Guinea",
    "region": "Africa",
@@ -5320,7 +5362,7 @@
    "minutes": 1490,
    "airline": "Air Canada and Brussels Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Dammam",
@@ -5365,32 +5407,18 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Sharm El-Sheikh",
-   "country": "Egypt",
-   "region": "Africa",
-   "dep": "2027-04-18",
-   "ret": "2027-04-26",
-   "price": 1411,
-   "usual": null,
-   "stops": 2,
-   "minutes": 885,
-   "airline": "Air Canada, SWISS, and Edelweiss Air",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
    "place": "Abuja",
    "country": "Nigeria",
    "region": "Africa",
    "dep": "2027-04-30",
    "ret": "2027-05-07",
-   "price": 1412,
+   "price": 1411,
    "usual": null,
    "stops": 1,
    "minutes": 1590,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Mykonos",
@@ -5403,6 +5431,34 @@
    "stops": 3,
    "minutes": 1365,
    "airline": "Air Canada, SWISS, Austrian, and Edelweiss Air",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Kigali",
+   "country": "Rwanda",
+   "region": "Africa",
+   "dep": "2027-01-18",
+   "ret": "2027-01-25",
+   "price": 1417,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1780,
+   "airline": "Delta and Kenya Airways",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Ouagadougou",
+   "country": "Burkina Faso",
+   "region": "Africa",
+   "dep": "2027-03-26",
+   "ret": "2027-04-02",
+   "price": 1420,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1370,
+   "airline": "Royal Air Maroc",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -5420,20 +5476,6 @@
    "url": "https://kiwi.com/u/vfzsg7zypk",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Ouagadougou",
-   "country": "Burkina Faso",
-   "region": "Africa",
-   "dep": "2027-03-26",
-   "ret": "2027-04-02",
-   "price": 1421,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1370,
-   "airline": "Royal Air Maroc",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Osaka",
@@ -5469,13 +5511,13 @@
    "region": "Africa",
    "dep": "2027-02-26",
    "ret": "2027-03-05",
-   "price": 1440,
+   "price": 1439,
    "usual": null,
    "stops": 1,
    "minutes": 995,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Jaipur",
@@ -5492,6 +5534,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Yaoundé",
+   "country": "Cameroon",
+   "region": "Africa",
+   "dep": "2027-01-24",
+   "ret": "2027-02-01",
+   "price": 1441,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1480,
+   "airline": "Royal Air Maroc",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Singapore",
    "country": "Singapore",
    "region": "Asia",
@@ -5506,32 +5562,32 @@
    "checked": "2026-12-26"
   },
   {
-   "place": "Yaoundé",
-   "country": "Cameroon",
+   "place": "Entebbe",
+   "country": "Uganda",
    "region": "Africa",
-   "dep": "2027-01-24",
-   "ret": "2027-02-01",
-   "price": 1442,
+   "dep": "2027-03-28",
+   "ret": "2027-04-03",
+   "price": 1443,
    "usual": null,
-   "stops": 1,
+   "stops": 2,
    "minutes": 1480,
-   "airline": "Royal Air Maroc",
+   "airline": "Delta and Kenya Airways",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Abidjan",
    "country": "Côte d’Ivoire",
    "region": "Africa",
-   "dep": "2027-04-23",
-   "ret": "2027-04-29",
+   "dep": "2027-03-04",
+   "ret": "2027-03-10",
    "price": 1446,
    "usual": null,
    "stops": 1,
-   "minutes": 910,
+   "minutes": 1205,
    "airline": "Air France",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Mumbai",
@@ -5576,6 +5632,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Niamey",
+   "country": "Niger",
+   "region": "Africa",
+   "dep": "2027-02-05",
+   "ret": "2027-02-12",
+   "price": 1456,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1365,
+   "airline": "Royal Air Maroc",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Taipei",
    "country": "Taiwan",
    "region": "Asia",
@@ -5589,20 +5659,6 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Niamey",
-   "country": "Niger",
-   "region": "Africa",
-   "dep": "2027-02-05",
-   "ret": "2027-02-12",
-   "price": 1457,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1365,
-   "airline": "Royal Air Maroc",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Dar es Salaam",
@@ -5623,14 +5679,14 @@
    "country": "Kenya",
    "region": "Africa",
    "dep": "2027-01-10",
-   "ret": "2027-01-18",
+   "ret": "2027-01-16",
    "price": 1465,
    "usual": null,
    "stops": 2,
-   "minutes": 1245,
+   "minutes": 1485,
    "airline": "Air Canada and Brussels Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Bangkok",
@@ -5678,15 +5734,15 @@
    "place": "Banjul",
    "country": "Gambia",
    "region": "Africa",
-   "dep": "2027-02-15",
-   "ret": "2027-02-24",
+   "dep": "2027-02-12",
+   "ret": "2027-02-19",
    "price": 1472,
    "usual": null,
    "stops": 1,
    "minutes": 1385,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Gqeberha",
@@ -5716,34 +5772,6 @@
    "airline": "American and Alaska",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Kigali",
-   "country": "Rwanda",
-   "region": "Africa",
-   "dep": "2027-01-17",
-   "ret": "2027-01-24",
-   "price": 1482,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1510,
-   "airline": "Delta and Kenya Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Entebbe",
-   "country": "Uganda",
-   "region": "Africa",
-   "dep": "2027-01-17",
-   "ret": "2027-01-23",
-   "price": 1482,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1425,
-   "airline": "Delta and Kenya Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Nome",
@@ -5914,7 +5942,7 @@
    "minutes": 1435,
    "airline": "Saudia",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Da Nang",
@@ -5989,6 +6017,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Accra",
+   "country": "Ghana",
+   "region": "Africa",
+   "dep": "2027-01-15",
+   "ret": "2027-01-21",
+   "price": 1554,
+   "usual": null,
+   "stops": 1,
+   "minutes": 895,
+   "airline": "Royal Air Maroc",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Islamabad",
    "country": "Pakistan",
    "region": "Asia",
@@ -6004,18 +6046,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Accra",
-   "country": "Ghana",
+   "place": "Mount Kilimanjaro",
+   "country": "Tanzania",
    "region": "Africa",
-   "dep": "2027-01-15",
-   "ret": "2027-01-21",
-   "price": 1555,
+   "dep": "2027-02-22",
+   "ret": "2027-02-28",
+   "price": 1558,
    "usual": null,
-   "stops": 1,
-   "minutes": 895,
-   "airline": "Royal Air Maroc",
+   "stops": 2,
+   "minutes": 1700,
+   "airline": "Air Canada and Kenya Airways",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Brunswick",
@@ -6031,20 +6073,6 @@
    "url": "https://kiwi.com/u/48db5y44tf",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Mount Kilimanjaro",
-   "country": "Tanzania",
-   "region": "Africa",
-   "dep": "2027-02-22",
-   "ret": "2027-02-28",
-   "price": 1559,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1700,
-   "airline": "Air Canada and Kenya Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Sydney",
@@ -6079,15 +6107,15 @@
    "place": "Mombasa",
    "country": "Kenya",
    "region": "Africa",
-   "dep": "2027-03-27",
-   "ret": "2027-04-03",
-   "price": 1571,
+   "dep": "2027-01-30",
+   "ret": "2027-02-06",
+   "price": 1570,
    "usual": null,
    "stops": 2,
-   "minutes": 1990,
+   "minutes": 2075,
    "airline": "Air Canada, Jambojet Limited, and Kenya Airways",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Tivat",
@@ -6116,20 +6144,6 @@
    "airline": "Condor and MIAT",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Inuvik",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-03-06",
-   "ret": "2027-03-15",
-   "price": 1590,
-   "usual": null,
-   "stops": 4,
-   "minutes": 1055,
-   "airline": "Air North",
-   "src": "Google Flights",
-   "checked": "2026-12-22"
   },
   {
    "place": "Nadi",
@@ -6172,20 +6186,6 @@
    "airline": "Avianca and Gol",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Sal",
-   "country": "Cape Verde",
-   "region": "Africa",
-   "dep": "2027-01-17",
-   "ret": "2027-01-26",
-   "price": 1597,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1280,
-   "airline": "Tap Air Portugal",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Vientiane",
@@ -6236,15 +6236,15 @@
    "place": "Benghazi",
    "country": "Libya",
    "region": "Africa",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 1628,
+   "dep": "2027-02-04",
+   "ret": "2027-02-10",
+   "price": 1622,
    "usual": null,
    "stops": 1,
    "minutes": 1875,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   {
    "place": "Aleppo",
@@ -6273,7 +6273,7 @@
    "minutes": 1495,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Abeche",
@@ -6287,7 +6287,7 @@
    "minutes": 1495,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Faya-Largeau",
@@ -6301,7 +6301,7 @@
    "minutes": 1495,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Goa",
@@ -6346,6 +6346,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Old Crow",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-03-06",
+   "ret": "2027-03-12",
+   "price": 1654,
+   "usual": null,
+   "stops": 3,
+   "minutes": 1125,
+   "airline": "Air North",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Melbourne",
    "country": "Australia",
    "region": "Oceania",
@@ -6388,32 +6402,32 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Mauritius Island",
+   "country": "Mauritius",
+   "region": "Africa",
+   "dep": "2027-03-05",
+   "ret": "2027-03-14",
+   "price": 1684,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1655,
+   "airline": "Air Canada, British Airways, and Edelweiss Air",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Bamako",
    "country": "Mali",
    "region": "Africa",
-   "dep": "2027-01-22",
-   "ret": "2027-01-28",
+   "dep": "2027-01-29",
+   "ret": "2027-02-04",
    "price": 1696,
    "usual": null,
    "stops": 1,
    "minutes": 990,
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Mauritius Island",
-   "country": "Mauritius",
-   "region": "Africa",
-   "dep": "2027-03-06",
-   "ret": "2027-03-14",
-   "price": 1697,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1610,
-   "airline": "Air Canada and Air Mauritius",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Apia",
@@ -6487,6 +6501,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Inuvik",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-30",
+   "ret": "2027-02-08",
+   "price": 1743,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1255,
+   "airline": "Air North, Canadian North, and Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Kolkata",
    "country": "India",
    "region": "Asia",
@@ -6533,15 +6561,29 @@
    "place": "Bujumbura",
    "country": "Burundi",
    "region": "Africa",
-   "dep": "2027-03-04",
-   "ret": "2027-03-11",
-   "price": 1772,
+   "dep": "2027-02-25",
+   "ret": "2027-03-04",
+   "price": 1771,
    "usual": null,
    "stops": 2,
    "minutes": 1970,
    "airline": "Air Canada and Kenya Airways",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Antananarivo",
+   "country": "Madagascar",
+   "region": "Africa",
+   "dep": "2027-04-01",
+   "ret": "2027-04-10",
+   "price": 1779,
+   "usual": null,
+   "stops": 2,
+   "minutes": 2120,
+   "airline": "Air Canada and Kenya Airways",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Karachi",
@@ -6557,20 +6599,6 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Antananarivo",
-   "country": "Madagascar",
-   "region": "Africa",
-   "dep": "2027-04-01",
-   "ret": "2027-04-10",
-   "price": 1780,
-   "usual": null,
-   "stops": 2,
-   "minutes": 2120,
-   "airline": "Air Canada and Kenya Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Tehran",
@@ -6654,7 +6682,7 @@
    "minutes": 420,
    "airline": "Canadian North and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Nevşehir",
@@ -6825,13 +6853,13 @@
    "region": "Africa",
    "dep": "2027-03-25",
    "ret": "2027-04-02",
-   "price": 1917,
+   "price": 1916,
    "usual": null,
    "stops": 4,
    "minutes": 2240,
    "airline": "PrecisionAir, Qatar Airways, and Air Tanzania",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Lilongwe",
@@ -6889,7 +6917,7 @@
    "minutes": 270,
    "airline": "Canadian North and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Malatya",
@@ -6918,7 +6946,7 @@
    "minutes": 1850,
    "airline": "KLM and Kenya Airways",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Cambridge Bay",
@@ -6932,7 +6960,7 @@
    "minutes": 1230,
    "airline": "Canadian North and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Colombo",
@@ -6990,7 +7018,7 @@
    "minutes": 1555,
    "airline": "Canadian North and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Brazzaville",
@@ -7289,7 +7317,7 @@
    "minutes": 1620,
    "airline": "Canadian North and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Perth",
@@ -7549,6 +7577,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Nosy Be",
+   "country": "Madagascar",
+   "region": "Africa",
+   "dep": "2027-01-28",
+   "ret": "2027-02-04",
+   "price": 2666,
+   "usual": null,
+   "stops": 3,
+   "minutes": 2190,
+   "airline": "Air Canada, Ethiopian, Lufthansa, and Austrian",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Varanasi",
    "country": "India",
    "region": "Asia",
@@ -7561,20 +7603,6 @@
    "airline": "Air Canada, Air India, Porter Airlines, and Qatar Airways",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Nosy Be",
-   "country": "Madagascar",
-   "region": "Africa",
-   "dep": "2027-01-24",
-   "ret": "2027-01-30",
-   "price": 2713,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2050,
-   "airline": "Air Canada and Ethiopian",
-   "src": "Google Flights",
-   "checked": "2026-12-21"
   },
   {
    "place": "Bangui",
@@ -7825,6 +7853,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Pond Inlet",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-02-22",
+   "ret": "2027-03-01",
+   "price": 3780,
+   "usual": null,
+   "stops": 2,
+   "minutes": 985,
+   "airline": "Canadian North and Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Atyrau",
    "country": "Kazakhstan",
    "region": "Asia",
@@ -7866,20 +7908,6 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Pond Inlet",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-29",
-   "ret": "2027-02-05",
-   "price": 4144,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1565,
-   "airline": "Canadian North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Alice Springs",
@@ -7983,11 +8011,12 @@
    "checked": "2026-12-28"
   },
   "kingstoncanada": {
-   "name": "May Flowers",
-   "rating": 3.9,
-   "night": 89.5,
+   "name": "Riviera Inn and Suites 1000 Islands",
+   "rating": 3.6,
+   "night": 79.0,
+   "source": null,
    "taxes": true,
-   "checked": "2026-12-16"
+   "checked": "2026-12-28"
   },
   "calgarycanada": {
    "name": "Peace Home",
@@ -8280,9 +8309,648 @@
    "place": "Aruba",
    "country": "Aruba",
    "checked": "2026-12-28"
+  },
+  "liberiacostarica": {
+   "place": "Liberia",
+   "country": "Costa Rica",
+   "checked": "2026-12-28"
+  },
+  "puntacanadominicanrepublic": {
+   "place": "Punta Cana",
+   "country": "Dominican Republic",
+   "checked": "2026-12-28",
+   "hotel": "AC Hotel Punta Cana",
+   "rating": 4.4,
+   "source": null,
+   "dep": "2027-01-06",
+   "ret": "2027-01-11",
+   "flight": 376,
+   "stay": 521.5
   }
  },
  "sellers": [],
- "photos": {},
+ "photos": {
+  "winnipegcanada": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1794263754446-7b550febda95?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTF8fFdpbm5pcGVnJTIwQ2FuYWRhfGVufDF8MHx8fDE3OTg0MjcxMDd8MA&ixlib=rb-4.1.0",
+     "Cohen Berg",
+     "#262626",
+     "cohenberg"
+    ],
+    [
+     "https://images.unsplash.com/photo-1794263754537-5139d5c70261?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTd8fFdpbm5pcGVnJTIwQ2FuYWRhfGVufDF8MHx8fDE3OTg0MjcxMDd8MA&ixlib=rb-4.1.0",
+     "Cohen Berg",
+     "#8c8c8c",
+     "cohenberg"
+    ],
+    [
+     "https://images.unsplash.com/flagged/photo-1794263754414-72102a5c14bd?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjB8fFdpbm5pcGVnJTIwQ2FuYWRhfGVufDF8MHx8fDE3OTg0MjcxMDd8MA&ixlib=rb-4.1.0",
+     "Cohen Berg",
+     "#260c0c",
+     "cohenberg"
+    ],
+    [
+     "https://images.unsplash.com/photo-1756687137297-6d049d0ba57b?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mjl8fFdpbm5pcGVnJTIwQ2FuYWRhfGVufDF8MHx8fDE3OTg0MjcxMDd8MA&ixlib=rb-4.1.0",
+     "Cohen Berg",
+     "#a6d9f3",
+     "cohenberg"
+    ]
+   ]
+  },
+  "miamiunitedstates": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1574167701654-856d6406583e?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8TWlhbWklMjBVbml0ZWQlMjBTdGF0ZXN8ZW58MXwwfHx8MTc5ODQyNzEwN3ww&ixlib=rb-4.1.0",
+     "Kian Lem",
+     "#c0d9d9",
+     "kianlem"
+    ],
+    [
+     "https://images.unsplash.com/photo-1533106497176-45ae19e68ba2?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MXx8TWlhbWklMjBuaWdodGxpZmV8ZW58MXwwfHx8MTc5ODQyNzEwN3ww&ixlib=rb-4.1.0",
+     "Ryan Spencer",
+     "#264040",
+     "zombience"
+    ],
+    [
+     "https://images.unsplash.com/photo-1668438707660-a675b7fd29e5?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTF8fE1pYW1pJTIwVW5pdGVkJTIwU3RhdGVzfGVufDF8MHx8fDE3OTg0MjcxMDd8MA&ixlib=rb-4.1.0",
+     "T",
+     "#c0c0c0",
+     "rockhopper_penguin"
+    ],
+    [
+     "https://images.unsplash.com/photo-1556793095-97e571ae68a8?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTd8fE1pYW1pJTIwVW5pdGVkJTIwU3RhdGVzfGVufDF8MHx8fDE3OTg0MjcxMDd8MA&ixlib=rb-4.1.0",
+     "Kaysha",
+     "#0c73a6",
+     "kaysha"
+    ],
+    [
+     "https://images.unsplash.com/photo-1793925824904-375d6aa2539a?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjF8fE1pYW1pJTIwVW5pdGVkJTIwU3RhdGVzfGVufDF8MHx8fDE3OTg0MjcxMDd8MA&ixlib=rb-4.1.0",
+     "Ben Koorengevel",
+     "#8cc0f3",
+     "benkoorengevel"
+    ]
+   ]
+  },
+  "saskatooncanada": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "orlandounitedstates": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1609184889233-eff6dd93def4?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8T3JsYW5kbyUyMFVuaXRlZCUyMFN0YXRlc3xlbnwxfDB8fHwxNzk4NDI3MTA4fDA&ixlib=rb-4.1.0",
+     "Mick Haupt",
+     "#8cc0f3",
+     "rocinante_11"
+    ],
+    [
+     "https://images.unsplash.com/photo-1676149150667-55bd762e0795?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8T3JsYW5kbyUyMG5pZ2h0bGlmZXxlbnwxfDB8fHwxNzk4NDI3MTA4fDA&ixlib=rb-4.1.0",
+     "Jessica Christian",
+     "#262626",
+     "lovesquish"
+    ],
+    [
+     "https://images.unsplash.com/photo-1609184889514-656548112551?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8T3JsYW5kbyUyMFVuaXRlZCUyMFN0YXRlc3xlbnwxfDB8fHwxNzk4NDI3MTA4fDA&ixlib=rb-4.1.0",
+     "Mick Haupt",
+     "#8cc0f3",
+     "rocinante_11"
+    ],
+    [
+     "https://images.unsplash.com/photo-1734469326723-b26c29b98b6a?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTR8fE9ybGFuZG8lMjBVbml0ZWQlMjBTdGF0ZXN8ZW58MXwwfHx8MTc5ODQyNzEwOHww&ixlib=rb-4.1.0",
+     "Mick Haupt",
+     "#0c2626",
+     "rocinante_11"
+    ],
+    [
+     "https://images.unsplash.com/photo-1609184889226-60abcd51ad33?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTV8fE9ybGFuZG8lMjBVbml0ZWQlMjBTdGF0ZXN8ZW58MXwwfHx8MTc5ODQyNzEwOHww&ixlib=rb-4.1.0",
+     "Mick Haupt",
+     "#0c2640",
+     "rocinante_11"
+    ]
+   ]
+  },
+  "thunderbaycanada": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "saintjohncanada": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "monctoncanada": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "reginacanada": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1706236162556-05f279a34d45?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mjh8fFJlZ2luYSUyMENhbmFkYXxlbnwxfDB8fHwxNzk4NDI3MTEwfDA&ixlib=rb-4.1.0",
+     "Kaz Vogel",
+     "#a6c0c0",
+     "kazev"
+    ]
+   ]
+  },
+  "charlottetowncanada": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1587209820617-655890dcf4fe?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8Q2hhcmxvdHRldG93biUyMENhbmFkYXxlbnwxfDB8fHwxNzk4NDI3MTEwfDA&ixlib=rb-4.1.0",
+     "Alex",
+     "#73c0f3",
+     "alexmette"
+    ]
+   ]
+  },
+  "stjohnscanada": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "montegobayjamaica": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1558031715-5c8d48b508bd?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8TW9udGVnbyUyMEJheSUyMEphbWFpY2F8ZW58MXwwfHx8MTc5ODQyNzExMXww&ixlib=rb-4.1.0",
+     "Alexander John",
+     "#d9d9d9",
+     "aljohn2006"
+    ],
+    [
+     "https://images.unsplash.com/photo-1589960592070-d7ecdcd577e4?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8TW9udGVnbyUyMEJheSUyMEphbWFpY2F8ZW58MXwwfHx8MTc5ODQyNzExMXww&ixlib=rb-4.1.0",
+     "Brighton Pereira",
+     "#c0a68c",
+     "brighton1977"
+    ]
+   ]
+  },
+  "sanfranciscounitedstates": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/flagged/photo-1565896141391-f1e7433604be?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8U2FuJTIwRnJhbmNpc2NvJTIwVW5pdGVkJTIwU3RhdGVzfGVufDF8MHx8fDE3OTg0MjcxMTF8MA&ixlib=rb-4.1.0",
+     "Matthias Mullie",
+     "#404040",
+     "matthiasmullie"
+    ],
+    [
+     "https://images.unsplash.com/photo-1669206333066-1c858fbc7903?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8U2FuJTIwRnJhbmNpc2NvJTIwVW5pdGVkJTIwU3RhdGVzfGVufDF8MHx8fDE3OTg0MjcxMTF8MA&ixlib=rb-4.1.0",
+     "Mauro Lima",
+     "#a6c0c0",
+     "limamauro23"
+    ],
+    [
+     "https://images.unsplash.com/photo-1610312278520-bcc893a3ff1d?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NXx8U2FuJTIwRnJhbmNpc2NvJTIwVW5pdGVkJTIwU3RhdGVzfGVufDF8MHx8fDE3OTg0MjcxMTF8MA&ixlib=rb-4.1.0",
+     "Varun Yadav",
+     "#c0c0c0",
+     "vay2250"
+    ],
+    [
+     "https://images.unsplash.com/photo-1598197904775-6de974571795?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTB8fFNhbiUyMEZyYW5jaXNjbyUyMFVuaXRlZCUyMFN0YXRlc3xlbnwxfDB8fHwxNzk4NDI3MTExfDA&ixlib=rb-4.1.0",
+     "Nanda Firdaus",
+     "#0c59c0",
+     "nanda_firdaus"
+    ]
+   ]
+  },
+  "cancunmexico": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1510097467424-192d713fd8b2?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8Q2FuYyVDMyVCQW4lMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExMnww&ixlib=rb-4.1.0",
+     "Gerson Repreza",
+     "#0c7373",
+     "gersonrepreza"
+    ],
+    [
+     "https://images.unsplash.com/photo-1512653545212-2a3c77b17546?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MzB8fENhbmMlQzMlQkFuJTIwbmlnaHRsaWZlfGVufDF8MHx8fDE3OTg0MjcxMTJ8MA&ixlib=rb-4.1.0",
+     "Arnold Dogelis",
+     "#404059",
+     "adogelis"
+    ],
+    [
+     "https://images.unsplash.com/photo-1711220465753-2450b31ea318?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTB8fENhbmMlQzMlQkFuJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTJ8MA&ixlib=rb-4.1.0",
+     "Jan Bachor",
+     "#a6c0d9",
+     "janbachor"
+    ],
+    [
+     "https://images.unsplash.com/photo-1710776507603-269d18e03be1?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTF8fENhbmMlQzMlQkFuJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTJ8MA&ixlib=rb-4.1.0",
+     "Tomas Martinez",
+     "#0cd9f3",
+     "tomasmartinez"
+    ],
+    [
+     "https://images.unsplash.com/photo-1659990464871-9b145d74a2f4?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTR8fENhbmMlQzMlQkFuJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTJ8MA&ixlib=rb-4.1.0",
+     "Ritik Gautam",
+     "#73c0f3",
+     "ritikg"
+    ]
+   ]
+  },
+  "worcesterunitedstates": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "puertovallartamexico": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1596669500506-f036c9f37692?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8UHVlcnRvJTIwVmFsbGFydGElMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExM3ww&ixlib=rb-4.1.0",
+     "Manuel Marín",
+     "#260c0c",
+     "mmarin1"
+    ],
+    [
+     "https://images.unsplash.com/photo-1580223943296-6ae88a88f01e?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTB8fFB1ZXJ0byUyMFZhbGxhcnRhJTIwbmlnaHRsaWZlfGVufDF8MHx8fDE3OTg0MjcxMTN8MA&ixlib=rb-4.1.0",
+     "Alonso Reyes",
+     "#262626",
+     "alonsoreyes"
+    ],
+    [
+     "https://images.unsplash.com/photo-1648852793384-09104a9729e7?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTV8fFB1ZXJ0byUyMFZhbGxhcnRhJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTN8MA&ixlib=rb-4.1.0",
+     "Ty Downs",
+     "#d9d9c0",
+     "tydowns"
+    ],
+    [
+     "https://images.unsplash.com/photo-1622607514225-acd3758da04d?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjB8fFB1ZXJ0byUyMFZhbGxhcnRhJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTN8MA&ixlib=rb-4.1.0",
+     "Alan Serna",
+     "#8c8ca6",
+     "alanserna"
+    ],
+    [
+     "https://images.unsplash.com/photo-1648623193063-fb1e9223fe52?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mjh8fFB1ZXJ0byUyMFZhbGxhcnRhJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTN8MA&ixlib=rb-4.1.0",
+     "Victor Dominguez",
+     "#0c2640",
+     "vada9620"
+    ]
+   ]
+  },
+  "austinunitedstates": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1746047354935-1678a04cb408?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTZ8fEF1c3RpbiUyMFVuaXRlZCUyMFN0YXRlc3xlbnwxfDB8fHwxNzk4NDI3MTEzfDA&ixlib=rb-4.1.0",
+     "Daniel Romero",
+     "#262626",
+     "rmrdnl"
+    ],
+    [
+     "https://images.unsplash.com/photo-1710131761087-a0667ec6ed18?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8OHx8QXVzdGluJTIwbmlnaHRsaWZlfGVufDF8MHx8fDE3OTg0MjcxMTR8MA&ixlib=rb-4.1.0",
+     "Anshul",
+     "#735940",
+     "tomatopictures1"
+    ],
+    [
+     "https://images.unsplash.com/photo-1758735802963-69732ca16205?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTh8fEF1c3RpbiUyMFVuaXRlZCUyMFN0YXRlc3xlbnwxfDB8fHwxNzk4NDI3MTEzfDA&ixlib=rb-4.1.0",
+     "Justin Wolff",
+     "#0c2640",
+     "jayphoto"
+    ],
+    [
+     "https://images.unsplash.com/photo-1766425597308-2cea2422283c?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjN8fEF1c3RpbiUyMFVuaXRlZCUyMFN0YXRlc3xlbnwxfDB8fHwxNzk4NDI3MTEzfDA&ixlib=rb-4.1.0",
+     "Sasha Matveeva",
+     "#262626",
+     "sashamatveeva"
+    ],
+    [
+     "https://images.unsplash.com/photo-1621906165555-7d545fc92849?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8QXVzdGluJTIwVW5pdGVkJTIwU3RhdGVzfGVufDF8MHx8fDE3OTg0MjcxMTN8MA&ixlib=rb-4.1.0",
+     "Natilyn Hicks Photography",
+     "#f3f3f3",
+     "natilyn"
+    ]
+   ]
+  },
+  "liberiacostarica": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "puntacanadominicanrepublic": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1580020663348-79fdfe831847?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mjl8fFB1bnRhJTIwQ2FuYSUyMERvbWluaWNhbiUyMFJlcHVibGljfGVufDF8MHx8fDE3OTg0MjcxMTR8MA&ixlib=rb-4.1.0",
+     "David Hughes",
+     "#2673a6",
+     "davidwhughes"
+    ],
+    [
+     "https://images.unsplash.com/photo-1576801582643-c4e3d33efd2e?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8OXx8UHVudGElMjBDYW5hJTIwbmlnaHRsaWZlfGVufDF8MHx8fDE3OTg0MjcxMTV8MA&ixlib=rb-4.1.0",
+     "Joshua Bedford",
+     "#26260c",
+     "joshuabedford"
+    ],
+    [
+     "https://images.unsplash.com/photo-1504897264915-7a1d030ccd00?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NXx8UHVudGElMjBDYW5hJTIwRG9taW5pY2FuJTIwUmVwdWJsaWN8ZW58MXwwfHx8MTc5ODQyNzExNHww&ixlib=rb-4.1.0",
+     "Joe deSousa",
+     "#262626",
+     "mustangjoe"
+    ],
+    [
+     "https://images.unsplash.com/photo-1589271589010-132f9d82f976?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjR8fFB1bnRhJTIwQ2FuYSUyMERvbWluaWNhbiUyMFJlcHVibGljfGVufDF8MHx8fDE3OTg0MjcxMTR8MA&ixlib=rb-4.1.0",
+     "Jared Lisack",
+     "#267373",
+     "jredl"
+    ]
+   ]
+  },
+  "guadalajaramexico": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1606626957171-90fd2d278b6f?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTl8fEd1YWRhbGFqYXJhJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTV8MA&ixlib=rb-4.1.0",
+     "Jose Juan",
+     "#4073a6",
+     "jgil_27"
+    ],
+    [
+     "https://images.unsplash.com/photo-1708733656720-1002b6f61cb0?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8OXx8R3VhZGFsYWphcmElMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExNXww&ixlib=rb-4.1.0",
+     "Sergio Rodríguez",
+     "#262626",
+     "sergiordgz"
+    ],
+    [
+     "https://images.unsplash.com/photo-1797985444598-e24e9b7e9f9e?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjZ8fEd1YWRhbGFqYXJhJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTV8MA&ixlib=rb-4.1.0",
+     "ALEJANDRO POHLENZ",
+     "#0c59a6",
+     "apohlenz"
+    ],
+    [
+     "https://images.unsplash.com/photo-1599347099009-362edb5bd084?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MzB8fEd1YWRhbGFqYXJhJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTV8MA&ixlib=rb-4.1.0",
+     "Jose Juan",
+     "#737359",
+     "jgil_27"
+    ]
+   ]
+  },
+  "mexicocitymexico": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1580934738416-ad531f2920f7?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8TWV4aWNvJTIwQ2l0eSUyME1leGljb3xlbnwxfDB8fHwxNzk4NDI3MTE2fDA&ixlib=rb-4.1.0",
+     "Pyro Jenka",
+     "#260c0c",
+     "pyrojenka"
+    ],
+    [
+     "https://images.unsplash.com/photo-1796711154534-a421e756704a?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTF8fE1leGljbyUyMENpdHklMjBuaWdodGxpZmV8ZW58MXwwfHx8MTc5ODQyNzExN3ww&ixlib=rb-4.1.0",
+     "Darien Attridge",
+     "#260c0c",
+     "dariendesigns"
+    ],
+    [
+     "https://images.unsplash.com/photo-1592846642494-bcf7ea25abb8?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjF8fE1leGljbyUyMENpdHklMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExNnww&ixlib=rb-4.1.0",
+     "RODRIGO GONZALEZ",
+     "#26260c",
+     "eneasmx"
+    ],
+    [
+     "https://images.unsplash.com/photo-1601158582452-df217c5245d9?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjR8fE1leGljbyUyMENpdHklMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExNnww&ixlib=rb-4.1.0",
+     "Daniel Lloyd Blunk-Fernández",
+     "#a6a6c0",
+     "blunkorama"
+    ],
+    [
+     "https://images.unsplash.com/photo-1594225741587-3b2a7b322e80?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mjl8fE1leGljbyUyMENpdHklMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExNnww&ixlib=rb-4.1.0",
+     "Pedro Vit",
+     "#8ca6c0",
+     "pedrovit"
+    ]
+   ]
+  },
+  "phoenixunitedstates": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "curacaocuracao": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1724597837785-09f3f1c04e51?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8Q3VyYSVDMyVBN2FvJTIwQ3VyYSVDMyVBN2FvfGVufDF8MHx8fDE3OTg0MjcxMTd8MA&ixlib=rb-4.1.0",
+     "Bent Van Aeken",
+     "#c0d9f3",
+     "bentje"
+    ],
+    [
+     "https://images.unsplash.com/photo-1724598495233-75933834ce0c?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8Q3VyYSVDMyVBN2FvJTIwQ3VyYSVDMyVBN2FvfGVufDF8MHx8fDE3OTg0MjcxMTd8MA&ixlib=rb-4.1.0",
+     "Bent Van Aeken",
+     "#c0d9f3",
+     "bentje"
+    ],
+    [
+     "https://images.unsplash.com/photo-1724598170629-7e264f14f6de?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8Q3VyYSVDMyVBN2FvJTIwQ3VyYSVDMyVBN2FvfGVufDF8MHx8fDE3OTg0MjcxMTd8MA&ixlib=rb-4.1.0",
+     "Bent Van Aeken",
+     "#0c4059",
+     "bentje"
+    ],
+    [
+     "https://images.unsplash.com/photo-1612972934371-69ab1e7014b4?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTh8fEN1cmElQzMlQTdhbyUyMEN1cmElQzMlQTdhb3xlbnwxfDB8fHwxNzk4NDI3MTE3fDA&ixlib=rb-4.1.0",
+     "Bas van der Linden",
+     "#d9d9d9",
+     "basvdlinden98"
+    ]
+   ]
+  },
+  "tulummexico": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1581710862235-eb6e05d8783f?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8VHVsdW0lMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExOHww&ixlib=rb-4.1.0",
+     "Darren Lawrence",
+     "#404026",
+     "wild_away"
+    ],
+    [
+     "https://images.unsplash.com/photo-1723459640594-5ac71fac9e64?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTN8fFR1bHVtJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTh8MA&ixlib=rb-4.1.0",
+     "Dimitris Kiriakakis",
+     "#598cc0",
+     "dimeloper"
+    ],
+    [
+     "https://images.unsplash.com/photo-1665618980645-ca9cd5e68508?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTR8fFR1bHVtJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTh8MA&ixlib=rb-4.1.0",
+     "Laura LaBrie",
+     "#a6c0d9",
+     "lauralabrie"
+    ],
+    [
+     "https://images.unsplash.com/photo-1670353032525-6a18b5311627?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTd8fFR1bHVtJTIwTWV4aWNvfGVufDF8MHx8fDE3OTg0MjcxMTh8MA&ixlib=rb-4.1.0",
+     "Claude Piché",
+     "#d9d9f3",
+     "peecho"
+    ]
+   ]
+  },
+  "sanjosedelcabomexico": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1670558032360-8ab4eda97e7b?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTd8fFNhbiUyMEpvcyVDMyVBOSUyMGRlbCUyMENhYm8lMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExOHww&ixlib=rb-4.1.0",
+     "Ty Downs",
+     "#404040",
+     "tydowns"
+    ],
+    [
+     "https://images.unsplash.com/photo-1674221416849-c0381976d0ee?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MzB8fFNhbiUyMEpvcyVDMyVBOSUyMGRlbCUyMENhYm8lMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExOHww&ixlib=rb-4.1.0",
+     "Srini Somanchi",
+     "#404040",
+     "sriniunsplash"
+    ]
+   ]
+  },
+  "minneapolisunitedstates": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1581942103574-08344fc42d98?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8TWlubmVhcG9saXMlMjBVbml0ZWQlMjBTdGF0ZXN8ZW58MXwwfHx8MTc5ODQyNzExOXww&ixlib=rb-4.1.0",
+     "Gero Camp",
+     "#a68c73",
+     "gerocamp"
+    ]
+   ]
+  },
+  "kingstonjamaica": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1625180585040-77cc34f8998c?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTF8fEtpbmdzdG9uJTIwSmFtYWljYXxlbnwxfDB8fHwxNzk4NDI3MTE5fDA&ixlib=rb-4.1.0",
+     "Kenrick Baksh",
+     "#40a6d9",
+     "kenrick"
+    ],
+    [
+     "https://images.unsplash.com/photo-1613143800567-7fd2451107b8?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTh8fEtpbmdzdG9uJTIwSmFtYWljYXxlbnwxfDB8fHwxNzk4NDI3MTE5fDA&ixlib=rb-4.1.0",
+     "Ajala Kings",
+     "#738c73",
+     "ajalakings"
+    ],
+    [
+     "https://images.unsplash.com/photo-1583166615346-edadc433eaa7?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Nnx8S2luZ3N0b24lMjBKYW1haWNhfGVufDF8MHx8fDE3OTg0MjcxMTl8MA&ixlib=rb-4.1.0",
+     "Nigel SB Photography",
+     "#FDFDFD",
+     "nigelsb"
+    ],
+    [
+     "https://images.unsplash.com/photo-1700932702950-ad70d69f5212?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTR8fEtpbmdzdG9uJTIwSmFtYWljYXxlbnwxfDB8fHwxNzk4NDI3MTE5fDA&ixlib=rb-4.1.0",
+     "Kristóf Vizy",
+     "#f3f3f3",
+     "krisv"
+    ]
+   ]
+  },
+  "mantaecuador": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "montroseunitedstates": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "lisbonportugal": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MXx8TGlzYm9uJTIwUG9ydHVnYWx8ZW58MXwwfHx8MTc5ODQyNzEyMHww&ixlib=rb-4.1.0",
+     "Aayush Gupta",
+     "#d9d9d9",
+     "aayush_gupta"
+    ],
+    [
+     "https://images.unsplash.com/photo-1790877741044-09acdf7231aa?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8TGlzYm9uJTIwbmlnaHRsaWZlfGVufDF8MHx8fDE3OTg0MjcxMjF8MA&ixlib=rb-4.1.0",
+     "Abigail Ybarra",
+     "#262626",
+     "creativecoast"
+    ],
+    [
+     "https://images.unsplash.com/photo-1558102400-72da9fdbecae?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8TGlzYm9uJTIwUG9ydHVnYWx8ZW58MXwwfHx8MTc5ODQyNzEyMHww&ixlib=rb-4.1.0",
+     "Svetlana Gumerova",
+     "#0c8cc0",
+     "bananablackcat"
+    ],
+    [
+     "https://images.unsplash.com/photo-1525207934214-58e69a8f8a3e?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Nnx8TGlzYm9uJTIwUG9ydHVnYWx8ZW58MXwwfHx8MTc5ODQyNzEyMHww&ixlib=rb-4.1.0",
+     "Andreas Brücker",
+     "#262626",
+     "andreasbruecker"
+    ],
+    [
+     "https://images.unsplash.com/photo-1599069158346-684fee0e414a?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8N3x8TGlzYm9uJTIwUG9ydHVnYWx8ZW58MXwwfHx8MTc5ODQyNzEyMHww&ixlib=rb-4.1.0",
+     "André Lergier",
+     "#f3f3f3",
+     "andrelergier"
+    ]
+   ]
+  },
+  "riohatopanama": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "limaperu": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1577587230708-187fdbef4d91?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MXx8TGltYSUyMFBlcnV8ZW58MXwwfHx8MTc5ODQyNzEyMXww&ixlib=rb-4.1.0",
+     "Aarom Ore",
+     "#c0c0c0",
+     "creatorsproduce"
+    ],
+    [
+     "https://images.unsplash.com/photo-1585318822499-a5a2aa250b4b?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTJ8fExpbWElMjBQZXJ1fGVufDF8MHx8fDE3OTg0MjcxMjF8MA&ixlib=rb-4.1.0",
+     "David Ress",
+     "#264040",
+     "ohdavid"
+    ],
+    [
+     "https://images.unsplash.com/photo-1589553666697-7243df84b113?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTd8fExpbWElMjBQZXJ1fGVufDF8MHx8fDE3OTg0MjcxMjF8MA&ixlib=rb-4.1.0",
+     "Mike Swigunski",
+     "#0c2626",
+     "mike_swigunski"
+    ],
+    [
+     "https://images.unsplash.com/photo-1714876906025-77b148689e2c?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjZ8fExpbWElMjBQZXJ1fGVufDF8MHx8fDE3OTg0MjcxMjF8MA&ixlib=rb-4.1.0",
+     "Hongbin",
+     "#a6c0d9",
+     "hbsun2013"
+    ]
+   ]
+  },
+  "laromanadominicanrepublic": {
+   "checked": "2026-12-28",
+   "p": []
+  },
+  "dublinireland": {
+   "checked": "2026-12-28",
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1518005068251-37900150dfca?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8RHVibGluJTIwSXJlbGFuZHxlbnwxfDB8fHwxNzk4NDI3MTIyfDA&ixlib=rb-4.1.0",
+     "Diogo Palhais",
+     "#f3f3f3",
+     "diogopalhais"
+    ],
+    [
+     "https://images.unsplash.com/photo-1564924126725-8973bcdee2de?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjN8fER1YmxpbiUyMElyZWxhbmR8ZW58MXwwfHx8MTc5ODQyNzEyMnww&ixlib=rb-4.1.0",
+     "Jeremy Matteo",
+     "#8c8c8c",
+     "overinireland"
+    ],
+    [
+     "https://images.unsplash.com/photo-1502700807168-484a3e7889d0?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTh8fER1YmxpbiUyMElyZWxhbmR8ZW58MXwwfHx8MTc5ODQyNzEyMnww&ixlib=rb-4.1.0",
+     "Alex Block",
+     "#262626",
+     "alexblock"
+    ],
+    [
+     "https://images.unsplash.com/photo-1564922710783-fc655d718134?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjV8fER1YmxpbiUyMElyZWxhbmR8ZW58MXwwfHx8MTc5ODQyNzEyMnww&ixlib=rb-4.1.0",
+     "Jeremy Matteo",
+     "#598cd9",
+     "overinireland"
+    ]
+   ]
+  }
+ },
  "notes": []
 }
