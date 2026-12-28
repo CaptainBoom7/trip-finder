@@ -41,7 +41,7 @@ jobs:
           mkdir -p _site && cp index.html prices.json config.json _site/
           cp places.json photos.json candidates.json review.html card.png caption.txt newsletter.html _site/ 2>/dev/null || true
           cp -r guides _site/ 2>/dev/null || true
-          cp sitemap.xml favicon.svg world.svg now.json sw.js manifest.json icon-192.png icon-512.png _site/ 2>/dev/null || true
+          cp sitemap.xml favicon.svg world.svg now.json multi.json sw.js manifest.json icon-192.png icon-512.png _site/ 2>/dev/null || true
           cp google*.html _site/ 2>/dev/null || true
       - if: steps.add.outputs.new == '1'
         uses: actions/upload-pages-artifact@v5
