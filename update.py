@@ -121,6 +121,19 @@ def next_tuesday(today):
     return d + dt.timedelta((1 - d.weekday()) % 7)
 
 
+def fx(base):
+    """Daily reference exchange rates (free, no key) so visitors can see prices in their own currency."""
+    try:
+        req = urllib.request.Request(f"https://api.frankfurter.dev/v1/latest?base={urllib.parse.quote(base)}", headers={"User-Agent": "ElectiveTravels/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)
+        rates = {k: v for k, v in d["rates"].items() if re.fullmatch(r"[A-Z]{3}", k) and isinstance(v, (int, float)) and v > 0}
+        return {"base": base, "date": d.get("date"), "rates": rates} if rates else None
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError) as e:
+        print("Exchange rates not updated:", e)
+        return None
+
+
 def refresh():
     c, g, k = load(ROOT / "config.json"), load(ROOT / "ground.json"), key()
     old = load(OUT) if OUT.exists() else {"trips": [], "stays": {}}
@@ -222,7 +235,8 @@ def refresh():
 
     new = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "home": c["home"], "home_country": home,
            "currency": c["currency"], "ground_from": tue.isoformat(), "areas_checked": done, "origin_used": use, "resting": rest, "ground": g, "trips": trips,
-           "stays": stays, "packs": packs, "sellers": sellers, "photos": old.get("photos", {}), "notes": notes}
+           "stays": stays, "packs": packs, "sellers": sellers, "photos": old.get("photos", {}), "notes": notes,
+           "fx": fx(c["currency"]) or old.get("fx")}
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(new, ensure_ascii=False, indent=1), "utf-8")
     tmp.replace(OUT)
@@ -242,17 +256,21 @@ PARTY = set("cancun puntacana miami lasvegas neworleans nashville montreal barce
             "austin fortlauderdale orlando sanjuan santodomingo mexicocity guadalajara bogota manila singapore hongkong paris malaga valencia seville "
             "sevilla palma zagreb sofia bucharest riga tallinn reykjavik edinburgh manchester liverpool glasgow quebeccity vancouver halifax".split())
 SAME_NAME = set("london windsor kingston paris hamilton cambridge sydney victoria perth birmingham manchester dover athens rome florence waterloo "
-                "brunswick richmond berlin dublin toledo valencia cordoba stjohns saintjohn portland".split())  # places in Canada/US that share a famous name
+                "brunswick richmond berlin dublin toledo valencia cordoba stjohns saintjohn portland worcester montrose".split())  # places in Canada/US that share a famous name
+AMBIG = set("manta liberia regina victoria nice split bath reading mobile orange phoenix montrose worcester kingston hamilton florence santiago "
+            "georgetown concepcion salvador colon cordoba valencia trinidad".split())  # names that are also common words or other places: the photo must name the country too
 SCENE = re.compile(r"beach|night|skyline|cityscape|aerial|drone|sunset|sunrise|dusk|panoram|view|coast|bay\b|harbou?r|marina|old town|street|plaza|square|island|"
                    r"mountain|lake|waterfall|cliff|ocean|sea\b|lagoon|resort|pool|neon|lights|bridge|downtown|tower|castle|palace|temple|ruins|market", re.I)
 PEOPLE = re.compile(r"\b(woman|women|man|men|girl|boy|couple|portrait|selfie|model|posing|bride|groom|child|kid|baby|person|people)\b", re.I)
-BAD = re.compile(r"airport|terminal|airplane|aeroplane|\bplanes?\b|aircraft|runway|(?<!neon )\bsigns?\b|signage|logo|\bmaps?\b|menu|document|passport|ticket|screenshot|\btext\b|poster|flag\b", re.I)  # not what sells a trip
+BAD = re.compile(r"airport|terminal|airplane|aeroplane|\bplanes?\b|aircraft|runway|(?<!neon )\bsigns?\b|signage|logo|\bmaps?\b|menu|document|passport|ticket|screenshot|\btext\b|poster|flag\b|"
+                 r"underwater|turtle|stingray|manta ray|\bfish|close-?up|macro|\bcranes?\b|construction|parking|\bcars?\b|vehicle|cadillac|truck|portrait|selfie|"
+                 r"\bfood\b|\bdish\b|plate|coffee|\bcups?\b|\bdogs?\b|\bcats?\b|\bbirds?\b|insect|flower|\bleaf\b|texture|pattern|abstract|toy|pi[ñn]ata", re.I)  # not what sells a trip
 NIGHT = re.compile(r"night|club|\bbars?\b|\bpubs?\b|party|neon|concert|festival|\bdj\b|disco|crowd|lights", re.I)
 
 
-def unsplash(q, k):
+def unsplash(q, k, page=1):
     """One Unsplash search: (results, searches left this hour, hourly limit)."""
-    req = urllib.request.Request(f"{UX}/search/photos?" + urllib.parse.urlencode({"query": q, "orientation": "landscape", "per_page": 30, "content_filter": "high"}),
+    req = urllib.request.Request(f"{UX}/search/photos?" + urllib.parse.urlencode({"query": q, "orientation": "landscape", "per_page": 30, "content_filter": "high", "page": page}),
                                  headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1", "User-Agent": "trip-finder/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
@@ -260,6 +278,24 @@ def unsplash(q, k):
             return json.load(r).get("results", []), int(h.get("X-Ratelimit-Remaining") or 99), int(h.get("X-Ratelimit-Limit") or 50)
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Unsplash said {e.code}" + (" (check the UNSPLASH_KEY secret)" if e.code in (401, 403) else " (hourly limit)" if e.code == 429 else ""))
+
+
+CANDS = ROOT / "candidates.json"
+pid = lambda u: (re.search(r"/photo-([\w-]+)", u or "") or [0, ""])[1]  # a photo's id, taken from its address
+
+
+def picks(c):
+    """Your yes and no votes from the photo review page, kept by the Cloudflare helper: {place: {"y": [[url, name, colour, user, id]], "n": [ids]}}."""
+    api = str((c.get("site") or {}).get("api") or "").rstrip("/")
+    if not re.match(r"https://|http://127\.0\.0\.1[:/]", api):
+        return {}
+    try:
+        with urllib.request.urlopen(urllib.request.Request(api + "/picks", headers={"User-Agent": "trip-finder/1.0"}), timeout=30) as r:
+            d = json.load(r)
+        return {k: v for k, v in d.items() if isinstance(v, dict)} if isinstance(d, dict) else {}
+    except (urllib.error.URLError, TimeoutError, ValueError) as e:
+        print("Photo votes not read:", e)
+        return {}
 
 
 def photos():
@@ -270,6 +306,17 @@ def photos():
         sys.exit("No Unsplash key. Add the UNSPLASH_KEY secret on GitHub, or save the key in ~/.trip-finder-unsplash.")
     c, d, today = load(ROOT / "config.json"), load(OUT), dt.date.today()
     have = load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})  # photos live in their own file, so the hourly photo run never touches prices
+    block = {str(b).strip() for b in c.get("photo_block", []) if str(b).strip()}
+    blocked = lambda u: "/flagged/" in u or any(b in u for b in block)
+    for v in have.values():  # photos someone marked as not showing the place go for good
+        keep = [x for x in v.get("p", []) if not blocked(x[0])]
+        if len(keep) < len(v.get("p", [])):
+            v["p"], v["n"] = keep, 0
+    votes, cands = picks(c), (load(CANDS) if CANDS.exists() else {})
+    reviewed = lambda kk: bool((votes.get(kk) or {}).get("y") or (votes.get(kk) or {}).get("n"))
+    voted = lambda kk: {str(x[4]) for x in (votes.get(kk) or {}).get("y", []) if len(x) > 4} | {str(i) for i in (votes.get(kk) or {}).get("n", [])}
+    ap = json.loads(re.search(r"const AP=(\{.*?\});", (ROOT / "index.html").read_text("utf-8")).group(1))
+    lum = lambda h: (lambda r, g, b: (.299 * r + .587 * g + .114 * b) / 255)(*[int(h[i:i + 2], 16) for i in (1, 3, 5)]) if re.fullmatch(r"#[0-9a-fA-F]{6}", h or "") else .5
     old, retry = (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat(), (today - dt.timedelta(7)).isoformat()
     want_n, keep_n = c.get("photos_min", 5), c.get("photos_max", 8)
     off = lambda t: 1 - t["price"] / t["usual"] if t.get("usual") else 0
@@ -279,35 +326,45 @@ def photos():
     todo, seen = [], set()
     for p, co, where in places:
         kk, h = norm(p + co), have.get(norm(p + co))
-        if kk not in seen and (not h or h.get("n") != 2 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry)):
-            seen.add(kk)
-            todo.append((p, co, where))
-    todo.sort(key=lambda x: len((have.get(norm(x[0] + x[1])) or {}).get("p", [])) >= 3)  # places with no photos at all first
+        if kk in seen:
+            continue
+        seen.add(kk)
+        auto = not reviewed(kk) and (not h or h.get("n") != 3 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry))
+        cc = cands.get(kk)  # photos for you to review: needed once per place, and again when you have voted on them all without 5 yeses
+        more = cc is None or (reviewed(kk) and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", [])))
+        if auto or more:
+            todo.append((p, co, where, auto))
+    todo.sort(key=lambda x: (not reviewed(norm(x[0] + x[1])), len((have.get(norm(x[0] + x[1])) or {}).get("p", [])) >= 3, not x[3]))  # places you are reviewing, then places with no photos
     cap, calls, left, limit, done = c.get("photo_searches_per_run", 4000), 0, 99, 50, 0
     text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
                                *[t.get("title", "") for t in x.get("tags") or []]])
-    bare = sum(1 for p, co, _ in todo if not (have.get(norm(p + co)) or {}).get("p"))
-    for p, co, where in todo:
+    bare = sum(1 for p, co, _, _ in todo if not (have.get(norm(p + co)) or {}).get("p"))
+    for p, co, where, auto in todo:
         if calls >= cap or left <= 1:
             break
         had = bool((have.get(norm(p + co)) or {}).get("p"))
         bare -= 0 if had else 1
         name = p.split(",")[0].strip()
         want, home = norm(name), co in ("Canada", "United States")
-        hint = norm(where or co) if home and want in SAME_NAME else ""
+        state = ((ap.get(norm(p + co)) or "").split(":") + ["", ""])[1].split(", ")[1:2]
+        hint = norm(state[0] if state else where or co) if want in SAME_NAME | AMBIG and (home or want in AMBIG) else ""
         fits = lambda x: want in norm(text(x)) and (not hint or hint in norm(text(x))) and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4 \
-            and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/photo-") and not BAD.search(text(x))
+            and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/photo-") and not BAD.search(text(x)) \
+            and not blocked(x["urls"]["raw"]) and lum(x.get("color")) >= .06
         party = want in PARTY and not (home and want in SAME_NAME)
         queries = [f"{name} {where or co}"] + ([f"{name} nightlife"] if party else []) + [f"{name} {hint or 'city'}", f"{name} {hint} travel".replace("  ", " ")]
-        got, night, ids = [], [], set()
+        got, night, ids, kk = [], [], set(), norm(p + co)
+        page = 1 if auto or kk not in cands else cands[kk].get("pg", 1) + 1
+        if not auto:
+            queries = queries[:1]  # only more photos to review: one search, the next page of results
         try:
             for i, q in enumerate(queries):
                 if (i and len(got) + len(night) >= keep_n and "nightlife" not in q) or calls >= cap or left <= 1:
                     break
-                if i and len(got) >= 1 and left - 1 <= min(bare, cap - calls):  # more searches here would leave places with no photo at all
+                if i and left - 1 <= min(bare, cap - calls):  # more searches here would leave places with no photo at all
                     break
                 calls += 1
-                res, left, limit = unsplash(q, k)
+                res, left, limit = unsplash(q, k, page)
                 for x in res:
                     if x["id"] in ids or not fits(x):
                         continue
@@ -320,10 +377,19 @@ def photos():
             print(f"Photos for {p}: {e}")
             continue
         got.sort(key=lambda x: (2 if SCENE.search(text(x)) else 0) - (3 if PEOPLE.search(text(x)) else 0), reverse=True)
+        no = {str(i) for i in (votes.get(kk) or {}).get("n", [])}
+        old_c = [x for x in (cands.get(kk) or {}).get("c", []) if pid(x[0]) not in no]
+        new_c = [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "", (x.get("user") or {}).get("username") or "",
+                  (x.get("links") or {}).get("download_location", ""), (x.get("alt_description") or x.get("description") or "")[:90]] for x in night + got]
+        have_ids = {pid(x[0]) for x in old_c}
+        cands[kk] = {"pg": page, "c": (old_c + [x for x in new_c if pid(x[0]) not in have_ids and pid(x[0]) not in no])[:30]}
+        if not auto:
+            done += 1
+            continue
         pick, by = [], {}
-        for x in [y for y in got if not PEOPLE.search(text(y)) or SCENE.search(text(y))] + [y for y in got if PEOPLE.search(text(y)) and not SCENE.search(text(y))]:
+        for x in [y for y in got if SCENE.search(text(y)) and not PEOPLE.search(text(y)) and lum(y.get("color")) >= .1]:  # only views of the place itself
             u = (x.get("user") or {}).get("username", "")
-            if by.get(u, 0) < 3:  # no more than 3 photos from one photographer
+            if by.get(u, 0) < 2:  # no more than 2 photos from one photographer, so they are not near-copies
                 by[u] = by.get(u, 0) + 1
                 pick.append(x)
         pick[1:1] = night[:2]
@@ -338,12 +404,30 @@ def photos():
                                            headers={"Authorization": f"Client-ID {k}", "User-Agent": "trip-finder/1.0"}), timeout=20).close()
                 except (urllib.error.URLError, ValueError, TimeoutError):
                     pass
-        have[norm(p + co)] = {"checked": today.isoformat(), "n": 2, "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
+        have[norm(p + co)] = {"checked": today.isoformat(), "n": 3, "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
                                                            (x.get("user") or {}).get("username") or ""] for x in pick]}
         done += 1
+    for kk, v in votes.items():  # once you have voted on a place, only your yes photos show, in the order you chose them
+        if reviewed(kk):
+            ys = [x[:4] for x in v.get("y", []) if str(x[0]).startswith("https://images.unsplash.com/photo-") and not blocked(x[0])][:keep_n]
+            used = set((have.get(kk) or {}).get("dl", []))
+            if limit > 50:  # production keys: tell Unsplash each newly chosen photo is used, as its API guidelines ask
+                for x in ys:
+                    i, dl = pid(x[0]), next((y[4] for y in (cands.get(kk) or {}).get("c", []) if pid(y[0]) == pid(x[0]) and len(y) > 4), "")
+                    if i not in used and str(dl).startswith("https://api.unsplash.com/") and calls < cap and left > 1:
+                        try:
+                            calls += 1
+                            urllib.request.urlopen(urllib.request.Request(dl, headers={"Authorization": f"Client-ID {k}", "User-Agent": "trip-finder/1.0"}), timeout=20).close()
+                            used.add(i)
+                        except (urllib.error.URLError, ValueError, TimeoutError):
+                            pass
+            have[kk] = {"checked": today.isoformat(), "n": 3, "p": ys, "r": 1, "dl": sorted(used)}
     tmp = PHOTOS.with_suffix(".tmp")
     tmp.write_text(json.dumps(have, ensure_ascii=False, separators=(",", ":")), "utf-8")
     tmp.replace(PHOTOS)
+    tmp = CANDS.with_suffix(".tmp")
+    tmp.write_text(json.dumps(cands, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    tmp.replace(CANDS)
     full = sum(1 for v in have.values() if len(v["p"]) >= want_n)
     print(f"Photos: {done} places checked with {calls} calls ({left} left this hour). {full} of {len(have)} places have {want_n}+ photos.")
 
@@ -470,13 +554,71 @@ def abbr(place):
     return c[0] + c[2:4].ljust(2, "X") if re.match(r"(ASS|SEX|TIT|CUM|FAG|NIG|KKK|POO|PIS|GAS)", c) else c[:3]
 
 
+def newsletter():
+    """newsletter.html: this week's email, ready to copy into the newsletter service (one click to select, then paste)."""
+    import html
+    d, today = load(OUT), dt.date.today().isoformat()
+    site = load(ROOT / "config.json").get("site", {})
+    url = (site.get("url") or "https://captainboom7.github.io/trip-finder/").rstrip("/") + "/"
+    photos = load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})
+    block = [str(b) for b in load(ROOT / "config.json").get("photo_block", []) if str(b).strip()]
+    rate = ((d.get("fx") or {}).get("rates") or {}).get("USD") if d.get("currency") != "USD" else 1
+    cur, k = ("USD", rate) if rate else (d.get("currency", "CAD"), 1)
+    money = lambda v: ("$" if cur in ("USD", "CAD") else cur + " ") + f"{round(v * k):,}"
+    off = lambda t: round((1 - t["price"] / t["usual"]) * 100) if t.get("usual") else 0
+    pic = lambda t: next((x for x in ((photos.get(norm(t["place"] + t["country"])) or {}).get("p") or []) if "/flagged/" not in x[0] and not any(b in x[0] for b in block)), None)
+    day = lambda s: dt.date.fromisoformat(s).strftime("%b %-d")
+    soon = (dt.date.today() + dt.timedelta(6)).isoformat()  # the email is read over a week, so skip trips leaving in the next few days
+    trips = [t for t in d.get("trips", []) if t["dep"] > soon and t["country"] != d.get("home_country")]
+    sale = sorted([t for t in trips if off(t) >= 15 and pic(t)], key=lambda t: -off(t))[:4]
+    cheap = sorted([t for t in trips if t not in sale and pic(t)], key=lambda t: t["price"])[:4]
+    if not sale + cheap:
+        return
+    e = html.escape
+    def item(t):
+        p = pic(t)
+        at = "@" + p[3] if len(p) > 3 and re.fullmatch(r"[\w-]+", p[3] or "") else ""
+        usual = f" (usually {money(t['usual'])})" if off(t) >= 15 else ""
+        who = f'<a href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral">{e(p[1] or "Unsplash")}</a>'
+        link = f'{url}#/trip/{norm(t["place"] + t["country"])}'
+        return (f'<h2 style="font:700 22px Arial,sans-serif;margin:28px 0 8px">{e(t["place"])}, {e(t["country"])}'
+                f'{f" <span style=color:#b3261e>{off(t)}% off</span>" if off(t) >= 15 else ""}</h2>'
+                f'<a href="{e(link)}"><img src="{e(p[0])}&w=1200&h=720&fit=crop&auto=format&q=70" width="560" alt="{e(t["place"])}" style="width:100%;max-width:560px;border-radius:12px;display:block"></a>'
+                f'<p style="font:12px Arial,sans-serif;color:#777;margin:4px 0 8px">Photo: {who} / Unsplash</p>'
+                f'<p style="font:16px/1.5 Arial,sans-serif;margin:0 0 10px"><b>{money(t["price"])} return</b>{usual}, {day(t["dep"])} to {day(t["ret"])}{", nonstop" if t.get("stops") == 0 else ""}</p>'
+                f'<p style="margin:0 0 6px"><a href="{e(link)}" style="display:inline-block;background:#ffd500;color:#161513;font:700 15px Arial,sans-serif;padding:11px 18px;border-radius:10px;text-decoration:none">See the trip</a></p>')
+    top = (sale or cheap)[0]
+    subject = f'{top["place"]} for {money(top["price"])} return, and {len(sale + cheap) - 1} more cheap trips'
+    body = ('<h1 style="font:700 28px Arial,sans-serif;margin:0 0 8px">This week\'s cheapest trips</h1>'
+            f'<p style="font:16px/1.5 Arial,sans-serif;margin:0">The biggest fare drops and lowest prices we found this week. Prices are return fares from {e(d.get("home", "Toronto"))} in {cur}, checked {dt.date.today().strftime("%B %-d")}. '
+            f'Leaving from somewhere else? <a href="{e(url)}">See prices from your city</a>.</p>'
+            + (f'<h2 style="font:700 14px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:30px 0 0">On sale</h2>' + "".join(map(item, sale)) if sale else "")
+            + (f'<h2 style="font:700 14px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:34px 0 0">Cheapest right now</h2>' + "".join(map(item, cheap)) if cheap else "")
+            + f'<p style="font:14px/1.5 Arial,sans-serif;color:#555;margin:30px 0 0">Prices change fast and are not guaranteed. You book and pay with the airline or booking site. Some links earn us a commission at no extra cost to you. <a href="{e(url)}#/catalogue">Browse every trip</a>.</p>')
+    page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">'
+            '<title>Weekly email</title></head><body style="margin:0;background:#f3f1ea">'
+            '<div style="max-width:600px;margin:0 auto;padding:20px;font:15px/1.5 Arial,sans-serif">'
+            '<div style="background:#161513;color:#fff;border-radius:12px;padding:16px 18px;margin-bottom:18px">'
+            f'<b>This week\'s email</b> (this dark box is not part of it)<br>Subject: <b id="subj">{e(subject)}</b><br>'
+            '<button onclick="var r=document.createRange();r.selectNodeContents(document.getElementById(\'mail\'));var s=getSelection();s.removeAllRanges();s.addRange(r)" '
+            'style="margin-top:10px;font:700 15px Arial;padding:9px 14px;border:0;border-radius:8px;background:#ffd500">Select the email</button> then copy it and paste it into a new post.</div>'
+            f'<div id="mail" style="background:#fff;border-radius:12px;padding:24px">{body}</div></div></body></html>')
+    (ROOT / "newsletter.html").write_text(page, "utf-8")
+    print("Weekly email:", subject)
+
+
 def card():
     """card.png (1080 x 1350) and caption.txt for the day's best trip, to post on Instagram, TikTok or Shorts."""
     from PIL import Image, ImageDraw, ImageFont, ImageOps
+    try:
+        newsletter()
+    except Exception as e:  # the email page is a bonus; never stop the social card for it
+        print("Weekly email not made:", e)
     d, today = load(OUT), dt.date.today().isoformat()
     photos, home = (load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})), d.get("home", "Toronto")
     off = lambda t: round((1 - t["price"] / t["usual"]) * 100) if t.get("usual") else 0
-    pic = lambda t: (photos.get(norm(t["place"] + t["country"])) or {}).get("p") or []
+    block = [str(b) for b in load(ROOT / "config.json").get("photo_block", []) if str(b).strip()]
+    pic = lambda t: [x for x in ((photos.get(norm(t["place"] + t["country"])) or {}).get("p") or []) if "/flagged/" not in x[0] and not any(b in x[0] for b in block)]
     trips = [t for t in d["trips"] if t["dep"] > today and t["country"] != d.get("home_country", "Canada")]
     pick = sorted([t for t in trips if off(t) >= 15 and pic(t)], key=lambda t: -off(t)) or sorted([t for t in trips if pic(t)], key=lambda t: t["price"]) \
         or sorted(trips, key=lambda t: t["price"])

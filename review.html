@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Photo review · Elective Travels</title>
+<style>
+:root{--bg:#faf8f2;--ink:#161513;--dim:#6b675d;--line:#e4e0d4;--card:#f1eee5;--y:#ffd500;--ok:#17803a;--no:#c62828}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+h1{font-size:20px;margin:0 auto 0 0}input,select,button{font:inherit}
+.in{min-height:40px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.btn{min-height:40px;padding:0 14px;border:0;border-radius:10px;background:var(--ink);color:#fff;font-weight:600;cursor:pointer}.btn.alt{background:none;color:var(--ink);border:1.5px solid var(--line)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;padding:12px 20px 0}.tabs button{border:1.5px solid var(--line);background:none;border-radius:99px;padding:6px 14px;cursor:pointer;font-weight:600}.tabs [aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.note{margin:12px 20px 0;color:var(--dim);max-width:900px}.warn{margin:12px 20px 0;padding:10px 14px;border-radius:10px;background:#fde8e8;color:#8a1c1c;font-weight:600}
+.pl{padding:20px;border-bottom:1px solid var(--line)}.pl h2{font-size:20px;margin:0}.pl .st{color:var(--dim);font-size:14px;margin:2px 0 0}.ph{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.ph .btn{margin-left:auto}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:12px}
+.t{position:relative;border:3px solid transparent;border-radius:14px;overflow:hidden;background:var(--card)}.t.y{border-color:var(--ok)}.t.n{border-color:var(--no)}.t.n img{opacity:.3}
+.t img{display:block;width:100%;aspect-ratio:10/7;object-fit:cover;cursor:zoom-in}
+.t .bd{position:absolute;top:6px;left:6px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:#fff}.t.y .bd{background:var(--ok);color:#fff}.t.n .bd{background:var(--no);color:#fff}
+.t .live{position:absolute;top:6px;right:6px;font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;background:var(--y);color:var(--ink)}
+.t .vb{display:grid;grid-template-columns:1fr 1fr}.t .vb button{border:0;padding:9px 0;font-weight:700;cursor:pointer;background:#fff}.t .vb button+button{border-left:1px solid var(--line)}
+.t .vb .yb[aria-pressed=true]{background:var(--ok);color:#fff}.t .vb .nb[aria-pressed=true]{background:var(--no);color:#fff}
+.t small{display:block;padding:4px 8px 6px;color:var(--dim);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#fff;border-top:1px solid var(--line)}
+.more{padding:24px 20px 60px}
+dialog{border:0;border-radius:16px;padding:0;max-width:min(1100px,96vw);background:#111;color:#fff}dialog::backdrop{background:#000c}
+dialog img{display:block;max-width:100%;max-height:74vh;margin:auto}.dv{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 14px}.dv b{margin-right:auto}
+.dv button{min-height:42px;padding:0 16px;border:0;border-radius:10px;font-weight:700;cursor:pointer}.dv .yb{background:var(--ok);color:#fff}.dv .nb{background:var(--no);color:#fff}.dv .gb{background:#333;color:#fff}
+.k{color:#bbb;font-size:13px;padding:0 14px 12px}
+@media(max-width:600px){header{position:static}.g{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.t .vb button{padding:8px 0}.pl{padding:16px}}
+@media(prefers-color-scheme:dark){:root{--bg:#141311;--ink:#f3f0e6;--dim:#a9a496;--line:#2e2c27;--card:#22201c}.in,.t .vb button,.t small{background:#1c1b18;color:var(--ink)}.btn{background:var(--ink);color:#141311}}
+</style></head><body>
+<header><h1>Photo review</h1><span id="prog" class="st"></span>
+<input id="key" class="in" type="password" placeholder="Review key" aria-label="Review key" autocomplete="current-password"><button id="save" class="btn" type="button">Save key</button>
+<input id="q" class="in" type="search" placeholder="Find a place" aria-label="Find a place"></header>
+<div id="msg"></div>
+<p class="note">Tap <b>Yes</b> for photos that show the place well and <b>No</b> for the rest. Tap a photo to see it big, then use the Y and N keys and the arrow keys. Your first yes becomes the main photo. Once a place has a vote, only its yes photos show on the site, and changes go live within an hour. When you have voted on every photo of a place and it has fewer than 5 yeses, more photos are found for it within an hour.</p>
+<div class="tabs" id="tabs"></div><div id="list"></div><div class="more" id="more"></div>
+<dialog id="dlg"><img id="big" alt=""><div class="dv"><b id="cap"></b><button class="gb" data-go="-1" type="button">← Back</button><button class="nb" data-dv="0" type="button">No (N)</button><button class="yb" data-dv="1" type="button">Yes (Y)</button><button class="gb" data-go="1" type="button">Next →</button><button class="gb" data-x type="button">Close</button></div><div class="k" id="kc"></div></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nm=s=>s.normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+const pid=u=>(String(u).match(/\/photo-([\w-]+)/)||[])[1]||'',OK=u=>/^https:\/\/images\.unsplash\.com\/photo-/.test(u||''),th=(u,w)=>`${u}&w=${w}&h=${Math.round(w*.7)}&fit=crop&auto=format&q=65`;
+let API='',PL=[],V={},F='todo',N=15,CUR=null,KEEP=new Set;
+const get=u=>fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+const msg=(t,bad)=>{$('msg').innerHTML=t?`<p class="${bad?'warn':'note'}">${E(t)}</p>`:''};
+const st=p=>{const v=V[p.k]||{},y=p.ph.filter(x=>v[x.id]===1).length,n=p.ph.filter(x=>v[x.id]===0).length;return{y,n,o:p.ph.length-y-n}};
+const grp=p=>{const s=st(p);return s.y>=5?'done':s.o?'todo':'wait'};
+const draw=()=>{const q=nm($('q').value||''),C={todo:0,wait:0,done:0,all:PL.length};PL.forEach(p=>C[grp(p)]++);
+  $('tabs').innerHTML=[['todo','To review'],['wait','Waiting for more photos'],['done','Done (5+ yes)'],['all','All']].map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${F===k}">${l} (${C[k]})</button>`).join('');
+  $('prog').textContent=`${C.done} of ${PL.length} places done`;
+  const a=PL.filter(p=>(F==='all'||grp(p)===F||KEEP.has(p.k))&&(!q||nm(p.name).includes(q)));a.slice(0,N).forEach(p=>KEEP.add(p.k));
+  $('list').innerHTML=a.slice(0,N).map(p=>{const s=st(p),v=V[p.k]||{};let i=0;return`<section class="pl" data-k="${p.k}"><div class="ph"><div><h2>${E(p.name)}</h2><p class="st">${s.y} yes · ${s.n} no · ${s.o} to review${s.y<5?` · needs ${5-s.y} more yes`:''}</p></div>${s.o?`<button type="button" class="btn alt" data-rest="${p.k}">No to the rest</button>`:''}</div>
+    <div class="g">${p.ph.map(x=>{const w=v[x.id],c=w===1?'y':w===0?'n':'';const o=w===1?++i:0;return`<div class="t ${c}" data-id="${E(x.id)}"><img src="${E(th(x.u,480))}" alt="${E(x.alt||p.name)}" loading="lazy" data-open="${E(x.id)}">${w===1?`<span class="bd">${o===1?'Main photo':'Yes '+o}</span>`:w===0?'<span class="bd">No</span>':''}${x.live&&w===undefined?'<span class="live">On the site now</span>':''}<div class="vb"><button type="button" class="yb" data-v="1" aria-pressed="${w===1}">Yes</button><button type="button" class="nb" data-v="0" aria-pressed="${w===0}">No</button></div><small title="${E(x.alt)}">${E(x.n||'Unsplash')}${x.alt?' · '+E(x.alt):''}</small></div>`}).join('')}</div></section>`}).join('')||'<p class="note">Nothing here right now.</p>';
+  $('more').innerHTML=a.length>N?`<button type="button" class="btn alt" data-more>Show more places (${a.length-N} left)</button>`:''};
+const vote=async(k,id,v)=>{const p=PL.find(x=>x.k===k),x=p&&p.ph.find(y=>y.id===id);if(!x)return;const key=localStorage.getItem('et-rk')||'';if(!key){msg('Type your review key at the top first, then tap Save key.',1);$('key').focus();return false}
+  const was=(V[k]||{})[id],nv=was===v?null:v;V[k]={...V[k]};if(nv===null)delete V[k][id];else V[k][id]=nv;draw();
+  try{const r=await fetch(API+'/picks',{method:'POST',headers:{'Content-Type':'application/json','X-Admin':key},body:JSON.stringify({k,id,v:nv,d:[x.u,x.n,x.col,x.user]})});
+    if(!r.ok){const d=await r.json().catch(()=>({}));throw new Error(d.error||'Not saved. Try again.')}msg('')}
+  catch(e){if(was===undefined)delete V[k][id];else V[k][id]=was;draw();msg(e.message,1);return false}return true};
+document.addEventListener('click',async e=>{const b=e.target.closest('button,img[data-open]');if(!b)return;
+  if(b.dataset.f){F=b.dataset.f;N=15;KEEP.clear();draw();scrollTo(0,0)}
+  else if('more'in b.dataset){N+=15;draw()}
+  else if(b.dataset.v){const s=b.closest('[data-k]');await vote(s.dataset.k,b.closest('[data-id]').dataset.id,+b.dataset.v)}
+  else if(b.dataset.rest){const p=PL.find(x=>x.k===b.dataset.rest),v=V[p.k]||{};for(const x of p.ph)if(v[x.id]===undefined&&await vote(p.k,x.id,0)===false)break}
+  else if(b.dataset.open){const s=b.closest('[data-k]');show(s.dataset.k,b.dataset.open)}
+  else if(b.id==='save'){localStorage.setItem('et-rk',$('key').value.trim());msg('Key saved on this device.')}
+  else if(b.dataset.go)step(+b.dataset.go);else if(b.dataset.dv){await vote(CUR.k,CUR.id,+b.dataset.dv);step(1)}else if('x'in b.dataset)$('dlg').close()});
+const show=(k,id)=>{const p=PL.find(x=>x.k===k),x=p.ph.find(y=>y.id===id);CUR={k,id};$('big').src=th(x.u,1400);$('big').alt=x.alt||p.name;const w=(V[k]||{})[id];
+  $('cap').textContent=`${p.name} · ${p.ph.indexOf(x)+1} of ${p.ph.length}${w===1?' · Yes':w===0?' · No':''}`;$('kc').textContent=`Photo: ${x.n||'Unsplash'}${x.alt?' · '+x.alt:''}`;if(!$('dlg').open)$('dlg').showModal()};
+const step=d=>{const p=PL.find(x=>x.k===CUR.k),i=p.ph.findIndex(y=>y.id===CUR.id)+d;if(i<0||i>=p.ph.length){$('dlg').close();return}show(p.k,p.ph[i].id)};
+document.addEventListener('keydown',async e=>{if(!$('dlg').open||!CUR)return;const k=e.key.toLowerCase();if(k==='y'||k==='n'){e.preventDefault();if(await vote(CUR.k,CUR.id,k==='y'?1:0)!==false)step(1)}else if(k==='arrowright')step(1);else if(k==='arrowleft')step(-1)});
+$('q').oninput=()=>{N=15;KEEP.clear();draw()};$('key').value=localStorage.getItem('et-rk')||'';
+(async()=>{const c=await get('config.json');API=String(c.site?.api||'').replace(/\/+$/,'');if(!/^https:\/\/|^http:\/\/(localhost|127\.0\.0\.1)[:/]/.test(API)){msg('The trip helper address is missing from config.json.',1);return}
+  const[d,ph,ca,pk]=await Promise.all([get('prices.json'),get('photos.json'),get('candidates.json'),get(API+'/picks')]);
+  const off=t=>t.usual?1-t.price/t.usual:0,seen=new Set,list=[...(d.trips||[]).slice().sort((a,b)=>(off(b)>=.15)-(off(a)>=.15)||a.price-b.price),...(d.ground?.trips||[]),...(d.sellers||[]),...Object.values(d.packs||{})];
+  for(const t of list){const k=nm(t.place+t.country);if(seen.has(k))continue;seen.add(k);const v=pk[k]||{},m=new Map,add=(a,live)=>{if(OK(a[0])){const id=pid(a[0]);if(id&&!m.has(id))m.set(id,{id,u:a[0],n:a[1]||'',col:a[2]||'',user:a[3]||'',alt:a[5]||'',live})}};
+    (v.y||[]).forEach(a=>add(a,0));(ph[k]?.p||[]).forEach(a=>add(a,!(v.y||[]).length&&!(v.n||[]).length));(ca[k]?.c||[]).forEach(a=>add(a,0));
+    V[k]={};(v.y||[]).forEach(a=>V[k][pid(a[0])]=1);(v.n||[]).forEach(i=>V[k][i]=0);
+    const phs=[...m.values()];if(phs.length)PL.push({k,name:`${t.place}, ${t.country}`,ph:phs})}
+  if(!PL.length)msg('No photos to review yet. They are found every hour, so check back soon.');draw()})();
+}
+</script></body></html>
