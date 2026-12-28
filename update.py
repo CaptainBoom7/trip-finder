@@ -955,8 +955,10 @@ def guides():
                     + f'<div class="btns"><a class="cta" href="{e(app)}">See dates and book</a><a class="cta alt" href="{e(fly)}" target="_blank" rel="noopener sponsored">Book the flight</a></div>'
                     + '<ul class="lst">'
                     + f'<li><a href="{e(stay_url)}" target="_blank" rel="noopener sponsored"><b>Place to stay</b><span>{e(st["name"]) + ", " + money(st["night"]) + " a night" if st.get("name") else "Hostels and hotels"}</span></a></li>'
-                    + f'<li><a href="https://www.klook.com/en-US/search/result/?query={urllib.parse.quote(t["place"])}" target="_blank" rel="noopener sponsored"><b>Things to do</b><span>Tours and tickets</span></a></li>'
-                    + ('' if local else '<li><a href="https://www.welcomepickups.com/" target="_blank" rel="noopener sponsored"><b>Airport pickup</b><span>Booked ahead</span></a></li>')
+                    + (f'<li><a href="https://www.klook.com/en-US/search/result/?query={urllib.parse.quote(t["place"])}" target="_blank" rel="noopener sponsored"><b>Things to do</b><span>Tours and tickets</span></a></li>' if "Asia" in (t.get("region") or "") else
+                   f'<li><a href="https://www.tiqets.com/en/search?q={urllib.parse.quote(t["place"])}" target="_blank" rel="noopener sponsored"><b>Things to do</b><span>Tours and tickets</span></a></li>')
+                    + ('' if local else '<li><a href="https://kiwitaxi.com/" target="_blank" rel="noopener sponsored"><b>Airport pickup</b><span>Booked ahead</span></a></li>')
+                + ('' if local else f'<li><a href="https://yesim.app/country/{slug(t["country"])}/" target="_blank" rel="noopener sponsored"><b>eSIM for data</b><span>Online when you land</span></a></li>')
                     + ('' if local else '<li><a href="https://safetywing.com/nomad-insurance" target="_blank" rel="noopener sponsored"><b>Travel insurance</b><span>For your dates</span></a></li>')
                     + f'<li><a href="https://radicalstorage.com/luggage-storage/{slug(t["place"])}" target="_blank" rel="noopener sponsored"><b>Store your bags</b><span>Before check-in</span></a></li>'
                     + '</ul></aside></div>'
