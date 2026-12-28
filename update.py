@@ -2,11 +2,13 @@
 """Refresh prices.json from Google Flights and Google Hotels through SerpApi. Standard library only.
 
   SERPAPI_KEY=... python3 update.py     refresh once
+  PEXELS_KEY=... python3 update.py --photos   add Pexels photos for places that have none, or old ones
+  python3 update.py --card                    make card.png and caption.txt: today's best trip, ready to post
   python3 update.py --serve             refresh if older than 20 hours, then open the site on this computer
 
-The key is read from SERPAPI_KEY or from ~/.trip-finder-key, never from this folder.
+The keys are read from SERPAPI_KEY and PEXELS_KEY, or from ~/.trip-finder-key and ~/.trip-finder-pexels, never from this folder.
 """
-import csv, datetime as dt, json, os, pathlib, statistics, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import csv, re, datetime as dt, json, os, pathlib, statistics, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent
 API = os.environ.get("SERPAPI_URL", "https://serpapi.com")
@@ -93,21 +95,22 @@ def usual_from_history(today):
     return {p: statistics.median(min(v) for v in d.values()) for p, d in seen.items() if len(d) >= 10}
 
 
-def stay(place, country, a, b, c, k):
-    """Cheapest stay rated 3.5+ with at least 20 reviews. Totals under a quarter of the median are treated as listing errors."""
+def stay(place, country, a, b, c, k, inclusive=False):
+    """Cheapest stay, or all-inclusive resort per person with two sharing, rated 3.5+ with at least 20 reviews. Totals under a quarter of the median are treated as listing errors."""
     d = get("search.json", k, engine="google_hotels", q=f"{place}, {country}", check_in_date=a, check_out_date=b,
-            adults=1, currency=c["currency"], gl=c["gl"], hl="en", sort_by=3, rating=7)
+            adults=2 if inclusive else 1, currency=c["currency"], gl=c["gl"], hl="en", sort_by=3, rating=7, **({"amenities": 52} if inclusive else {}))
     rows = []
     for x in d.get("properties", []):
         t = x.get("total_rate") or {}
         v = t.get("extracted_after_taxes_fees") or t.get("extracted_lowest")
         if v and (x.get("reviews") or 0) >= 20 and (x.get("overall_rating") or 0) >= 3.5:
-            rows.append((v, x))
+            rows.append((v / (2 if inclusive else 1), x))
     if not rows:
         return None
     floor = statistics.median(v for v, _ in rows) / 4
     v, x = min((r for r in rows if r[0] >= floor), key=lambda r: r[0])
     return {"name": x["name"], "rating": x["overall_rating"], "night": round(v / (day(b) - day(a)).days, 2),
+            "source": next((p.get("source") for p in x.get("prices") or []), None),
             "taxes": bool((x.get("total_rate") or {}).get("extracted_after_taxes_fees"))}
 
 
@@ -190,6 +193,7 @@ def refresh():
     want = list({norm(w[0] + w[1]): w for w in want}.values())
     want.sort(key=lambda w: stays.get(norm(w[0] + w[1]), {}).get("checked", ""))  # never checked first, then oldest
     for place, country, a, b in want[:max(0, min(c["hotels_per_run"], budget))]:
+        budget -= 1
         try:
             s = stay(place, country, a, b, c, k)
             prev = stays.get(norm(place + country), {})
@@ -197,9 +201,26 @@ def refresh():
         except RuntimeError as e:
             notes.append(f"stay in {place}: {e}")
 
+    # all-inclusive: the cheapest sunny flights of 4 to 10 nights, each with a resort for the same dates
+    packs = {n: p for n, p in old.get("packs", {}).items() if p.get("dep", "9") > today.isoformat() and p["checked"] >= ago(c["forget_after_days"])}
+    sun = [t for t in trips if t["region"] in c["package_regions"] and 4 <= (day(t["ret"]) - day(t["dep"])).days <= 10][:c["package_places"]]
+    sun.sort(key=lambda t: packs.get(norm(t["place"] + t["country"]), {}).get("checked", ""))
+    for t in sun[:max(0, min(c["packages_per_run"], budget))]:
+        try:
+            s = stay(t["place"], t["country"], t["dep"], t["ret"], c, k, True)
+        except Empty:
+            s = None
+        except RuntimeError as e:
+            notes.append(f"resort in {t['place']}: {e}")
+            continue
+        seen = {"place": t["place"], "country": t["country"], "checked": today.isoformat()}
+        packs[norm(t["place"] + t["country"])] = {**seen, "hotel": s["name"], "rating": s["rating"], "source": s["source"], "dep": t["dep"], "ret": t["ret"],
+                                                  "flight": t["price"], "stay": round(s["night"] * (day(t["ret"]) - day(t["dep"])).days, 2)} if s else seen
+    sellers = [x for x in old.get("sellers", []) if x["dep"] > today.isoformat() and x["checked"] >= ago(10)]
+
     new = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "home": c["home"], "home_country": home,
            "currency": c["currency"], "ground_from": tue.isoformat(), "areas_checked": done, "origin_used": use, "resting": rest, "ground": g, "trips": trips,
-           "stays": stays, "notes": notes}
+           "stays": stays, "packs": packs, "sellers": sellers, "photos": old.get("photos", {}), "notes": notes}
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(new, ensure_ascii=False, indent=1), "utf-8")
     tmp.replace(OUT)
@@ -210,6 +231,168 @@ def refresh():
             w.writerow(["checked", "place", "country", "depart", "return", "price", "currency", "stops", "airline"])
         w.writerows([today, t["place"], t["country"], t["dep"], t["ret"], t["price"], c["currency"], t["stops"], t["airline"]] for t in fresh.values())
     print(f"{len(fresh)} fares refreshed, {len(trips)} places listed, {ok} of {len(wide) + len(turn)} fare searches worked. " + "; ".join(notes))
+
+
+PX = os.environ.get("PEXELS_URL", "https://api.pexels.com")
+PARTY = set("cancun puntacana miami lasvegas neworleans nashville montreal barcelona berlin amsterdam eivissa ibiza mykonos budapest prague lisbon madrid "
+            "london dublin playadelcarmen tulum puertovallarta cabosanlucas sanjosedelcabo montegobay negril nassau havana panamacity cartagena medellin "
+            "riodejaneiro buenosaires saopaulo bangkok phuket denpasar seoul tokyo dubai telaviv belgrade split krakow athens newyork losangeles chicago "
+            "austin fortlauderdale orlando sanjuan santodomingo mexicocity guadalajara bogota manila singapore hongkong paris malaga valencia seville "
+            "sevilla palma zagreb sofia bucharest riga tallinn reykjavik edinburgh manchester liverpool glasgow quebeccity vancouver halifax".split())
+SAME_NAME = set("london windsor kingston paris hamilton cambridge sydney victoria perth birmingham manchester dover athens rome florence waterloo "
+                "brunswick richmond berlin dublin toledo valencia cordoba stjohns saintjohn portland".split())  # places in Canada/US that share a famous name
+SCENE = re.compile(r"beach|night|skyline|cityscape|aerial|drone|sunset|sunrise|dusk|panoram|view|coast|bay\b|harbou?r|marina|old town|street|plaza|square|island|"
+                   r"mountain|lake|waterfall|cliff|ocean|sea\b|lagoon|resort|pool|neon|lights|bridge|downtown|tower|castle|palace|temple|ruins|market", re.I)
+PEOPLE = re.compile(r"\b(woman|women|man|men|girl|boy|couple|portrait|selfie|model|posing|bride|groom|child|kid|baby|person|people)\b", re.I)
+NIGHT = re.compile(r"night|club|\bbars?\b|\bpubs?\b|party|neon|concert|festival|\bdj\b|disco|crowd|lights", re.I)
+
+
+def pexels(q, k):
+    req = urllib.request.Request(f"{PX}/v1/search?" + urllib.parse.urlencode({"query": q, "orientation": "landscape", "per_page": 40}),
+                                 headers={"Authorization": k, "User-Agent": "trip-finder/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return json.load(r).get("photos", [])
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Pexels said {e.code}" + (" (check the PEXELS_KEY secret)" if e.code in (401, 403) else " (hourly limit)" if e.code == 429 else ""))
+
+
+def photos():
+    """Professional, free-to-use photos from Pexels for each place: scenery first, a nightlife shot for party cities."""
+    f = pathlib.Path.home() / ".trip-finder-pexels"
+    k = os.environ.get("PEXELS_KEY", "").strip() or (f.read_text().strip() if f.exists() else "")
+    if not k:
+        sys.exit("No Pexels key. Add the PEXELS_KEY secret on GitHub, or save the key in ~/.trip-finder-pexels.")
+    c, d, today = load(ROOT / "config.json"), load(OUT), dt.date.today()
+    have, old = d.get("photos", {}), (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat()
+    off = lambda t: 1 - t["price"] / t["usual"] if t.get("usual") else 0
+    places = [(t["place"], t["country"], "") for t in sorted(d["trips"], key=lambda t: (-(off(t) >= .15), t["price"]))]
+    places += [(t["place"], t["country"], t.get("where", "")) for t in d.get("ground", {}).get("trips", [])]
+    places += [(x["place"], x["country"], "") for x in d.get("sellers", []) + list(d.get("packs", {}).values())]
+    todo, seen = [], set()
+    for p, co, where in places:
+        kk = norm(p + co)
+        if kk not in seen and (kk not in have or have[kk]["checked"] < old):
+            seen.add(kk)
+            todo.append((p, co, where))
+    calls, limit, done = 0, c.get("photo_searches_per_run", 150), 0
+    for p, co, where in todo:
+        name = p.split(",")[0].strip()
+        want, home = norm(name), co in ("Canada", "United States")
+        if calls >= limit:
+            break
+        hint = norm(where or co) if home and want in SAME_NAME else ""
+        fits = lambda x: want in norm(f"{x.get('alt') or ''} {x.get('url', '')}") and (not hint or hint in norm(f"{x.get('alt') or ''} {x.get('url', '')}")) \
+            and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4
+        text = lambda x: f"{x.get('alt') or ''} {x.get('url', '')}"
+        try:
+            calls += 1
+            got = [x for x in pexels(f"{name} {where or co}", k) if fits(x)]
+            got.sort(key=lambda x: (2 if SCENE.search(text(x)) else 0) - (3 if PEOPLE.search(text(x)) else 0), reverse=True)
+            pick = [x for x in got if not PEOPLE.search(text(x)) or SCENE.search(text(x))][:4]
+            if want in PARTY and calls < limit:
+                calls += 1
+                ids = {x["id"] for x in pick}
+                night = [x for x in pexels(f"{name} nightlife", k) if fits(x) and NIGHT.search(text(x)) and x["id"] not in ids]
+                pick[1:1] = night[:1]
+                pick = pick[:5]
+        except RuntimeError as e:
+            print(f"Photos stopped after {done} places: {e}")
+            break
+        except (urllib.error.URLError, TimeoutError, ValueError) as e:
+            print(f"Photos for {p}: {e}")
+            continue
+        have[norm(p + co)] = {"checked": today.isoformat(), "p": [[x["id"], (x.get("photographer") or "")[:40], x.get("avg_color") or ""] for x in pick]}
+        done += 1
+    d["photos"] = have
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
+    tmp.replace(OUT)
+    print(f"Photos: {done} places checked with {calls} searches, {sum(1 for v in have.values() if v['p'])} of {len(have)} places have photos.")
+
+
+KNOWN = {"New York": "NYC", "Los Angeles": "LAX", "San Francisco": "SFO", "Fort Lauderdale": "FLL", "West Palm Beach": "PBI",
+         "Hong Kong": "HKG", "Rio de Janeiro": "RIO", "Punta Cana": "PUJ", "Kuala Lumpur": "KUL"}
+
+
+def abbr(place):
+    """The same three letters the site shows (index.html, abbr)."""
+    p = place.split(",")[0]
+    if p in KNOWN:
+        return KNOWN[p]
+    p = re.sub(r"[.'’]", "", "".join(ch for ch in unicodedata.normalize("NFKD", p) if not unicodedata.combining(ch)))
+    p = re.sub(r" (City|Island|Islands|Municipality)$", "", p)
+    w = [x for x in re.split(r"[^\w]+|[\d_]+", p) if x]
+    c = (w[0][0] + w[-1][:2] if len(w) > 1 else w[0]).upper().ljust(3, "X")
+    return c[0] + c[2:4].ljust(2, "X") if re.match(r"(ASS|SEX|TIT|CUM|FAG|NIG|KKK|POO|PIS|GAS)", c) else c[:3]
+
+
+def card():
+    """card.png (1080 x 1350) and caption.txt for the day's best trip, to post on Instagram, TikTok or Shorts."""
+    from PIL import Image, ImageDraw, ImageFont, ImageOps
+    d, today = load(OUT), dt.date.today().isoformat()
+    photos, home = d.get("photos", {}), d.get("home", "Toronto")
+    off = lambda t: round((1 - t["price"] / t["usual"]) * 100) if t.get("usual") else 0
+    pic = lambda t: (photos.get(norm(t["place"] + t["country"])) or {}).get("p") or []
+    trips = [t for t in d["trips"] if t["dep"] > today and t["country"] != d.get("home_country", "Canada")]
+    pick = sorted([t for t in trips if off(t) >= 15 and pic(t)], key=lambda t: -off(t)) or sorted([t for t in trips if pic(t)], key=lambda t: t["price"]) \
+        or sorted(trips, key=lambda t: t["price"])
+    if not pick:
+        sys.exit("No trips to put on a card.")
+    t = pick[0]
+    W, H, gold, ink, white = 1080, 1350, (255, 213, 0), (22, 21, 19), (255, 255, 255)
+    img, credit = Image.new("RGB", (W, H), ink), ""
+    if pic(t):
+        pid, credit = pic(t)[0][0], pic(t)[0][1]
+        try:
+            req = urllib.request.Request(f"https://images.pexels.com/photos/{int(pid)}/pexels-photo-{int(pid)}.jpeg?auto=compress&cs=tinysrgb&w=1600",
+                                         headers={"User-Agent": "trip-finder/1.0"})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                photo = Image.open(__import__("io").BytesIO(r.read()))
+            img = ImageOps.fit(ImageOps.exif_transpose(photo).convert("RGB"), (W, H), Image.LANCZOS, centering=(0.5, 0.4))
+        except Exception as e:
+            print(f"Card photo not loaded: {e}")
+            credit = ""
+    shade = Image.new("L", (1, H))
+    for y in range(H):  # dark at the bottom where the words go, light at the top
+        shade.putpixel((0, y), min(255, int(235 * max(0, (y - H * 0.38) / (H * 0.62)) ** 1.2 + 110 * max(0, 1 - y / 300) ** 2)))
+    img = Image.composite(Image.new("RGB", (W, H), ink), img, shade.resize((W, H)))
+    dr = ImageDraw.Draw(img)
+    font = lambda name, size: ImageFont.truetype(str(ROOT / name), size) if (ROOT / name).exists() else ImageFont.load_default(size)
+    bold, text = (lambda n: font("card-bold.ttf", n)), (lambda n: font("card-text.ttf", n))
+    pill = lambda x, y, words, f, bg, fg: (dr.rounded_rectangle((x, y, x + dr.textlength(words, font=f) + 40, y + f.size + 26), 14, fill=bg),
+                                           dr.text((x + 20, y + 11), words, font=f, fill=fg))
+    pill(60, 60, "ELECTIVE TRAVELS", bold(34), gold, ink)
+    if off(t) >= 15:
+        f = bold(40)
+        w = dr.textlength(f"{off(t)}% OFF", font=f) + 40
+        pill(W - 60 - w, 56, f"{off(t)}% OFF", f, (200, 16, 46), white)
+    place, size = t["place"].split(",")[0], 150
+    while dr.textlength(place, font=bold(size)) > W - 120 and size > 70:
+        size -= 6
+    md = lambda s: dt.date.fromisoformat(s).strftime("%b ") + str(int(s[8:]))
+    nights = (dt.date.fromisoformat(t["ret"]) - dt.date.fromisoformat(t["dep"])).days
+    sub = f"{md(t['dep'])} to {md(t['ret'])}, {nights} nights" + (f"  ·  usually ${round(t['usual']):,}" if off(t) >= 15 else "")
+    y_sub = H - 168
+    y_price = y_sub - 124
+    y_place = y_price - size - 18
+    dr.text((60, y_sub), sub, font=text(40), fill=(236, 232, 220))
+    dr.text((60, y_price), f"${round(t['price']):,} return", font=bold(100), fill=gold)
+    dr.text((60, y_place), place, font=bold(size), fill=white)
+    dr.text((60, y_place - 58), f"{home} to".upper(), font=bold(44), fill=(230, 226, 214))
+    pill(60, y_place - 150, abbr(t["place"]), bold(40), gold, ink)
+    dr.text((60, H - 82), "electivetravels.com", font=bold(38), fill=white)
+    if credit:
+        f = text(26)
+        dr.text((W - 60 - dr.textlength(f"Photo: {credit} / Pexels", font=f), H - 74), f"Photo: {credit} / Pexels", font=f, fill=(200, 196, 186))
+    img.save(ROOT / "card.png")
+    deal = f" That's {off(t)}% below the usual ${round(t['usual']):,}." if off(t) >= 15 else ""
+    cap = (f"{home} to {place}, ${round(t['price']):,} return ({md(t['dep'])} to {md(t['ret'])}, {nights} nights).{deal}\n\n"
+           f"The cheapest trip of the day, with where to stay and what to do there: electivetravels.com (link in bio). "
+           f"Prices change fast; this one was seen {md(t.get('checked', today))}.\n\n"
+           + (f"Photo: {credit} / Pexels\n" if credit else "") + "#studenttravel #readingweek #cheapflights #toronto")
+    (ROOT / "caption.txt").write_text(cap, "utf-8")
+    print(f"Card made: {place}, ${round(t['price'])}")
 
 
 def serve():
@@ -227,4 +410,4 @@ def serve():
 
 
 if __name__ == "__main__":
-    serve() if "--serve" in sys.argv else refresh()
+    photos() if "--photos" in sys.argv else card() if "--card" in sys.argv else serve() if "--serve" in sys.argv else refresh()

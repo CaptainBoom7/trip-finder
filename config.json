@@ -17,10 +17,46 @@
     "Asia": "/m/0j0k",
     "Oceania": "/m/05nrg"
   },
-  "hotels_per_run": 2,
+  "hotels_per_run": 1,
   "keep_per_group": 12,
   "keep_searches_in_reserve": 5,
-  "areas_per_run": 3,
+  "areas_per_run": 2,
   "forget_after_days": 21,
-  "airports": "YYZ,YTZ"
+  "airports": "YYZ,YTZ",
+  "packages_per_run": 2,
+  "package_places": 24,
+  "package_regions": [
+    "Caribbean",
+    "Mexico",
+    "Central America"
+  ],
+  "photo_searches_per_run": 190,
+  "photos_refresh_days": 90,
+  "site": {
+    "email": "",
+    "newsletter_url": "",
+    "affiliates": {
+      "_how": "Paste what each program gives you. A value with {url} wraps the link (e.g. Travelpayouts: https://tp.media/r?marker=YOURMARKER&p=PROGRAM&u={url}). Any other value is added to the end of the link (e.g. Booking.com: aid=123456). Empty = plain link.",
+      "booking.com": "",
+      "expedia.ca": "",
+      "hotels.com": "",
+      "vrbo.com": "",
+      "kiwi.com": "",
+      "trip.com": "",
+      "skyscanner.ca": "",
+      "kayak.com": "",
+      "momondo.ca": "",
+      "priceline.com": "",
+      "flighthub.com": "",
+      "getyourguide.com": "",
+      "airalo.com": "",
+      "safetywing.com": "",
+      "hostelworld.com": "",
+      "wanderu.com": "",
+      "busbud.com": "",
+      "selloffvacations.com": "",
+      "redtag.ca": "",
+      "itravel2000.com": ""
+    }
+  }
 }
