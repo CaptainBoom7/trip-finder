@@ -285,7 +285,7 @@ def photos():
         text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
                                    *[t.get("title", "") for t in x.get("tags") or []]])
         fits = lambda x: want in norm(text(x)) and (not hint or hint in norm(text(x))) and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4 \
-            and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/")
+            and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/photo-")
         try:
             calls += 1
             got = [x for x in unsplash(f"{name} {where or co}", k) if fits(x)]
