@@ -626,7 +626,7 @@ def newsletter():
     import html
     d, today = load(OUT), dt.date.today().isoformat()
     site = load(ROOT / "config.json").get("site", {})
-    url = (site.get("url") or "https://captainboom7.github.io/trip-finder/").rstrip("/") + "/"
+    url = (site.get("url") or "https://electivetravels.com/").rstrip("/") + "/"
     photos = load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})
     block = [str(b) for b in load(ROOT / "config.json").get("photo_block", []) if str(b).strip()]
     rate = ((d.get("fx") or fx(d.get("currency", "CAD")) or {}).get("rates") or {}).get("USD") if d.get("currency") != "USD" else 1
@@ -705,7 +705,7 @@ def guides():
     d, today = load(OUT), dt.date.today()
     cfg = load(ROOT / "config.json")
     site, marker = cfg.get("site", {}), str(cfg.get("tp_marker", "") or "")
-    url = (site.get("url") or "https://captainboom7.github.io/trip-finder/").rstrip("/") + "/"
+    url = (site.get("url") or "https://electivetravels.com/").rstrip("/") + "/"
     photos = load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})
     block = [str(b) for b in cfg.get("photo_block", []) if str(b).strip()]
     rate = ((d.get("fx") or fx(d.get("currency", "CAD")) or {}).get("rates") or {}).get("USD") if d.get("currency") != "USD" else 1
