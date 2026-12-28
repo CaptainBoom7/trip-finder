@@ -61,6 +61,12 @@
       "redtag.ca": "",
       "itravel2000.com": ""
     },
-    "_api_how": "Paste the web address of your Cloudflare worker here, like https://elective-api.yourname.workers.dev. It turns on prices from any city and trips with friends."
+    "_api_how": "Paste the web address of your Cloudflare worker here, like https://elective-api.yourname.workers.dev. It turns on prices from any city and trips with friends.",
+    "tp_marker": "831467",
+    "social": {
+      "instagram": "",
+      "tiktok": ""
+    },
+    "_social_how": "Paste full links to your Instagram or TikTok, like https://www.instagram.com/electivetravels, and they show in the footer."
   }
 }
