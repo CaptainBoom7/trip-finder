@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T03:05+00:00",
+ "updated": "2026-12-28T04:10+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
  "ground_from": "2027-01-19",
  "areas_checked": {
-  "United States": "2026-12-26",
+  "United States": "2026-12-28",
   "Caribbean": "2026-12-27",
   "Canada": "2026-12-28",
   "Mexico": "2026-12-27",
@@ -13,7 +13,7 @@
   "South America": "2026-12-28",
   "Europe": "2026-12-28",
   "Africa": "2026-12-28",
-  "Middle East": "2026-12-25",
+  "Middle East": "2026-12-28",
   "Asia": "2026-12-26",
   "Oceania": "2026-12-26"
  },
@@ -182,20 +182,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Orlando",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-24",
-   "ret": "2027-03-01",
-   "price": 229,
-   "usual": 301,
-   "stops": 0,
-   "minutes": 190,
-   "airline": "Flair Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-24"
-  },
-  {
    "place": "Thunder Bay",
    "country": "Canada",
    "region": "Canada",
@@ -220,6 +206,34 @@
    "stops": 0,
    "minutes": 280,
    "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Orlando",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-04-05",
+   "ret": "2027-04-13",
+   "price": 261,
+   "usual": 241.5,
+   "stops": 0,
+   "minutes": 190,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Tampa",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-22",
+   "ret": "2027-03-03",
+   "price": 262,
+   "usual": null,
+   "stops": 0,
+   "minutes": 190,
+   "airline": "Porter Airlines and WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -272,7 +286,7 @@
    "dep": "2027-01-31",
    "ret": "2027-02-08",
    "price": 271,
-   "usual": null,
+   "usual": 316.0,
    "stops": 0,
    "minutes": 330,
    "airline": "Flair Airlines",
@@ -306,20 +320,6 @@
    "airline": "Porter Airlines",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Tampa",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-03-05",
-   "ret": "2027-03-11",
-   "price": 281,
-   "usual": null,
-   "stops": 0,
-   "minutes": 190,
-   "airline": "Air Canada and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
   },
   {
    "place": "Edmonton",
@@ -434,6 +434,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Boston",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-11",
+   "ret": "2027-01-17",
+   "price": 358,
+   "usual": null,
+   "stops": 0,
+   "minutes": 102,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Timmins",
    "country": "Canada",
    "region": "Canada",
@@ -521,15 +535,43 @@
    "place": "Nashville",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-04-05",
-   "ret": "2027-04-13",
-   "price": 369,
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "price": 368,
    "usual": null,
    "stops": 0,
-   "minutes": 141,
+   "minutes": 138,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Chicago",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-10",
+   "ret": "2027-01-16",
+   "price": 368,
+   "usual": null,
+   "stops": 0,
+   "minutes": 123,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "New York",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-10",
+   "ret": "2027-01-16",
+   "price": 368,
+   "usual": null,
+   "stops": 0,
+   "minutes": 98,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Washington, D.C.",
@@ -543,7 +585,7 @@
    "minutes": 90,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Baltimore",
@@ -557,7 +599,7 @@
    "minutes": 90,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Liberia",
@@ -616,18 +658,18 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Chicago",
+   "place": "Los Angeles",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-17",
-   "ret": "2027-01-23",
-   "price": 390,
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 391,
    "usual": null,
-   "stops": 0,
-   "minutes": 123,
-   "airline": "Air Canada",
+   "stops": 1,
+   "minutes": 575,
+   "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "place": "Québec City",
@@ -647,15 +689,15 @@
    "place": "Portland",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-29",
-   "ret": "2027-02-04",
+   "dep": "2027-01-15",
+   "ret": "2027-01-21",
    "price": 398,
    "usual": null,
    "stops": 2,
    "minutes": 704,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Puerto Plata",
@@ -742,6 +784,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Las Vegas",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-17",
+   "ret": "2027-01-24",
+   "price": 419,
+   "usual": null,
+   "stops": 1,
+   "minutes": 820,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "London, Ontario",
    "country": "Canada",
    "region": "Canada",
@@ -813,20 +869,6 @@
    "checked": "2026-12-27"
   },
   {
-   "place": "Las Vegas",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-15",
-   "ret": "2027-01-24",
-   "price": 432,
-   "usual": null,
-   "stops": 0,
-   "minutes": 312,
-   "airline": "Porter Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Brandon",
    "country": "Canada",
    "region": "Canada",
@@ -836,6 +878,20 @@
    "usual": null,
    "stops": 2,
    "minutes": 595,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Seattle",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-04-18",
+   "ret": "2027-04-26",
+   "price": 442,
+   "usual": null,
+   "stops": 1,
+   "minutes": 610,
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
@@ -870,18 +926,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "New York",
+   "place": "Myrtle Beach",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-08",
-   "ret": "2027-01-14",
+   "dep": "2027-02-12",
+   "ret": "2027-02-18",
    "price": 452,
    "usual": null,
-   "stops": 0,
-   "minutes": 94,
-   "airline": "Porter Airlines",
+   "stops": 1,
+   "minutes": 324,
+   "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "London",
@@ -966,20 +1022,6 @@
    "airline": "Avianca",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Los Angeles",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-15",
-   "ret": "2027-01-21",
-   "price": 469,
-   "usual": null,
-   "stops": 0,
-   "minutes": 334,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
   },
   {
    "place": "Sint Maarten",
@@ -1091,21 +1133,7 @@
    "minutes": 223,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
-   "place": "Seattle",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-11",
-   "ret": "2027-02-17",
-   "price": 506,
-   "usual": null,
-   "stops": 0,
-   "minutes": 337,
-   "airline": "Alaska",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Cranbrook",
@@ -1120,20 +1148,6 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Myrtle Beach",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-12",
-   "ret": "2027-02-18",
-   "price": 510,
-   "usual": null,
-   "stops": 1,
-   "minutes": 254,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
   },
   {
    "place": "Deer Lake",
@@ -1173,10 +1187,10 @@
    "price": 515,
    "usual": null,
    "stops": 1,
-   "minutes": 486,
+   "minutes": 509,
    "airline": "United",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "San José",
@@ -1277,20 +1291,6 @@
    "checked": "2026-12-27"
   },
   {
-   "place": "Boston",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-08",
-   "ret": "2027-01-14",
-   "price": 557,
-   "usual": null,
-   "stops": 0,
-   "minutes": 102,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
    "place": "Raleigh",
    "country": "United States",
    "region": "United States",
@@ -1314,10 +1314,10 @@
    "price": 564,
    "usual": null,
    "stops": 2,
-   "minutes": 1033,
+   "minutes": 1004,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Asheville",
@@ -1331,7 +1331,7 @@
    "minutes": 327,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Lisbon",
@@ -1393,15 +1393,15 @@
    "place": "Palm Springs",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-09",
-   "ret": "2027-01-16",
-   "price": 582,
+   "dep": "2027-04-09",
+   "ret": "2027-04-16",
+   "price": 580,
    "usual": null,
    "stops": 1,
-   "minutes": 442,
-   "airline": "Delta",
+   "minutes": 565,
+   "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Houston",
@@ -1444,7 +1444,7 @@
    "minutes": 235,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Cozumel",
@@ -1459,6 +1459,20 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-27"
+  },
+  {
+   "place": "San Diego",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-17",
+   "ret": "2027-01-26",
+   "price": 591,
+   "usual": null,
+   "stops": 1,
+   "minutes": 570,
+   "airline": "American and WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Fort McMurray",
@@ -1514,7 +1528,7 @@
    "minutes": 136,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Atlanta",
@@ -1528,7 +1542,7 @@
    "minutes": 266,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Lima",
@@ -1599,7 +1613,7 @@
    "minutes": 96,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Huatulco",
@@ -1670,7 +1684,7 @@
    "minutes": 130,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Kailua-Kona",
@@ -1715,20 +1729,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "San Diego",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-31",
-   "ret": "2027-02-09",
-   "price": 639,
-   "usual": null,
-   "stops": 1,
-   "minutes": 686,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Dallas",
    "country": "United States",
    "region": "United States",
@@ -1740,7 +1740,7 @@
    "minutes": 220,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Madrid",
@@ -2006,7 +2006,7 @@
    "minutes": 81,
    "airline": "Air Canada and United",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Prince Rupert",
@@ -2104,7 +2104,7 @@
    "minutes": 351,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Saguenay",
@@ -2138,15 +2138,15 @@
    "place": "Anchorage",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-09",
-   "ret": "2027-01-16",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
    "price": 700,
    "usual": null,
    "stops": 2,
-   "minutes": 771,
+   "minutes": 746,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "València",
@@ -2362,15 +2362,15 @@
    "place": "Detroit",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-04-18",
-   "ret": "2027-04-26",
+   "dep": "2027-05-16",
+   "ret": "2027-05-24",
    "price": 724,
    "usual": null,
    "stops": 1,
-   "minutes": 83,
+   "minutes": 81,
    "airline": "American and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "San Pedro Sula",
@@ -2656,6 +2656,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Lyon",
+   "country": "France",
+   "region": "Europe",
+   "dep": "2027-04-11",
+   "ret": "2027-04-18",
+   "price": 758,
+   "usual": 1220,
+   "stops": 1,
+   "minutes": 740,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Aguascalientes",
    "country": "Mexico",
    "region": "Mexico",
@@ -2668,20 +2682,6 @@
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-27"
-  },
-  {
-   "place": "Lyon",
-   "country": "France",
-   "region": "Europe",
-   "dep": "2027-04-11",
-   "ret": "2027-04-18",
-   "price": 759,
-   "usual": 1220,
-   "stops": 1,
-   "minutes": 740,
-   "airline": "Tap Air Portugal",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Manaus",
@@ -2715,15 +2715,15 @@
    "place": "Lamezia Terme",
    "country": "Italy",
    "region": "Europe",
-   "dep": "2027-01-31",
-   "ret": "2027-02-09",
+   "dep": "2027-01-15",
+   "ret": "2027-01-21",
    "price": 761,
-   "usual": 1127,
+   "usual": 1136,
    "stops": 2,
-   "minutes": 910,
+   "minutes": 915,
    "airline": "KLM",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Glasgow",
@@ -2822,7 +2822,7 @@
    "minutes": 311,
    "airline": "American and Delta",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Comayagua",
@@ -2962,7 +2962,7 @@
    "minutes": 255,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Tenerife",
@@ -2970,7 +2970,7 @@
    "region": "Europe",
    "dep": "2027-04-05",
    "ret": "2027-04-13",
-   "price": 803,
+   "price": 802,
    "usual": 1295,
    "stops": 1,
    "minutes": 810,
@@ -3038,15 +3038,15 @@
    "place": "Key West",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-14",
-   "ret": "2027-01-21",
-   "price": 830,
+   "dep": "2027-01-11",
+   "ret": "2027-01-20",
+   "price": 824,
    "usual": null,
    "stops": 1,
-   "minutes": 380,
+   "minutes": 362,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "place": "Budapest",
@@ -3217,6 +3217,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Santa Fe",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 853,
+   "usual": null,
+   "stops": 2,
+   "minutes": 803,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Pico Island",
    "country": "Portugal",
    "region": "Europe",
@@ -3243,20 +3257,6 @@
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-27"
-  },
-  {
-   "place": "Santa Fe",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-18",
-   "ret": "2027-01-26",
-   "price": 864,
-   "usual": null,
-   "stops": 2,
-   "minutes": 636,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
   },
   {
    "place": "Arequipa",
@@ -3428,20 +3428,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Kauai",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-30",
-   "ret": "2027-02-05",
-   "price": 893,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1394,
-   "airline": "Alaska",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Valdosta",
    "country": "United States",
    "region": "United States",
@@ -3541,6 +3527,20 @@
    "checked": "2026-12-27"
   },
   {
+   "place": "Kauai",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-29",
+   "ret": "2027-02-04",
+   "price": 923,
+   "usual": null,
+   "stops": 2,
+   "minutes": 936,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Heraklion",
    "country": "Greece",
    "region": "Europe",
@@ -3623,7 +3623,7 @@
    "minutes": 397,
    "airline": "American and United",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Buenos Aires",
@@ -3736,7 +3736,7 @@
    "minutes": 626,
    "airline": "United",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Brussels",
@@ -4227,10 +4227,10 @@
    "price": 1053,
    "usual": null,
    "stops": 1,
-   "minutes": 800,
+   "minutes": 1115,
    "airline": "Aegean and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Tokyo",
@@ -4786,7 +4786,7 @@
    "minutes": 1155,
    "airline": "Aegean and Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Denpasar",
@@ -4814,7 +4814,7 @@
    "minutes": 765,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Ankara",
@@ -4822,13 +4822,13 @@
    "region": "Middle East",
    "dep": "2027-01-07",
    "ret": "2027-01-13",
-   "price": 1252,
+   "price": 1251,
    "usual": null,
    "stops": 1,
    "minutes": 895,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Riyadh",
@@ -4892,13 +4892,13 @@
    "region": "Middle East",
    "dep": "2027-01-04",
    "ret": "2027-01-12",
-   "price": 1282,
+   "price": 1281,
    "usual": null,
    "stops": 1,
    "minutes": 1005,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Bodrum",
@@ -4906,13 +4906,13 @@
    "region": "Middle East",
    "dep": "2027-01-07",
    "ret": "2027-01-13",
-   "price": 1282,
+   "price": 1281,
    "usual": null,
    "stops": 1,
    "minutes": 1005,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Mendoza",
@@ -4954,7 +4954,7 @@
    "minutes": 635,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Knock",
@@ -5166,7 +5166,7 @@
    "minutes": 1215,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Kuwait City",
@@ -5230,13 +5230,13 @@
    "region": "Middle East",
    "dep": "2027-02-04",
    "ret": "2027-02-10",
-   "price": 1355,
+   "price": 1354,
    "usual": null,
    "stops": 1,
    "minutes": 1235,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Doha",
@@ -5370,13 +5370,13 @@
    "region": "Middle East",
    "dep": "2027-04-01",
    "ret": "2027-04-07",
-   "price": 1402,
+   "price": 1401,
    "usual": null,
    "stops": 2,
    "minutes": 1015,
    "airline": "American and Qatar Airways",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Jeddah",
@@ -5774,20 +5774,6 @@
    "checked": "2026-12-26"
   },
   {
-   "place": "Nome",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-06",
-   "ret": "2027-02-13",
-   "price": 1492,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1518,
-   "airline": "American and Alaska",
-   "src": "Google Flights",
-   "checked": "2026-12-23"
-  },
-  {
    "place": "Surabaya",
    "country": "Indonesia",
    "region": "Asia",
@@ -6118,6 +6104,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Nome",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-11",
+   "ret": "2027-02-17",
+   "price": 1572,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1674,
+   "airline": "Alaska",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Tivat",
    "country": "Montenegro",
    "region": "Europe",
@@ -6444,6 +6444,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Aqaba",
+   "country": "Jordan",
+   "region": "Middle East",
+   "dep": "2027-02-11",
+   "ret": "2027-02-18",
+   "price": 1725,
+   "usual": null,
+   "stops": 3,
+   "minutes": 2015,
+   "airline": "Porter Airlines, Qatar Airways, and Royal Jordanian",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Phuket",
    "country": "Thailand",
    "region": "Asia",
@@ -6456,20 +6470,6 @@
    "airline": "Cathay Pacific",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Aqaba",
-   "country": "Jordan",
-   "region": "Middle East",
-   "dep": "2027-02-08",
-   "ret": "2027-02-17",
-   "price": 1735,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2015,
-   "airline": "Porter Airlines, Qatar Airways, and Royal Jordanian",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
   },
   {
    "place": "Kathmandu",
@@ -6612,7 +6612,7 @@
    "minutes": 1110,
    "airline": "Air Canada and Austrian",
    "src": "Google Flights",
-   "checked": "2026-12-25"
+   "checked": "2026-12-28"
   },
   {
    "place": "Kochi",
@@ -8047,11 +8047,12 @@
    "checked": "2026-12-16"
   },
   "buffalounitedstates": {
-   "name": "Moreland Guesthouse",
-   "rating": 4.3,
-   "night": 128.5,
+   "name": "Sleep Inn & Suites Buffalo Airport",
+   "rating": 4,
+   "night": 84.5,
+   "source": null,
    "taxes": true,
-   "checked": "2026-12-16"
+   "checked": "2026-12-28"
   },
   "guadalajaramexico": {
    "name": "Hostel Hospedarte Centro",
@@ -8326,6 +8327,30 @@
    "ret": "2027-01-11",
    "flight": 376,
    "stay": 521.5
+  },
+  "providencialesturkscaicosislands": {
+   "place": "Providenciales",
+   "country": "Turks & Caicos Islands",
+   "checked": "2026-12-28",
+   "hotel": "Beaches Turks and Caicos",
+   "rating": 4.4,
+   "source": null,
+   "dep": "2027-01-07",
+   "ret": "2027-01-15",
+   "flight": 381,
+   "stay": 11598.48
+  },
+  "puertoplatadominicanrepublic": {
+   "place": "Puerto Plata",
+   "country": "Dominican Republic",
+   "checked": "2026-12-28",
+   "hotel": "Cofresi Palm Beach & Spa Resort",
+   "rating": 3.7,
+   "source": null,
+   "dep": "2027-01-30",
+   "ret": "2027-02-06",
+   "flight": 400,
+   "stay": 682.5
   }
  },
  "sellers": [],
@@ -8396,6 +8421,7 @@
   },
   "saskatooncanada": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": []
   },
   "orlandounitedstates": {
@@ -8435,32 +8461,43 @@
   },
   "thunderbaycanada": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": []
   },
   "saintjohncanada": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": []
   },
   "monctoncanada": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": []
   },
   "reginacanada": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": [
     [
-     "https://images.unsplash.com/photo-1706236162556-05f279a34d45?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mjh8fFJlZ2luYSUyMENhbmFkYXxlbnwxfDB8fHwxNzk4NDI3MTEwfDA&ixlib=rb-4.1.0",
+     "https://images.unsplash.com/photo-1706236162556-05f279a34d45?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mjh8fFJlZ2luYSUyMENhbmFkYXxlbnwxfDB8fHwxNzk4NDMwOTkxfDA&ixlib=rb-4.1.0",
      "Kaz Vogel",
      "#a6c0c0",
      "kazev"
+    ],
+    [
+     "https://images.unsplash.com/photo-1796377716511-8917287203c9?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8N3x8UmVnaW5hJTIwdHJhdmVsfGVufDF8MHx8fDE3OTg0MzA5OTJ8MA&ixlib=rb-4.1.0",
+     "Aurelio Corvo",
+     "#262626",
+     "aurelio23"
     ]
    ]
   },
   "charlottetowncanada": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": [
     [
-     "https://images.unsplash.com/photo-1587209820617-655890dcf4fe?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8Q2hhcmxvdHRldG93biUyMENhbmFkYXxlbnwxfDB8fHwxNzk4NDI3MTEwfDA&ixlib=rb-4.1.0",
+     "https://images.unsplash.com/photo-1587209820617-655890dcf4fe?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8Q2hhcmxvdHRldG93biUyMENhbmFkYXxlbnwxfDB8fHwxNzk4NDMwOTkyfDA&ixlib=rb-4.1.0",
      "Alex",
      "#73c0f3",
      "alexmette"
@@ -8469,19 +8506,15 @@
   },
   "stjohnscanada": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": []
   },
   "montegobayjamaica": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": [
     [
-     "https://images.unsplash.com/photo-1558031715-5c8d48b508bd?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8TW9udGVnbyUyMEJheSUyMEphbWFpY2F8ZW58MXwwfHx8MTc5ODQyNzExMXww&ixlib=rb-4.1.0",
-     "Alexander John",
-     "#d9d9d9",
-     "aljohn2006"
-    ],
-    [
-     "https://images.unsplash.com/photo-1589960592070-d7ecdcd577e4?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8TW9udGVnbyUyMEJheSUyMEphbWFpY2F8ZW58MXwwfHx8MTc5ODQyNzExMXww&ixlib=rb-4.1.0",
+     "https://images.unsplash.com/photo-1589960592070-d7ecdcd577e4?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8TW9udGVnbyUyMEJheSUyMEphbWFpY2F8ZW58MXwwfHx8MTc5ODQzMDk5NHww&ixlib=rb-4.1.0",
      "Brighton Pereira",
      "#c0a68c",
      "brighton1977"
@@ -8554,7 +8587,51 @@
   },
   "worcesterunitedstates": {
    "checked": "2026-12-28",
-   "p": []
+   "n": 2,
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1762378646068-331cc4eafdb9?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Nnx8V29yY2VzdGVyJTIwdHJhdmVsfGVufDF8MHx8fDE3OTg0MzA5OTZ8MA&ixlib=rb-4.1.0",
+     "Sam",
+     "#738c40",
+     "omegamezle"
+    ],
+    [
+     "https://images.unsplash.com/photo-1709830807317-df535f9c7177?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTR8fFdvcmNlc3RlciUyMHRyYXZlbHxlbnwxfDB8fHwxNzk4NDMwOTk2fDA&ixlib=rb-4.1.0",
+     "Darren Tolley",
+     "#d9d9d9",
+     "dazbob1562"
+    ],
+    [
+     "https://images.unsplash.com/photo-1708170036781-c0752b2623a6?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTV8fFdvcmNlc3RlciUyMHRyYXZlbHxlbnwxfDB8fHwxNzk4NDMwOTk2fDA&ixlib=rb-4.1.0",
+     "Darren Tolley",
+     "#8c8c26",
+     "dazbob1562"
+    ],
+    [
+     "https://images.unsplash.com/photo-1709830807708-3bb25b338ff0?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTZ8fFdvcmNlc3RlciUyMHRyYXZlbHxlbnwxfDB8fHwxNzk4NDMwOTk2fDA&ixlib=rb-4.1.0",
+     "Darren Tolley",
+     "#c0d9f3",
+     "dazbob1562"
+    ],
+    [
+     "https://images.unsplash.com/photo-1772636226740-58d93acb583c?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Mnx8V29yY2VzdGVyJTIwdHJhdmVsfGVufDF8MHx8fDE3OTg0MzA5OTZ8MA&ixlib=rb-4.1.0",
+     "Francisco Galarza",
+     "#0c408c",
+     "fgalarza"
+    ],
+    [
+     "https://images.unsplash.com/photo-1572202170122-871fa0dfbc71?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8V29yY2VzdGVyJTIwdHJhdmVsfGVufDF8MHx8fDE3OTg0MzA5OTZ8MA&ixlib=rb-4.1.0",
+     "Cloris Ying",
+     "#8c5940",
+     "clorisyy"
+    ],
+    [
+     "https://images.unsplash.com/photo-1625129184332-ea8c277eb37e?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTJ8fFdvcmNlc3RlciUyMHRyYXZlbHxlbnwxfDB8fHwxNzk4NDMwOTk2fDA&ixlib=rb-4.1.0",
+     "Roger Chapman",
+     "#40260c",
+     "x124hkmaudius"
+    ]
+   ]
   },
   "puertovallartamexico": {
    "checked": "2026-12-28",
@@ -8628,7 +8705,15 @@
   },
   "liberiacostarica": {
    "checked": "2026-12-28",
-   "p": []
+   "n": 2,
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1723593638233-bf2379e4d190?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MXx8TGliZXJpYSUyMHRyYXZlbHxlbnwxfDB8fHwxNzk4NDMwOTk3fDA&ixlib=rb-4.1.0",
+     "Jacob Kpehe",
+     "#c0d9d9",
+     "palay"
+    ]
+   ]
   },
   "puntacanadominicanrepublic": {
    "checked": "2026-12-28",
@@ -8725,7 +8810,57 @@
   },
   "phoenixunitedstates": {
    "checked": "2026-12-28",
-   "p": []
+   "n": 2,
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1650917409385-a3a9dc5b1e4c?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MXx8UGhvZW5peCUyMGNpdHl8ZW58MXwwfHx8MTc5ODQzMDk5OHww&ixlib=rb-4.1.0",
+     "Allison Astorga",
+     "#40a6c0",
+     "_allieastorga_"
+    ],
+    [
+     "https://images.unsplash.com/photo-1650917415432-0828fd525b92?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8UGhvZW5peCUyMGNpdHl8ZW58MXwwfHx8MTc5ODQzMDk5OHww&ixlib=rb-4.1.0",
+     "Allison Astorga",
+     "#40a6c0",
+     "_allieastorga_"
+    ],
+    [
+     "https://images.unsplash.com/photo-1610147471915-80b0540de198?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Nnx8UGhvZW5peCUyMGNpdHl8ZW58MXwwfHx8MTc5ODQzMDk5OHww&ixlib=rb-4.1.0",
+     "max pruvost",
+     "#262626",
+     "acquireapp"
+    ],
+    [
+     "https://images.unsplash.com/photo-1645201296439-c7c278b4bf19?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8N3x8UGhvZW5peCUyMGNpdHl8ZW58MXwwfHx8MTc5ODQzMDk5OHww&ixlib=rb-4.1.0",
+     "PJ Gal-Szabo",
+     "#262626",
+     "pjgalszabo"
+    ],
+    [
+     "https://images.unsplash.com/photo-1574969229804-e02de971abaf?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTF8fFBob2VuaXglMjBjaXR5fGVufDF8MHx8fDE3OTg0MzA5OTh8MA&ixlib=rb-4.1.0",
+     "PJ Gal-Szabo",
+     "#c0d9d9",
+     "pjgalszabo"
+    ],
+    [
+     "https://images.unsplash.com/photo-1574969229809-894e874de513?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTJ8fFBob2VuaXglMjBjaXR5fGVufDF8MHx8fDE3OTg0MzA5OTh8MA&ixlib=rb-4.1.0",
+     "PJ Gal-Szabo",
+     "#26260c",
+     "pjgalszabo"
+    ],
+    [
+     "https://images.unsplash.com/photo-1567220092138-e2ab1c4bb243?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjZ8fFBob2VuaXglMjB0cmF2ZWx8ZW58MXwwfHx8MTc5ODQzMDk5OXww&ixlib=rb-4.1.0",
+     "Tim Chow",
+     "#262626",
+     "rkdamedia"
+    ],
+    [
+     "https://images.unsplash.com/photo-1616475309237-e218fafab89b?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8OXx8UGhvZW5peCUyMGNpdHl8ZW58MXwwfHx8MTc5ODQzMDk5OHww&ixlib=rb-4.1.0",
+     "Nader Abushhab",
+     "#0c408c",
+     "naderabushhab"
+    ]
+   ]
   },
   "curacaocuracao": {
    "checked": "2026-12-28",
@@ -8787,15 +8922,16 @@
   },
   "sanjosedelcabomexico": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": [
     [
-     "https://images.unsplash.com/photo-1670558032360-8ab4eda97e7b?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTd8fFNhbiUyMEpvcyVDMyVBOSUyMGRlbCUyMENhYm8lMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExOHww&ixlib=rb-4.1.0",
+     "https://images.unsplash.com/photo-1670558032360-8ab4eda97e7b?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTd8fFNhbiUyMEpvcyVDMyVBOSUyMGRlbCUyMENhYm8lMjBNZXhpY298ZW58MXwwfHx8MTc5ODQzMDk5OXww&ixlib=rb-4.1.0",
      "Ty Downs",
      "#404040",
      "tydowns"
     ],
     [
-     "https://images.unsplash.com/photo-1674221416849-c0381976d0ee?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MzB8fFNhbiUyMEpvcyVDMyVBOSUyMGRlbCUyMENhYm8lMjBNZXhpY298ZW58MXwwfHx8MTc5ODQyNzExOHww&ixlib=rb-4.1.0",
+     "https://images.unsplash.com/photo-1674221416849-c0381976d0ee?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MzB8fFNhbiUyMEpvcyVDMyVBOSUyMGRlbCUyMENhYm8lMjBNZXhpY298ZW58MXwwfHx8MTc5ODQzMDk5OXww&ixlib=rb-4.1.0",
      "Srini Somanchi",
      "#404040",
      "sriniunsplash"
@@ -8804,12 +8940,55 @@
   },
   "minneapolisunitedstates": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": [
     [
-     "https://images.unsplash.com/photo-1581942103574-08344fc42d98?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8M3x8TWlubmVhcG9saXMlMjBVbml0ZWQlMjBTdGF0ZXN8ZW58MXwwfHx8MTc5ODQyNzExOXww&ixlib=rb-4.1.0",
-     "Gero Camp",
-     "#a68c73",
-     "gerocamp"
+     "https://images.unsplash.com/photo-1567693221917-fefc994808ce?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MXx8TWlubmVhcG9saXMlMjBjaXR5fGVufDF8MHx8fDE3OTg0MzEwMDF8MA&ixlib=rb-4.1.0",
+     "Tom Conway",
+     "#404073",
+     "tecreate"
+    ],
+    [
+     "https://images.unsplash.com/photo-1568951019131-5cf511ff7a02?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NHx8TWlubmVhcG9saXMlMjBjaXR5fGVufDF8MHx8fDE3OTg0MzEwMDF8MA&ixlib=rb-4.1.0",
+     "weston m",
+     "#262626",
+     "shootnmatch"
+    ],
+    [
+     "https://images.unsplash.com/photo-1571194577203-307f756746d9?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8NXx8TWlubmVhcG9saXMlMjBjaXR5fGVufDF8MHx8fDE3OTg0MzEwMDF8MA&ixlib=rb-4.1.0",
+     "weston m",
+     "#c0c0d9",
+     "shootnmatch"
+    ],
+    [
+     "https://images.unsplash.com/photo-1604350331529-6330aa6ce305?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8Nnx8TWlubmVhcG9saXMlMjBjaXR5fGVufDF8MHx8fDE3OTg0MzEwMDF8MA&ixlib=rb-4.1.0",
+     "Mick Haupt",
+     "#737373",
+     "rocinante_11"
+    ],
+    [
+     "https://images.unsplash.com/photo-1590791057266-cb564e6cf9dc?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8N3x8TWlubmVhcG9saXMlMjBjaXR5fGVufDF8MHx8fDE3OTg0MzEwMDF8MA&ixlib=rb-4.1.0",
+     "TopSphere Media",
+     "#262626",
+     "zvessels55"
+    ],
+    [
+     "https://images.unsplash.com/photo-1729101561346-6b1a4a458c8d?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8OXx8TWlubmVhcG9saXMlMjBjaXR5fGVufDF8MHx8fDE3OTg0MzEwMDF8MA&ixlib=rb-4.1.0",
+     "Federico Ramirez",
+     "#73400c",
+     "peryco"
+    ],
+    [
+     "https://images.unsplash.com/photo-1604350332397-7d30e85f7c7f?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MTR8fE1pbm5lYXBvbGlzJTIwY2l0eXxlbnwxfDB8fHwxNzk4NDMxMDAxfDA&ixlib=rb-4.1.0",
+     "Mick Haupt",
+     "#402626",
+     "rocinante_11"
+    ],
+    [
+     "https://images.unsplash.com/photo-1633094705486-0f4425a8a3cc?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MjB8fE1pbm5lYXBvbGlzJTIwY2l0eXxlbnwxfDB8fHwxNzk4NDMxMDAxfDA&ixlib=rb-4.1.0",
+     "Matt Lehman",
+     "#8ca6c0",
+     "thecoalitioncreative"
     ]
    ]
   },
@@ -8844,11 +9023,27 @@
   },
   "mantaecuador": {
    "checked": "2026-12-28",
-   "p": []
+   "n": 2,
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1567784055803-b9d0a50d88e3?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MXx8TWFudGElMjB0cmF2ZWx8ZW58MXwwfHx8MTc5ODQzMTAwMnww&ixlib=rb-4.1.0",
+     "Ishan @seefromthesky",
+     "#0c73a6",
+     "seefromthesky"
+    ]
+   ]
   },
   "montroseunitedstates": {
    "checked": "2026-12-28",
-   "p": []
+   "n": 2,
+   "p": [
+    [
+     "https://images.unsplash.com/photo-1745651492599-2ff7fd545911?ixid=M3wxMTc3NjI0fDB8MXxzZWFyY2h8MXx8TW9udHJvc2UlMjBjaXR5fGVufDF8MHx8fDE3OTg0MzEwMDN8MA&ixlib=rb-4.1.0",
+     "Daniel Romero",
+     "#c0d9d9",
+     "rmrdnl"
+    ]
+   ]
   },
   "lisbonportugal": {
    "checked": "2026-12-28",
@@ -8887,6 +9082,7 @@
   },
   "riohatopanama": {
    "checked": "2026-12-28",
+   "n": 2,
    "p": []
   },
   "limaperu": {
@@ -8952,5 +9148,857 @@
    ]
   }
  },
- "notes": []
+ "notes": [],
+ "tags": {
+  "winnipegcanada": {
+   "checked": "2026-12-28"
+  },
+  "halifaxcanada": {
+   "checked": "2026-12-28",
+   "v": "Halifax",
+   "beach": 0.1,
+   "night": 3.9,
+   "nature": 0.7,
+   "adventure": 0.3,
+   "food": 1.0,
+   "fashion": 1.5,
+   "history": 2.6,
+   "arts": 4.9,
+   "sports": 0.7,
+   "chill": 0.2
+  },
+  "fortlauderdaleunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "miamiunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "saskatooncanada": {
+   "checked": "2026-12-28"
+  },
+  "abbotsfordcanada": {
+   "checked": "2026-12-28",
+   "v": "Abbotsford",
+   "beach": 0.3,
+   "night": 0.3,
+   "nature": 4.0,
+   "adventure": 0.0,
+   "food": 0.7,
+   "fashion": 3.7,
+   "history": 4.0,
+   "arts": 5.0,
+   "sports": 0.7,
+   "chill": 0.3
+  },
+  "thunderbaycanada": {
+   "checked": "2026-12-28"
+  },
+  "calgarycanada": {
+   "checked": "2026-12-28",
+   "v": "Calgary",
+   "beach": 0.4,
+   "night": 1.9,
+   "nature": 1.6,
+   "adventure": 0.7,
+   "food": 0.5,
+   "fashion": 2.9,
+   "history": 2.2,
+   "arts": 10.5,
+   "sports": 3.3,
+   "chill": 0.1
+  },
+  "orlandounitedstates": {
+   "checked": "2026-12-28"
+  },
+  "tampaunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "saintjohncanada": {
+   "checked": "2026-12-28"
+  },
+  "monctoncanada": {
+   "checked": "2026-12-28"
+  },
+  "reginacanada": {
+   "checked": "2026-12-28"
+  },
+  "vancouvercanada": {
+   "checked": "2026-12-28"
+  },
+  "charlottetowncanada": {
+   "checked": "2026-12-28"
+  },
+  "montrealcanada": {
+   "checked": "2026-12-28",
+   "v": "Montreal",
+   "beach": 0.9,
+   "night": 2.7,
+   "nature": 1.5,
+   "adventure": 2.3,
+   "food": 0.2,
+   "fashion": 1.7,
+   "history": 1.5,
+   "arts": 7.0,
+   "sports": 2.6,
+   "chill": 0.1
+  },
+  "edmontoncanada": {
+   "checked": "2026-12-28",
+   "v": "Edmonton",
+   "beach": 0.1,
+   "night": 3.1,
+   "nature": 2.5,
+   "adventure": 2.2,
+   "food": 0.3,
+   "fashion": 4.7,
+   "history": 2.2,
+   "arts": 12.8,
+   "sports": 2.6,
+   "chill": 0.3
+  },
+  "westpalmbeachunitedstates": {
+   "checked": "2026-12-28",
+   "v": "West Palm Beach",
+   "beach": 40.6,
+   "night": 3.6,
+   "nature": 3.6,
+   "adventure": 1.8,
+   "food": 0.7,
+   "fashion": 2.9,
+   "history": 1.4,
+   "arts": 5.3,
+   "sports": 0.7,
+   "chill": 0.7
+  },
+  "stjohnscanada": {
+   "checked": "2026-12-28"
+  },
+  "ottawacanada": {
+   "checked": "2026-12-28"
+  },
+  "kelownacanada": {
+   "checked": "2026-12-28"
+  },
+  "montegobayjamaica": {
+   "checked": "2026-12-28",
+   "v": "Montego Bay",
+   "beach": 14.3,
+   "night": 3.0,
+   "nature": 0.0,
+   "adventure": 3.0,
+   "food": 0.4,
+   "fashion": 1.7,
+   "history": 2.6,
+   "arts": 1.3,
+   "sports": 3.5,
+   "chill": 4.3
+  },
+  "sanfranciscounitedstates": {
+   "checked": "2026-12-28"
+  },
+  "cancunmexico": {
+   "checked": "2026-12-28",
+   "v": "Cancún",
+   "beach": 8.7,
+   "night": 5.7,
+   "nature": 0.6,
+   "adventure": 4.2,
+   "food": 1.6,
+   "fashion": 2.0,
+   "history": 2.5,
+   "arts": 2.4,
+   "sports": 2.7,
+   "chill": 2.0
+  },
+  "bostonunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "timminscanada": {
+   "checked": "2026-12-28"
+  },
+  "greatersudburycanada": {
+   "checked": "2026-12-28",
+   "v": "Sudbury (Ontario)",
+   "beach": 1.5,
+   "night": 3.0,
+   "nature": 7.8,
+   "adventure": 2.7,
+   "food": 0.2,
+   "fashion": 0.6,
+   "history": 1.1,
+   "arts": 7.6,
+   "sports": 3.4,
+   "chill": 0.0
+  },
+  "arubaaruba": {
+   "checked": "2026-12-28",
+   "v": "Aruba",
+   "beach": 21.1,
+   "night": 1.9,
+   "nature": 2.4,
+   "adventure": 1.3,
+   "food": 0.8,
+   "fashion": 4.0,
+   "history": 2.4,
+   "arts": 1.6,
+   "sports": 0.0,
+   "chill": 0.0
+  },
+  "worcesterunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "puertovallartamexico": {
+   "checked": "2026-12-28",
+   "v": "Puerto Vallarta",
+   "beach": 11.1,
+   "night": 4.3,
+   "nature": 1.4,
+   "adventure": 2.0,
+   "food": 1.9,
+   "fashion": 1.2,
+   "history": 2.0,
+   "arts": 3.4,
+   "sports": 0.7,
+   "chill": 2.5
+  },
+  "austinunitedstates": {
+   "checked": "2026-12-28",
+   "v": "Austin",
+   "beach": 0.0,
+   "night": 1.6,
+   "nature": 1.2,
+   "adventure": 0.6,
+   "food": 2.6,
+   "fashion": 0.6,
+   "history": 0.6,
+   "arts": 12.9,
+   "sports": 2.6,
+   "chill": 0.0
+  },
+  "nashvilleunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "chicagounitedstates": {
+   "checked": "2026-12-28",
+   "v": "Chicago",
+   "beach": 1.5,
+   "night": 2.2,
+   "nature": 2.3,
+   "adventure": 1.0,
+   "food": 0.4,
+   "fashion": 1.0,
+   "history": 3.9,
+   "arts": 4.5,
+   "sports": 2.2,
+   "chill": 0.0
+  },
+  "newyorkunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "washingtondcunitedstates": {
+   "checked": "2026-12-28",
+   "v": "Washington, D.C.",
+   "beach": 0.2,
+   "night": 3.5,
+   "nature": 0.5,
+   "adventure": 0.8,
+   "food": 0.6,
+   "fashion": 4.1,
+   "history": 2.0,
+   "arts": 6.1,
+   "sports": 1.8,
+   "chill": 0.1
+  },
+  "baltimoreunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "liberiacostarica": {
+   "checked": "2026-12-28",
+   "v": "Liberia (Costa Rica)",
+   "beach": 1.9,
+   "night": 2.5,
+   "nature": 7.5,
+   "adventure": 1.9,
+   "food": 1.9,
+   "fashion": 0.6,
+   "history": 0.6,
+   "arts": 1.9,
+   "sports": 2.5,
+   "chill": 3.1
+  },
+  "puntacanadominicanrepublic": {
+   "checked": "2026-12-28",
+   "v": "Punta Cana",
+   "beach": 8.2,
+   "night": 2.9,
+   "nature": 0.7,
+   "adventure": 1.8,
+   "food": 0.7,
+   "fashion": 1.1,
+   "history": 2.5,
+   "arts": 4.3,
+   "sports": 5.4,
+   "chill": 3.2
+  },
+  "providencialesturkscaicosislands": {
+   "checked": "2026-12-28",
+   "v": "Providenciales",
+   "beach": 17.1,
+   "night": 11.4,
+   "nature": 0.3,
+   "adventure": 7.1,
+   "food": 0.3,
+   "fashion": 2.6,
+   "history": 1.1,
+   "arts": 5.4,
+   "sports": 1.4,
+   "chill": 0.6
+  },
+  "saultstemariecanada": {
+   "checked": "2026-12-28",
+   "v": "Sault Sainte Marie (Ontario)",
+   "beach": 0.8,
+   "night": 3.1,
+   "nature": 6.2,
+   "adventure": 1.8,
+   "food": 0.5,
+   "fashion": 1.3,
+   "history": 2.3,
+   "arts": 7.5,
+   "sports": 1.5,
+   "chill": 0.3
+  },
+  "losangelesunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "quebeccitycanada": {
+   "checked": "2026-12-28"
+  },
+  "portlandunitedstates": {
+   "checked": "2026-12-28",
+   "v": "Portland (Oregon)",
+   "beach": 1.1,
+   "night": 1.8,
+   "nature": 1.8,
+   "adventure": 0.6,
+   "food": 0.9,
+   "fashion": 1.8,
+   "history": 1.9,
+   "arts": 5.3,
+   "sports": 0.3,
+   "chill": 0.1
+  },
+  "puertoplatadominicanrepublic": {
+   "checked": "2026-12-28",
+   "v": "Puerto Plata",
+   "beach": 11.7,
+   "night": 0.9,
+   "nature": 3.6,
+   "adventure": 2.7,
+   "food": 0.0,
+   "fashion": 1.3,
+   "history": 6.3,
+   "arts": 2.7,
+   "sports": 1.8,
+   "chill": 1.3
+  },
+  "guadalajaramexico": {
+   "checked": "2026-12-28",
+   "v": "Guadalajara",
+   "beach": 0.0,
+   "night": 3.9,
+   "nature": 1.5,
+   "adventure": 0.5,
+   "food": 1.7,
+   "fashion": 2.3,
+   "history": 4.8,
+   "arts": 4.5,
+   "sports": 3.8,
+   "chill": 0.6
+  },
+  "comoxcanada": {
+   "checked": "2026-12-28"
+  },
+  "mexicocitymexico": {
+   "checked": "2026-12-28",
+   "v": "Mexico City",
+   "beach": 0.1,
+   "night": 2.7,
+   "nature": 1.4,
+   "adventure": 0.3,
+   "food": 1.1,
+   "fashion": 2.3,
+   "history": 4.3,
+   "arts": 4.3,
+   "sports": 1.6,
+   "chill": 0.1
+  },
+  "victoriacanada": {
+   "checked": "2026-12-28",
+   "v": "Victoria (British Columbia)",
+   "beach": 1.3,
+   "night": 3.4,
+   "nature": 2.9,
+   "adventure": 1.5,
+   "food": 1.2,
+   "fashion": 1.3,
+   "history": 2.9,
+   "arts": 6.3,
+   "sports": 0.6,
+   "chill": 0.2
+  },
+  "phoenixunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "lasvegasunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "londonontariocanada": {
+   "checked": "2026-12-28",
+   "v": "London (Ontario)",
+   "beach": 0.2,
+   "night": 2.9,
+   "nature": 1.6,
+   "adventure": 0.9,
+   "food": 2.2,
+   "fashion": 1.3,
+   "history": 2.0,
+   "arts": 10.3,
+   "sports": 1.1,
+   "chill": 0.0
+  },
+  "yellowknifecanada": {
+   "checked": "2026-12-28"
+  },
+  "frederictoncanada": {
+   "checked": "2026-12-28"
+  },
+  "grandeprairiecanada": {
+   "checked": "2026-12-28"
+  },
+  "belizecitybelize": {
+   "checked": "2026-12-28",
+   "v": "Belize City",
+   "beach": 1.3,
+   "night": 0.3,
+   "nature": 0.3,
+   "adventure": 0.0,
+   "food": 0.7,
+   "fashion": 1.0,
+   "history": 3.3,
+   "arts": 3.3,
+   "sports": 0.3,
+   "chill": 0.3
+  },
+  "brandoncanada": {
+   "checked": "2026-12-28",
+   "v": "Brandon (Manitoba)",
+   "beach": 0.0,
+   "night": 2.6,
+   "nature": 1.0,
+   "adventure": 0.5,
+   "food": 0.0,
+   "fashion": 1.6,
+   "history": 1.0,
+   "arts": 9.4,
+   "sports": 5.2,
+   "chill": 0.0
+  },
+  "seattleunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "windsorcanada": {
+   "checked": "2026-12-28",
+   "v": "Windsor (Ontario)",
+   "beach": 0.3,
+   "night": 5.1,
+   "nature": 2.4,
+   "adventure": 0.0,
+   "food": 2.4,
+   "fashion": 1.9,
+   "history": 2.2,
+   "arts": 8.9,
+   "sports": 2.0,
+   "chill": 0.1
+  },
+  "fortmyersunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "myrtlebeachunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "londoncanada": {
+   "checked": "2026-12-28",
+   "v": "London (Ontario)",
+   "beach": 0.2,
+   "night": 2.9,
+   "nature": 1.6,
+   "adventure": 0.9,
+   "food": 2.2,
+   "fashion": 1.3,
+   "history": 2.0,
+   "arts": 10.3,
+   "sports": 1.1,
+   "chill": 0.0
+  },
+  "grandcaymancaymanislands": {
+   "checked": "2026-12-28",
+   "v": "Grand Cayman",
+   "beach": 18.0,
+   "night": 6.1,
+   "nature": 0.8,
+   "adventure": 2.2,
+   "food": 0.6,
+   "fashion": 0.0,
+   "history": 1.7,
+   "arts": 4.7,
+   "sports": 0.0,
+   "chill": 1.1
+  },
+  "terracecanada": {
+   "checked": "2026-12-28"
+  },
+  "kamloopscanada": {
+   "checked": "2026-12-28",
+   "v": "Kamloops",
+   "beach": 0.3,
+   "night": 0.3,
+   "nature": 7.0,
+   "adventure": 4.5,
+   "food": 0.3,
+   "fashion": 1.7,
+   "history": 0.3,
+   "arts": 5.2,
+   "sports": 1.7,
+   "chill": 0.0
+  },
+  "sanjuanpuertorico": {
+   "checked": "2026-12-28",
+   "v": "San Juan",
+   "beach": 7.2,
+   "night": 3.5,
+   "nature": 0.8,
+   "adventure": 0.5,
+   "food": 0.6,
+   "fashion": 2.4,
+   "history": 4.1,
+   "arts": 5.8,
+   "sports": 0.4,
+   "chill": 0.3
+  },
+  "curacaocuracao": {
+   "checked": "2026-12-28",
+   "v": "Curaçao",
+   "beach": 11.7,
+   "night": 4.5,
+   "nature": 1.9,
+   "adventure": 5.7,
+   "food": 2.4,
+   "fashion": 1.7,
+   "history": 2.1,
+   "arts": 2.9,
+   "sports": 0.0,
+   "chill": 0.7
+  },
+  "sintmaartensintmaarten": {
+   "checked": "2026-12-28",
+   "v": "Saint Martin",
+   "beach": 15.0,
+   "night": 5.7,
+   "nature": 0.2,
+   "adventure": 1.3,
+   "food": 1.5,
+   "fashion": 2.7,
+   "history": 0.0,
+   "arts": 0.4,
+   "sports": 1.1,
+   "chill": 0.0
+  },
+  "princegeorgecanada": {
+   "checked": "2026-12-28"
+  },
+  "nassaubahamas": {
+   "checked": "2026-12-28",
+   "v": "Nassau",
+   "beach": 4.9,
+   "night": 5.8,
+   "nature": 0.0,
+   "adventure": 0.9,
+   "food": 0.0,
+   "fashion": 2.2,
+   "history": 7.1,
+   "arts": 4.0,
+   "sports": 0.9,
+   "chill": 0.4
+  },
+  "tulummexico": {
+   "checked": "2026-12-28",
+   "v": "Tulum",
+   "beach": 13.3,
+   "night": 3.5,
+   "nature": 1.0,
+   "adventure": 5.1,
+   "food": 1.7,
+   "fashion": 1.7,
+   "history": 8.6,
+   "arts": 1.9,
+   "sports": 0.0,
+   "chill": 5.4
+  },
+  "sanjosedelcabomexico": {
+   "checked": "2026-12-28",
+   "v": "San José del Cabo",
+   "beach": 7.5,
+   "night": 6.1,
+   "nature": 0.0,
+   "adventure": 0.0,
+   "food": 2.3,
+   "fashion": 1.9,
+   "history": 2.8,
+   "arts": 4.2,
+   "sports": 2.8,
+   "chill": 0.9
+  },
+  "minneapolisunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "kingstonjamaica": {
+   "checked": "2026-12-28",
+   "v": "Kingston (Jamaica)",
+   "beach": 1.0,
+   "night": 5.1,
+   "nature": 1.2,
+   "adventure": 0.4,
+   "food": 1.4,
+   "fashion": 1.0,
+   "history": 4.1,
+   "arts": 8.2,
+   "sports": 2.0,
+   "chill": 0.4
+  },
+  "sanantoniounitedstates": {
+   "checked": "2026-12-28"
+  },
+  "cranbrookcanada": {
+   "checked": "2026-12-28"
+  },
+  "deerlakecanada": {
+   "checked": "2026-12-28",
+   "v": "Deer Lake (Newfoundland and Labrador)",
+   "beach": 4.8,
+   "night": 1.9,
+   "nature": 26.0,
+   "adventure": 1.0,
+   "food": 0.0,
+   "fashion": 1.0,
+   "history": 1.9,
+   "arts": 9.6,
+   "sports": 0.0,
+   "chill": 0.0
+  },
+  "sydneycanada": {
+   "checked": "2026-12-28",
+   "v": "Sydney (Nova Scotia)",
+   "beach": 0.0,
+   "night": 1.3,
+   "nature": 0.7,
+   "adventure": 0.0,
+   "food": 0.7,
+   "fashion": 0.0,
+   "history": 2.0,
+   "arts": 5.3,
+   "sports": 0.0,
+   "chill": 0.0
+  },
+  "santabarbaraunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "sanjosecostarica": {
+   "checked": "2026-12-28",
+   "v": "San José (Costa Rica)",
+   "beach": 1.7,
+   "night": 3.5,
+   "nature": 2.3,
+   "adventure": 0.9,
+   "food": 1.1,
+   "fashion": 1.1,
+   "history": 2.0,
+   "arts": 7.2,
+   "sports": 0.9,
+   "chill": 0.6
+  },
+  "fortstjohncanada": {
+   "checked": "2026-12-28"
+  },
+  "mantaecuador": {
+   "checked": "2026-12-28",
+   "v": "Manta",
+   "beach": 12.9,
+   "night": 8.8,
+   "nature": 2.3,
+   "adventure": 2.9,
+   "food": 0.0,
+   "fashion": 3.5,
+   "history": 0.6,
+   "arts": 3.5,
+   "sports": 0.6,
+   "chill": 0.6
+  },
+  "pentictoncanada": {
+   "checked": "2026-12-28"
+  },
+  "montroseunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "grenadagrenada": {
+   "checked": "2026-12-28",
+   "v": "Grenada",
+   "beach": 6.5,
+   "night": 1.2,
+   "nature": 3.3,
+   "adventure": 2.0,
+   "food": 0.0,
+   "fashion": 0.8,
+   "history": 2.0,
+   "arts": 0.8,
+   "sports": 1.6,
+   "chill": 1.2
+  },
+  "guatemalacityguatemala": {
+   "checked": "2026-12-28",
+   "v": "Guatemala City",
+   "beach": 0.0,
+   "night": 1.6,
+   "nature": 0.4,
+   "adventure": 0.3,
+   "food": 1.7,
+   "fashion": 2.6,
+   "history": 2.9,
+   "arts": 3.4,
+   "sports": 1.2,
+   "chill": 0.3
+  },
+  "raleighunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "honoluluunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "ashevilleunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "lisbonportugal": {
+   "checked": "2026-12-28",
+   "v": "Lisbon",
+   "beach": 1.0,
+   "night": 1.6,
+   "nature": 0.2,
+   "adventure": 0.5,
+   "food": 0.3,
+   "fashion": 1.5,
+   "history": 5.7,
+   "arts": 4.4,
+   "sports": 0.5,
+   "chill": 0.0
+  },
+  "bridgetownbarbados": {
+   "checked": "2026-12-28",
+   "v": "Bridgetown",
+   "beach": 3.8,
+   "night": 3.0,
+   "nature": 0.0,
+   "adventure": 5.1,
+   "food": 0.0,
+   "fashion": 1.3,
+   "history": 6.3,
+   "arts": 5.5,
+   "sports": 0.0,
+   "chill": 0.4
+  },
+  "medellincolombia": {
+   "checked": "2026-12-28",
+   "v": "Medellín",
+   "beach": 0.1,
+   "night": 5.3,
+   "nature": 1.4,
+   "adventure": 1.1,
+   "food": 0.3,
+   "fashion": 4.3,
+   "history": 0.8,
+   "arts": 2.7,
+   "sports": 1.1,
+   "chill": 0.3
+  },
+  "mazatlanmexico": {
+   "checked": "2026-12-28",
+   "v": "Mazatlan",
+   "beach": 9.0,
+   "night": 7.5,
+   "nature": 0.9,
+   "adventure": 1.5,
+   "food": 2.0,
+   "fashion": 1.3,
+   "history": 3.7,
+   "arts": 2.6,
+   "sports": 2.9,
+   "chill": 0.4
+  },
+  "palmspringsunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "houstonunitedstates": {
+   "checked": "2026-12-28",
+   "v": "Houston",
+   "beach": 0.7,
+   "night": 1.1,
+   "nature": 0.9,
+   "adventure": 0.4,
+   "food": 1.1,
+   "fashion": 1.7,
+   "history": 1.3,
+   "arts": 5.7,
+   "sports": 4.4,
+   "chill": 0.4
+  },
+  "sydneynovascotiacanada": {
+   "checked": "2026-12-28",
+   "v": "Sydney (Nova Scotia)",
+   "beach": 0.0,
+   "night": 1.3,
+   "nature": 0.7,
+   "adventure": 0.0,
+   "food": 0.7,
+   "fashion": 0.0,
+   "history": 2.0,
+   "arts": 5.3,
+   "sports": 0.0,
+   "chill": 0.0
+  },
+  "denverunitedstates": {
+   "checked": "2026-12-28"
+  },
+  "cozumelmexico": {
+   "checked": "2026-12-28",
+   "v": "Cozumel",
+   "beach": 15.9,
+   "night": 5.8,
+   "nature": 0.7,
+   "adventure": 24.6,
+   "food": 1.8,
+   "fashion": 0.4,
+   "history": 1.1,
+   "arts": 2.2,
+   "sports": 0.4,
+   "chill": 1.3
+  },
+  "sandiegounitedstates": {
+   "checked": "2026-12-28"
+  },
+  "fortmcmurraycanada": {
+   "checked": "2026-12-28"
+  },
+  "riohatopanama": {
+   "checked": "2026-12-28"
+  }
+ }
 }
