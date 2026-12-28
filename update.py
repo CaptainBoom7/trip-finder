@@ -968,7 +968,7 @@ def guides():
     e = html.escape
     d, today = load(OUT), dt.date.today()
     cfg = load(ROOT / "config.json")
-    site, marker = cfg.get("site", {}), str(cfg.get("tp_marker", "") or "")
+    site = cfg.get("site", {}); marker = str(site.get("tp_marker") or cfg.get("tp_marker") or "")
     url = (site.get("url") or "https://electivetravels.com/").rstrip("/") + "/"
     photos = load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})
     block = [str(b) for b in cfg.get("photo_block", []) if str(b).strip()]
@@ -1049,7 +1049,8 @@ def guides():
             alt.append(r)
             if len(alt) == 5:
                 break
-        note = ("That is the lowest we have seen." if t["price"] <= lo else
+        badge = t.get("usual") and t["price"] <= t["usual"] * .85  # the page already says "% below usual"
+        note = ("That is the lowest we have seen." if t["price"] <= lo else "" if badge and t["price"] >= mid * .95 else
                 f"That is {round((1 - t['price'] / mid) * 100)}% below the typical fare we have seen." if t["price"] < mid * .95 else
                 "That is about the typical fare we have seen." if t["price"] <= mid * 1.05 else
                 "That is above the typical fare we have seen, so it may be worth waiting.")
@@ -1084,7 +1085,7 @@ def guides():
             likes, hk, intro = [NICE[x] for x in lk], hook(g), upbeat(g.get("intro"))
             fun = sorted(g.get("sights") or [], key=lambda z: {"do": 0, "drink": 1, "see": 2}.get(z[0], 3))
             rich = bool(intro and g.get("v")) and (len(fun) >= 3 or bool(pics))  # pages with little of their own are kept out of search until they have more
-            o, dst = pl.get("YYZ" if origin == "YTO" else origin), pl.get(code)
+            o, dst = pl.get(origin) or pl.get("YYZ" if origin == "YTO" else ""), pl.get(code)
             dist = km(o, dst) if o and dst and len(o) > 5 and len(dst) > 5 else 0
             hist = "" if sub else hist_html(logged.get(kk) or [], t)
             rich = rich or (len(daily(logged.get(kk) or [])) >= 7 and "<table" in hist)  # or a week of its own price history
