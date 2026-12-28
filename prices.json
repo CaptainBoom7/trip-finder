@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:21+00:00",
+ "updated": "2026-12-28T19:43+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
@@ -131,15 +131,15 @@
    "place": "Fort Lauderdale",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-28",
-   "ret": "2027-02-04",
+   "dep": "2027-03-04",
+   "ret": "2027-03-10",
    "price": 184,
    "usual": null,
    "stops": 0,
    "minutes": 195,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Miami",
@@ -430,6 +430,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Nashville",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "price": 355,
+   "usual": null,
+   "stops": 1,
+   "minutes": 289,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Cancún",
    "country": "Mexico",
    "region": "Mexico",
@@ -454,6 +468,20 @@
    "stops": 0,
    "minutes": 102,
    "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
+   "place": "Las Vegas",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 360,
+   "usual": null,
+   "stops": 1,
+   "minutes": 560,
+   "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -543,25 +571,11 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Nashville",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 368,
-   "usual": null,
-   "stops": 0,
-   "minutes": 138,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Chicago",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-10",
-   "ret": "2027-01-16",
+   "dep": "2027-01-11",
+   "ret": "2027-01-17",
    "price": 368,
    "usual": null,
    "stops": 0,
@@ -574,8 +588,8 @@
    "place": "New York",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-10",
-   "ret": "2027-01-16",
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
    "price": 368,
    "usual": null,
    "stops": 0,
@@ -715,13 +729,13 @@
    "place": "Portland",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-15",
-   "ret": "2027-01-21",
-   "price": 398,
+   "dep": "2027-05-27",
+   "ret": "2027-06-02",
+   "price": 391,
    "usual": null,
    "stops": 2,
-   "minutes": 704,
-   "airline": "Air Canada",
+   "minutes": 540,
+   "airline": "Air Canada and WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -791,20 +805,6 @@
    "usual": 518,
    "stops": 1,
    "minutes": 575,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Las Vegas",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-17",
-   "ret": "2027-01-24",
-   "price": 419,
-   "usual": null,
-   "stops": 1,
-   "minutes": 820,
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
@@ -1321,12 +1321,12 @@
    "place": "Honolulu",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-23",
-   "ret": "2027-01-30",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
    "price": 564,
    "usual": null,
    "stops": 2,
-   "minutes": 1004,
+   "minutes": 1108,
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-28"
@@ -1434,14 +1434,14 @@
    "country": "United States",
    "region": "United States",
    "dep": "2027-02-14",
-   "ret": "2027-02-20",
+   "ret": "2027-02-22",
    "price": 582,
    "usual": null,
    "stops": 0,
    "minutes": 233,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-26"
+   "checked": "2026-12-28"
   },
   {
    "place": "Sydney, Nova Scotia",
@@ -1490,8 +1490,8 @@
    "place": "San Diego",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-17",
-   "ret": "2027-01-26",
+   "dep": "2027-01-24",
+   "ret": "2027-02-02",
    "price": 591,
    "usual": null,
    "stops": 1,
@@ -1565,7 +1565,7 @@
    "price": 600,
    "usual": null,
    "stops": 1,
-   "minutes": 266,
+   "minutes": 292,
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-28"
@@ -2155,7 +2155,7 @@
    "price": 700,
    "usual": null,
    "stops": 2,
-   "minutes": 746,
+   "minutes": 766,
    "airline": "Delta",
    "src": "Google Flights",
    "checked": "2026-12-28"
@@ -2995,6 +2995,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Key West",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-16",
+   "ret": "2027-01-22",
+   "price": 803,
+   "usual": null,
+   "stops": 1,
+   "minutes": 391,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Chihuahua",
    "country": "Mexico",
    "region": "Mexico",
@@ -3049,20 +3063,6 @@
    "airline": "KLM",
    "src": "Google Flights",
    "checked": "2026-12-17"
-  },
-  {
-   "place": "Key West",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-11",
-   "ret": "2027-01-20",
-   "price": 824,
-   "usual": null,
-   "stops": 1,
-   "minutes": 362,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Budapest",
@@ -8433,6 +8433,14 @@
    "night": 20.88,
    "taxes": true,
    "checked": "2026-12-27"
+  },
+  "lasvegasunitedstates": {
+   "name": "Bposhtels Las Vegas",
+   "rating": 3.6,
+   "night": 46.5,
+   "source": null,
+   "taxes": true,
+   "checked": "2026-12-28"
   }
  },
  "packs": {
@@ -8537,6 +8545,30 @@
    "ret": "2027-02-12",
    "flight": 477,
    "stay": 2008.98
+  },
+  "nassaubahamas": {
+   "place": "Nassau",
+   "country": "Bahamas",
+   "checked": "2026-12-28",
+   "hotel": "Warwick Paradise Island - Bahamas",
+   "rating": 4.1,
+   "source": null,
+   "dep": "2027-04-29",
+   "ret": "2027-05-05",
+   "flight": 480,
+   "stay": 1453.5
+  },
+  "tulummexico": {
+   "place": "Tulum",
+   "country": "Mexico",
+   "checked": "2026-12-28",
+   "hotel": "Secrets Tulum Resort & Beach Club",
+   "rating": 4.3,
+   "source": null,
+   "dep": "2027-01-23",
+   "ret": "2027-01-28",
+   "flight": 481,
+   "stay": 1293.5
   }
  },
  "sellers": [],
@@ -10328,6 +10360,60 @@
     ]
    ]
   },
+  "nashvilleunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Nashville",
+   "beach": 0.0,
+   "night": 3.7,
+   "nature": 1.3,
+   "adventure": 0.2,
+   "food": 0.9,
+   "fashion": 2.2,
+   "history": 2.6,
+   "arts": 5.4,
+   "sports": 6.4,
+   "chill": 0.1,
+   "intro": "Nashville is the capital of the American state of Tennessee. With 716,000 residents in 2022, it is the state's largest city. Nashville is sometimes called the \"Country Music Capital of the World\" or more often \"Music City, USA\"; however, Nashville has done much to escape its country music image and become a regional center of culture and commerce. In fact, Dell, Nissan, and Amazon have all moved some operations to or near the city. The music is various; major rap artists and rock bands (Jelly Roll, Young Buck, Haystak, Kings of Leon, Paramore, and Ben Folds) claim Nashville as their hometown, and the city is also the epicenter of the contemporary Christian music industry.",
+   "sights": [
+    [
+     "see",
+     "AT&T Building"
+    ],
+    [
+     "see",
+     "John Seigenthaler Pedestrian Bridge"
+    ],
+    [
+     "see",
+     "Nashville's Second Avenue"
+    ],
+    [
+     "see",
+     "Country Music Hall of Fame and Museum"
+    ],
+    [
+     "do",
+     "Adventure Science Center"
+    ],
+    [
+     "do",
+     "Yazoo Brewery"
+    ],
+    [
+     "do",
+     "The Escape Game - Berry Hill"
+    ],
+    [
+     "drink",
+     "Ugly Mugs Coffee & Tea"
+    ],
+    [
+     "drink",
+     "Barista Parlor"
+    ]
+   ]
+  },
   "cancunmexico": {
    "checked": "2026-12-28",
    "n": 2,
@@ -10398,6 +10484,36 @@
    "chill": 0.1,
    "intro": "A city of history and tradition, Boston offers a proud legacy of culture, education, and numerous sporting championships. The \"shining city on a hill\"s independent spirit has been displayed to the world ever since colonists were angry over a British tax on their beloved tea and dumped shiploads of it into the harbor in protest. In the early 1600s, the peninsula in Massachusetts that would become known as Boston was controlled by Native Americans until John Smith (English soldier, explorer, colonial governor, Admiral of New England, and author) named the area New England to attract European settlers. Boston was founded in 1630 by John Winthrop, making it one of the oldest cities in the U.S.",
    "sights": []
+  },
+  "lasvegasunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Las Vegas",
+   "beach": 0.0,
+   "night": 4.2,
+   "nature": 4.6,
+   "adventure": 2.7,
+   "food": 0.1,
+   "fashion": 0.9,
+   "history": 0.8,
+   "arts": 2.8,
+   "sports": 3.7,
+   "chill": 0.2,
+   "intro": "In the midst of the southern Nevada desert, Las Vegas is the largest city in the state of Nevada. Nicknamed Sin City, Las Vegas and its surrounding communities are famed for their mega-casino resorts, often lavishly decorated with names and themes meant to evoke romance, mystery, and exotic destinations. Along the brightly-lit Strip through the center of the city, visitors will find all manner of amusements and entertainment: circuses, stage shows, thrill rides, erotica, exotic animals, fine dining restaurants, nightclubs, shopping, and elaborate fountain displays, to say nothing of the age-old allure of gambling and drinking.",
+   "sights": [
+    [
+     "do",
+     "Vegas Golden Knights (NHL)"
+    ],
+    [
+     "do",
+     "Las Vegas Raiders (NFL)"
+    ],
+    [
+     "do",
+     "Las Vegas Aces"
+    ]
+   ]
   },
   "timminscanada": {
    "checked": "2026-12-28",
@@ -10622,60 +10738,6 @@
     [
      "drink",
      "Live Oak Brewing"
-    ]
-   ]
-  },
-  "nashvilleunitedstates": {
-   "checked": "2026-12-28",
-   "n": 2,
-   "v": "Nashville",
-   "beach": 0.0,
-   "night": 3.7,
-   "nature": 1.3,
-   "adventure": 0.2,
-   "food": 0.9,
-   "fashion": 2.2,
-   "history": 2.6,
-   "arts": 5.4,
-   "sports": 6.4,
-   "chill": 0.1,
-   "intro": "Nashville is the capital of the American state of Tennessee. With 716,000 residents in 2022, it is the state's largest city. Nashville is sometimes called the \"Country Music Capital of the World\" or more often \"Music City, USA\"; however, Nashville has done much to escape its country music image and become a regional center of culture and commerce. In fact, Dell, Nissan, and Amazon have all moved some operations to or near the city. The music is various; major rap artists and rock bands (Jelly Roll, Young Buck, Haystak, Kings of Leon, Paramore, and Ben Folds) claim Nashville as their hometown, and the city is also the epicenter of the contemporary Christian music industry.",
-   "sights": [
-    [
-     "see",
-     "AT&T Building"
-    ],
-    [
-     "see",
-     "John Seigenthaler Pedestrian Bridge"
-    ],
-    [
-     "see",
-     "Nashville's Second Avenue"
-    ],
-    [
-     "see",
-     "Country Music Hall of Fame and Museum"
-    ],
-    [
-     "do",
-     "Adventure Science Center"
-    ],
-    [
-     "do",
-     "Yazoo Brewery"
-    ],
-    [
-     "do",
-     "The Escape Game - Berry Hill"
-    ],
-    [
-     "drink",
-     "Ugly Mugs Coffee & Tea"
-    ],
-    [
-     "drink",
-     "Barista Parlor"
     ]
    ]
   },
@@ -11340,36 +11402,6 @@
     [
      "drink",
      "Bar Smith's Rooftop Lounge"
-    ]
-   ]
-  },
-  "lasvegasunitedstates": {
-   "checked": "2026-12-28",
-   "n": 2,
-   "v": "Las Vegas",
-   "beach": 0.0,
-   "night": 4.2,
-   "nature": 4.6,
-   "adventure": 2.7,
-   "food": 0.1,
-   "fashion": 0.9,
-   "history": 0.8,
-   "arts": 2.8,
-   "sports": 3.7,
-   "chill": 0.2,
-   "intro": "In the midst of the southern Nevada desert, Las Vegas is the largest city in the state of Nevada. Nicknamed Sin City, Las Vegas and its surrounding communities are famed for their mega-casino resorts, often lavishly decorated with names and themes meant to evoke romance, mystery, and exotic destinations. Along the brightly-lit Strip through the center of the city, visitors will find all manner of amusements and entertainment: circuses, stage shows, thrill rides, erotica, exotic animals, fine dining restaurants, nightclubs, shopping, and elaborate fountain displays, to say nothing of the age-old allure of gambling and drinking.",
-   "sights": [
-    [
-     "do",
-     "Vegas Golden Knights (NHL)"
-    ],
-    [
-     "do",
-     "Las Vegas Raiders (NFL)"
-    ],
-    [
-     "do",
-     "Las Vegas Aces"
     ]
    ]
   },
