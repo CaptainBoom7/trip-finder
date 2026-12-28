@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:43+00:00",
+ "updated": "2026-12-28T22:49+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
@@ -19,7 +19,7 @@
  },
  "origin_used": {
   "week deals": 0,
-  "short deals": 0,
+  "short deals": 1,
   "Canada": 1,
   "Mexico": 0,
   "Central America": 1,
@@ -188,15 +188,16 @@
    "place": "Orlando",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-02-01",
-   "ret": "2027-02-05",
-   "price": 234,
-   "usual": 269,
+   "dep": "2027-03-27",
+   "ret": "2027-04-01",
+   "price": 227,
+   "usual": 282,
    "stops": 0,
    "minutes": 190,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "low60": 1
   },
   {
    "place": "Thunder Bay",
@@ -405,10 +406,10 @@
    "place": "Montego Bay",
    "country": "Jamaica",
    "region": "Caribbean",
-   "dep": "2027-02-18",
-   "ret": "2027-02-23",
+   "dep": "2027-01-25",
+   "ret": "2027-01-29",
    "price": 335,
-   "usual": 497,
+   "usual": 471,
    "stops": 0,
    "minutes": 260,
    "airline": "Flair Airlines",
@@ -528,20 +529,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Worcester",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-10",
-   "ret": "2027-01-17",
-   "price": 366,
-   "usual": 550,
-   "stops": 1,
-   "minutes": 344,
-   "airline": "Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Puerto Vallarta",
    "country": "Mexico",
    "region": "Mexico",
@@ -555,6 +542,20 @@
    "src": "Google Flights",
    "checked": "2026-12-26",
    "low60": 1
+  },
+  {
+   "place": "Worcester",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-11",
+   "ret": "2027-01-17",
+   "price": 366,
+   "usual": 550,
+   "stops": 1,
+   "minutes": 344,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Austin",
@@ -810,21 +811,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "London, Ontario",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-15",
-   "ret": "2027-01-21",
-   "price": 422,
-   "usual": null,
-   "stops": 0,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "Yellowknife",
    "country": "Canada",
    "region": "Canada",
@@ -952,7 +938,7 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "London",
+   "place": "London, Ontario",
    "country": "Canada",
    "region": "Canada",
    "dep": "2027-01-15",
@@ -1162,6 +1148,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Sydney, Nova Scotia",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-18",
+   "ret": "2027-01-25",
+   "price": 511,
+   "usual": null,
+   "stops": 1,
+   "minutes": 285,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Deer Lake",
    "country": "Canada",
    "region": "Canada",
@@ -1177,18 +1177,18 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Sydney",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-18",
-   "ret": "2027-01-25",
-   "price": 511,
+   "place": "San José",
+   "country": "Costa Rica",
+   "region": "Central America",
+   "dep": "2027-04-04",
+   "ret": "2027-04-12",
+   "price": 515,
    "usual": null,
-   "stops": 1,
-   "minutes": 285,
-   "airline": "Air Canada",
+   "stops": 0,
+   "minutes": 330,
+   "airline": "Porter Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-27"
   },
   {
    "place": "Santa Barbara",
@@ -1203,20 +1203,6 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "San José",
-   "country": "Costa Rica",
-   "region": "Central America",
-   "dep": "2027-04-04",
-   "ret": "2027-04-12",
-   "price": 515,
-   "usual": null,
-   "stops": 0,
-   "minutes": 330,
-   "airline": "Porter Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-27"
   },
   {
    "place": "Fort St. John",
@@ -1442,21 +1428,6 @@
    "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Sydney, Nova Scotia",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-16",
-   "ret": "2027-01-22",
-   "price": 585,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
   },
   {
    "place": "Denver",
@@ -1881,6 +1852,20 @@
    "checked": "2026-12-27"
   },
   {
+   "place": "Porto",
+   "country": "Portugal",
+   "region": "Europe",
+   "dep": "2027-01-13",
+   "ret": "2027-01-18",
+   "price": 660,
+   "usual": 945,
+   "stops": 1,
+   "minutes": 585,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
+  },
+  {
    "place": "Guayaquil",
    "country": "Ecuador",
    "region": "South America",
@@ -1907,20 +1892,6 @@
    "airline": "COPA",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Porto",
-   "country": "Portugal",
-   "region": "Europe",
-   "dep": "2027-04-18",
-   "ret": "2027-04-20",
-   "price": 662,
-   "usual": 857,
-   "stops": 1,
-   "minutes": 625,
-   "airline": "Tap Air Portugal",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
   },
   {
    "place": "Barcelona",
@@ -2113,7 +2084,7 @@
    "price": 695,
    "usual": null,
    "stops": 1,
-   "minutes": 351,
+   "minutes": 515,
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-28"
@@ -2231,6 +2202,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Dominica",
+   "country": "Dominica",
+   "region": "Caribbean",
+   "dep": "2027-01-01",
+   "ret": "2027-01-09",
+   "price": 720,
+   "usual": null,
+   "stops": 2,
+   "minutes": 516,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-27"
+  },
+  {
    "place": "Munich",
    "country": "Germany",
    "region": "Europe",
@@ -2257,20 +2242,6 @@
    "airline": "Condor",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Dominica",
-   "country": "Dominica",
-   "region": "Caribbean",
-   "dep": "2027-01-01",
-   "ret": "2027-01-09",
-   "price": 720,
-   "usual": null,
-   "stops": 2,
-   "minutes": 516,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-27"
   },
   {
    "place": "Copenhagen",
@@ -2316,20 +2287,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Whitehorse",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-03-06",
-   "ret": "2027-03-12",
-   "price": 723,
-   "usual": null,
-   "stops": 1,
-   "minutes": 440,
-   "airline": "Air North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Long Beach",
    "country": "United States",
    "region": "United States",
@@ -2342,6 +2299,20 @@
    "airline": "Delta",
    "src": "Google Flights",
    "checked": "2026-12-27"
+  },
+  {
+   "place": "Whitehorse",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-03-06",
+   "ret": "2027-03-12",
+   "price": 723,
+   "usual": null,
+   "stops": 1,
+   "minutes": 440,
+   "airline": "Air North and Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Monterrey",
@@ -2613,7 +2584,7 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Heroica Veracruz",
+   "place": "Veracruz",
    "country": "Mexico",
    "region": "Mexico",
    "dep": "2027-04-08",
@@ -2625,21 +2596,6 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Veracruz",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2027-04-15",
-   "ret": "2027-04-21",
-   "price": 755,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
   },
   {
    "place": "Tobago",
@@ -2656,7 +2612,7 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Santiago de Querétaro",
+   "place": "Querétaro",
    "country": "Mexico",
    "region": "Mexico",
    "dep": "2027-02-18",
@@ -2670,27 +2626,12 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Querétaro",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2027-02-04",
-   "ret": "2027-02-10",
-   "price": 758,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "Lyon",
    "country": "France",
    "region": "Europe",
    "dep": "2027-04-11",
    "ret": "2027-04-18",
-   "price": 758,
+   "price": 757,
    "usual": 1220,
    "stops": 1,
    "minutes": 740,
@@ -2897,7 +2838,7 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Terceira Island",
+   "place": "Terceira",
    "country": "Portugal",
    "region": "Europe",
    "dep": "2027-01-15",
@@ -3547,20 +3488,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Kauai",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-29",
-   "ret": "2027-02-04",
-   "price": 923,
-   "usual": null,
-   "stops": 2,
-   "minutes": 936,
-   "airline": "Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Heraklion",
    "country": "Greece",
    "region": "Europe",
@@ -3573,6 +3500,20 @@
    "airline": "KLM",
    "src": "Google Flights",
    "checked": "2026-12-20"
+  },
+  {
+   "place": "Kauai",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-29",
+   "ret": "2027-02-04",
+   "price": 923,
+   "usual": null,
+   "stops": 2,
+   "minutes": 936,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Acapulco",
@@ -4114,20 +4055,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Tijuana",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2027-04-15",
-   "ret": "2027-04-21",
-   "price": 1031,
-   "usual": null,
-   "stops": 1,
-   "minutes": 655,
-   "airline": "Aeromexico",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Campbell River",
    "country": "Canada",
    "region": "Canada",
@@ -4140,6 +4067,20 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-22"
+  },
+  {
+   "place": "Tijuana",
+   "country": "Mexico",
+   "region": "Mexico",
+   "dep": "2027-04-15",
+   "ret": "2027-04-21",
+   "price": 1031,
+   "usual": null,
+   "stops": 1,
+   "minutes": 655,
+   "airline": "Aeromexico",
+   "src": "Google Flights",
+   "checked": "2026-12-28"
   },
   {
    "place": "Cairo",
@@ -4296,34 +4237,6 @@
    "airline": "Aegean and Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Salzburg",
-   "country": "Austria",
-   "region": "Europe",
-   "dep": "2027-02-26",
-   "ret": "2027-03-04",
-   "price": 1057,
-   "usual": null,
-   "stops": 4,
-   "minutes": 929,
-   "airline": "Air Canada and Austrian",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "San Salvador Island",
-   "country": "Bahamas",
-   "region": "Caribbean",
-   "dep": "2027-01-07",
-   "ret": "2027-01-13",
-   "price": 1060,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1780,
-   "airline": "United and Bahamasair",
-   "src": "Google Flights",
-   "checked": "2026-12-27"
   },
   {
    "place": "Recife",
@@ -4597,7 +4510,7 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Federal Territory of Kuala Lumpur",
+   "place": "Kuala Lumpur",
    "country": "Malaysia",
    "region": "Asia",
    "dep": "2027-02-26",
@@ -4609,21 +4522,6 @@
    "airline": "Saudia",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "Asia",
-   "dep": "2027-02-26",
-   "ret": "2027-03-06",
-   "price": 1161,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
   },
   {
    "place": "Asunción",
@@ -4680,20 +4578,6 @@
    "stops": 2,
    "minutes": 2225,
    "airline": null,
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Dawson City",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-03-06",
-   "ret": "2027-03-12",
-   "price": 1186,
-   "usual": null,
-   "stops": 4,
-   "minutes": 1450,
-   "airline": "Air North",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -4797,20 +4681,6 @@
    "url": "https://kiwi.com/u/fk5f9rynny",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Curitiba",
-   "country": "Brazil",
-   "region": "South America",
-   "dep": "2027-03-04",
-   "ret": "2027-03-10",
-   "price": 1223,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1705,
-   "airline": "Air Canada, Azul, and Gol",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "İzmir",
@@ -4981,7 +4851,7 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Tel Aviv-Yafo",
+   "place": "Tel Aviv",
    "country": "Israel",
    "region": "Middle East",
    "dep": "2027-01-04",
@@ -5009,7 +4879,7 @@
    "checked": "2026-12-23"
   },
   {
-   "place": "Porto Santo Island",
+   "place": "Porto Santo",
    "country": "Portugal",
    "region": "Europe",
    "dep": "2027-02-26",
@@ -5092,35 +4962,6 @@
    "airline": "Avianca and Gol",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Punta Arenas",
-   "country": "Chile",
-   "region": "South America",
-   "dep": "2027-06-03",
-   "ret": "2027-06-09",
-   "price": 1325,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1554,
-   "airline": "Air Canada and LATAM",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Tel Aviv",
-   "country": "Israel",
-   "region": "Middle East",
-   "dep": "2027-03-30",
-   "ret": "2027-04-06",
-   "price": 1327,
-   "usual": null,
-   "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
   },
   {
    "place": "Cuiabá",
@@ -5460,20 +5301,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Mykonos",
-   "country": "Greece",
-   "region": "Europe",
-   "dep": "2027-05-09",
-   "ret": "2027-05-16",
-   "price": 1416,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1365,
-   "airline": "Air Canada, SWISS, Austrian, and Edelweiss Air",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Kigali",
    "country": "Rwanda",
    "region": "Africa",
@@ -5657,7 +5484,7 @@
    "checked": "2026-12-26"
   },
   {
-   "place": "Taipei City",
+   "place": "Taipei",
    "country": "Taiwan",
    "region": "Asia",
    "dep": "2027-01-21",
@@ -5683,21 +5510,6 @@
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Taipei",
-   "country": "Taiwan",
-   "region": "Asia",
-   "dep": "2027-01-20",
-   "ret": "2027-01-27",
-   "price": 1457,
-   "usual": null,
-   "stops": 1,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
   },
   {
    "place": "Dar es Salaam",
@@ -5797,34 +5609,6 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Juneau",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-12",
-   "ret": "2027-02-18",
-   "price": 1477,
-   "usual": null,
-   "stops": 2,
-   "minutes": 584,
-   "airline": "American and Alaska",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
-   "place": "Surabaya",
-   "country": "Indonesia",
-   "region": "Asia",
-   "dep": "2027-02-08",
-   "ret": "2027-02-15",
-   "price": 1501,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2375,
-   "airline": "Air Canada, Singapore Airlines, and United",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Djibouti",
@@ -5998,20 +5782,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Harbin",
-   "country": "China",
-   "region": "Asia",
-   "dep": "2027-02-28",
-   "ret": "2027-03-08",
-   "price": 1552,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2190,
-   "airline": "Air Canada and Air China",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Chiang Mai",
    "country": "Thailand",
    "region": "Asia",
@@ -6071,7 +5841,7 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Mount Kilimanjaro",
+   "place": "Kilimanjaro",
    "country": "Tanzania",
    "region": "Africa",
    "dep": "2027-02-22",
@@ -6083,21 +5853,6 @@
    "airline": "Air Canada and Kenya Airways",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Brunswick",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-01",
-   "ret": "2027-02-10",
-   "price": 1559,
-   "usual": null,
-   "stops": 1,
-   "minutes": 334,
-   "airline": "WestJet",
-   "url": "https://kiwi.com/u/48db5y44tf",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
   },
   {
    "place": "Sydney",
@@ -6114,21 +5869,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Kilimanjaro",
-   "country": "Tanzania",
-   "region": "Africa",
-   "dep": "2027-02-22",
-   "ret": "2027-02-28",
-   "price": 1562,
-   "usual": null,
-   "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "Mombasa",
    "country": "Kenya",
    "region": "Africa",
@@ -6139,20 +5879,6 @@
    "stops": 2,
    "minutes": 2075,
    "airline": "Air Canada, Jambojet Limited, and Kenya Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Nome",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-11",
-   "ret": "2027-02-17",
-   "price": 1572,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1674,
-   "airline": "Alaska",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -6386,20 +6112,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Old Crow",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-03-06",
-   "ret": "2027-03-12",
-   "price": 1654,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1125,
-   "airline": "Air North",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Melbourne",
    "country": "Australia",
    "region": "Oceania",
@@ -6408,7 +6120,7 @@
    "price": 1663,
    "usual": 2472,
    "stops": 2,
-   "minutes": 1670,
+   "minutes": 1935,
    "airline": "Delta",
    "src": "Google Flights",
    "checked": "2026-12-28"
@@ -6442,7 +6154,7 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Mauritius Island",
+   "place": "Mauritius",
    "country": "Mauritius",
    "region": "Africa",
    "dep": "2027-03-05",
@@ -6482,20 +6194,6 @@
    "airline": "Alaska, Fiji Airways, and WestJet",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Aqaba",
-   "country": "Jordan",
-   "region": "Middle East",
-   "dep": "2027-02-11",
-   "ret": "2027-02-18",
-   "price": 1725,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2015,
-   "airline": "Porter Airlines, Qatar Airways, and Royal Jordanian",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Phuket",
@@ -6541,20 +6239,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Inuvik",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-30",
-   "ret": "2027-02-08",
-   "price": 1743,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1255,
-   "airline": "Air North, Canadian North, and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Kolkata",
    "country": "India",
    "region": "Asia",
@@ -6565,35 +6249,6 @@
    "stops": 2,
    "minutes": 1805,
    "airline": "IndiGo and Turkish Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Mauritius",
-   "country": "Mauritius",
-   "region": "Africa",
-   "dep": "2027-05-29",
-   "ret": "2027-06-06",
-   "price": 1750,
-   "usual": null,
-   "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Krong Siem Reap",
-   "country": "Cambodia",
-   "region": "Asia",
-   "dep": "2027-02-25",
-   "ret": "2027-03-03",
-   "price": 1770,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2150,
-   "airline": "Air Canada, Bangkok Airways, Singapore Airlines, and United",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -6721,20 +6376,6 @@
    "stops": 2,
    "minutes": 1377,
    "airline": "Air France and Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Iqaluit",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-03-04",
-   "ret": "2027-03-11",
-   "price": 1807,
-   "usual": null,
-   "stops": 1,
-   "minutes": 420,
-   "airline": "Canadian North and Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -6916,49 +6557,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Arusha",
-   "country": "Tanzania",
-   "region": "Africa",
-   "dep": "2027-03-25",
-   "ret": "2027-04-02",
-   "price": 1916,
-   "usual": null,
-   "stops": 4,
-   "minutes": 2240,
-   "airline": "PrecisionAir, Qatar Airways, and Air Tanzania",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Lilongwe",
-   "country": "Malawi",
-   "region": "Africa",
-   "dep": "2027-03-07",
-   "ret": "2027-03-14",
-   "price": 1927,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1880,
-   "airline": "Airlink, Air France, KLM, and Kenya Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Siem Reap",
-   "country": "Cambodia",
-   "region": "Asia",
-   "dep": "2027-03-18",
-   "ret": "2027-03-24",
-   "price": 1928,
-   "usual": null,
-   "stops": 2,
-   "minutes": null,
-   "airline": null,
-   "url": null,
-   "src": "Google Flights",
-   "checked": "2026-12-16"
-  },
-  {
    "place": "Burgas",
    "country": "Bulgaria",
    "region": "Europe",
@@ -6972,20 +6570,6 @@
    "url": "https://kiwi.com/u/k939kmv8z8",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Kuujjuaq",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-30",
-   "ret": "2027-02-06",
-   "price": 1933,
-   "usual": null,
-   "stops": 1,
-   "minutes": 270,
-   "airline": "Canadian North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Malatya",
@@ -7031,20 +6615,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Cambridge Bay",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 1953,
-   "usual": null,
-   "stops": 4,
-   "minutes": 1230,
-   "airline": "Canadian North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Colombo",
    "country": "Sri Lanka",
    "region": "Asia",
@@ -7058,20 +6628,6 @@
    "url": "https://kiwi.com/u/p8p27yuj3y",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Gold Coast",
-   "country": "Australia",
-   "region": "Oceania",
-   "dep": "2027-02-27",
-   "ret": "2027-03-08",
-   "price": 1957,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1685,
-   "airline": "Fiji Airways and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Kayseri",
@@ -7089,44 +6645,16 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Kugluktuk",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 1970,
+   "place": "Gold Coast",
+   "country": "Australia",
+   "region": "Oceania",
+   "dep": "2027-02-27",
+   "ret": "2027-03-08",
+   "price": 1957,
    "usual": null,
-   "stops": 4,
-   "minutes": 1555,
-   "airline": "Canadian North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Brazzaville",
-   "country": "Congo - Brazzaville",
-   "region": "Africa",
-   "dep": "2027-02-11",
-   "ret": "2027-02-17",
-   "price": 1976,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1130,
-   "airline": "Ethiopian",
-   "src": "Google Flights",
-   "checked": "2026-12-21"
-  },
-  {
-   "place": "El Calafate",
-   "country": "Argentina",
-   "region": "South America",
-   "dep": "2027-04-04",
-   "ret": "2027-04-10",
-   "price": 1979,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1595,
-   "airline": "Air Canada, Aerolineas Argentinas, and United",
+   "stops": 2,
+   "minutes": 1685,
+   "airline": "Fiji Airways and WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -7246,20 +6774,6 @@
    "low60": 1
   },
   {
-   "place": "Cap-Haitien",
-   "country": "Haiti",
-   "region": "Caribbean",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 2113,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1105,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Cairns",
    "country": "Australia",
    "region": "Oceania",
@@ -7373,20 +6887,6 @@
    "checked": "2026-12-25"
   },
   {
-   "place": "Hobart",
-   "country": "Australia",
-   "region": "Oceania",
-   "dep": "2027-03-08",
-   "ret": "2027-03-15",
-   "price": 2201,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2120,
-   "airline": "Porter Airlines, Qatar Airways, and Virgin Australia",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Astana",
    "country": "Kazakhstan",
    "region": "Asia",
@@ -7414,49 +6914,6 @@
    "airline": "Air Canada, Alaska, and China Airlines",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Constanța",
-   "country": "Romania",
-   "region": "Europe",
-   "dep": "2026-12-30",
-   "ret": "2027-01-06",
-   "price": 2218,
-   "usual": null,
-   "stops": 2,
-   "minutes": 2020,
-   "airline": "Air Canada + Turkish Airlines",
-   "url": "https://kiwi.com/u/gb82dx6trc",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Rankin Inlet",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 2303,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1620,
-   "airline": "Canadian North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Ciudad Juárez",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 2306,
-   "usual": null,
-   "stops": 2,
-   "minutes": 714,
-   "airline": "Aeromexico and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Perth",
@@ -7525,20 +6982,6 @@
    "stops": 2,
    "minutes": 1780,
    "airline": "Air Canada and Virgin Australia",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
-   "place": "Sitka",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 2394,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1253,
-   "airline": "Alaska",
    "src": "Google Flights",
    "checked": "2026-12-26"
   },
@@ -7617,20 +7060,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Mo'orea",
-   "country": "French Polynesia",
-   "region": "Oceania",
-   "dep": "2027-02-28",
-   "ret": "2027-03-09",
-   "price": 2463,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2730,
-   "airline": "Air Canada, United, and Air Tahiti",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
    "place": "Rarotonga",
    "country": "Cook Islands",
    "region": "Oceania",
@@ -7641,34 +7070,6 @@
    "stops": 2,
    "minutes": 1960,
    "airline": "Air Canada and Air New Zealand",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Rotuma",
-   "country": "Fiji",
-   "region": "Oceania",
-   "dep": "2027-01-18",
-   "ret": "2027-01-27",
-   "price": 2579,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1510,
-   "airline": "Air Canada, Fiji Airways, and WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Reynosa",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 2586,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1625,
-   "airline": "Aeromexico and WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -7702,20 +7103,6 @@
    "checked": "2026-12-26"
   },
   {
-   "place": "Varanasi",
-   "country": "India",
-   "region": "Asia",
-   "dep": "2027-02-01",
-   "ret": "2027-02-08",
-   "price": 2615,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2435,
-   "airline": "Air Canada, Air India, Porter Airlines, Qatar Airways, and United",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Kiritimati",
    "country": "Kiribati",
    "region": "Oceania",
@@ -7728,20 +7115,6 @@
    "airline": "Air Canada and Fiji Airways",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Nosy Be",
-   "country": "Madagascar",
-   "region": "Africa",
-   "dep": "2027-01-28",
-   "ret": "2027-02-04",
-   "price": 2666,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2190,
-   "airline": "Air Canada, Ethiopian, Lufthansa, and Austrian",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Bangui",
@@ -7787,20 +7160,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Bora Bora",
-   "country": "French Polynesia",
-   "region": "Oceania",
-   "dep": "2026-12-31",
-   "ret": "2027-01-09",
-   "price": 2778,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2010,
-   "airline": "Air Canada, United, and Air Tahiti",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
    "place": "Samarkand",
    "country": "Uzbekistan",
    "region": "Asia",
@@ -7831,20 +7190,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Rodrigues",
-   "country": "Mauritius",
-   "region": "Africa",
-   "dep": "2027-02-07",
-   "ret": "2027-02-13",
-   "price": 2815,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1725,
-   "airline": "Air Canada, Emirates, and Air Mauritius",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
    "place": "Suva",
    "country": "Fiji",
    "region": "Oceania",
@@ -7871,36 +7216,6 @@
    "minutes": 785,
    "airline": "Turkish Airlines",
    "url": "https://kiwi.com/u/xmdgg7pcb9",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Tartu",
-   "country": "Estonia",
-   "region": "Europe",
-   "dep": "2027-06-06",
-   "ret": "2027-06-17",
-   "price": 2985,
-   "usual": null,
-   "stops": 2,
-   "minutes": 2025,
-   "airline": "Turkish Airlines",
-   "url": "https://kiwi.com/u/dm3wp2fsm4",
-   "src": "Kiwi.com",
-   "checked": "2026-12-16"
-  },
-  {
-   "place": "Columbus, Georgia",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2026-12-31",
-   "ret": "2027-01-10",
-   "price": 3043,
-   "usual": null,
-   "stops": 1,
-   "minutes": 433,
-   "airline": "WestJet",
-   "url": "https://kiwi.com/u/p3q2br288z",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
   },
@@ -7934,20 +7249,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Clyde River",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-23",
-   "ret": "2027-01-29",
-   "price": 3337,
-   "usual": null,
-   "stops": 3,
-   "minutes": 575,
-   "airline": "Canadian North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-17"
-  },
-  {
    "place": "Nukus",
    "country": "Uzbekistan",
    "region": "Asia",
@@ -7978,20 +7279,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Pond Inlet",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-02-22",
-   "ret": "2027-03-01",
-   "price": 3780,
-   "usual": null,
-   "stops": 2,
-   "minutes": 985,
-   "airline": "Canadian North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Atyrau",
    "country": "Kazakhstan",
    "region": "Asia",
@@ -8007,48 +7294,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Pohnpei",
-   "country": "Micronesia",
-   "region": "Oceania",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 4052,
-   "usual": null,
-   "stops": 4,
-   "minutes": 2147,
-   "airline": "Air Canada and United",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
-   "place": "Chuuk",
-   "country": "Micronesia",
-   "region": "Oceania",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 4059,
-   "usual": null,
-   "stops": 5,
-   "minutes": 2007,
-   "airline": "United",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
-   "place": "Alice Springs",
-   "country": "Australia",
-   "region": "Oceania",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 4213,
-   "usual": null,
-   "stops": 3,
-   "minutes": 2115,
-   "airline": "Air Canada and Qantas",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
    "place": "Niue",
    "country": "Niue",
    "region": "Oceania",
@@ -8061,62 +7306,6 @@
    "airline": "Air Canada and Air New Zealand",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Resolute",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-02-22",
-   "ret": "2027-03-01",
-   "price": 4566,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1165,
-   "airline": "Canadian North and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Norfolk Island",
-   "country": "Norfolk Island",
-   "region": "Oceania",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 5016,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1960,
-   "airline": "Air Canada and Qantas",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
-   "place": "Tamanrasset",
-   "country": "Algeria",
-   "region": "Africa",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 8559,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1505,
-   "airline": "Air Canada and Air Algerie",
-   "src": "Google Flights",
-   "checked": "2026-12-25"
-  },
-  {
-   "place": "Irkutsk",
-   "country": "Russia",
-   "region": "Asia",
-   "dep": "2026-12-31",
-   "ret": "2027-01-06",
-   "price": 13579,
-   "usual": null,
-   "stops": 3,
-   "minutes": 1876,
-   "airline": "Air China, Lufthansa, and United",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   }
  ],
  "stays": {
@@ -8140,14 +7329,6 @@
    "night": 24.5,
    "taxes": true,
    "checked": "2026-12-26"
-  },
-  "londoncanada": {
-   "name": "Knights Inn London",
-   "rating": 3.5,
-   "night": 69.0,
-   "source": null,
-   "taxes": true,
-   "checked": "2026-12-28"
   },
   "kingstoncanada": {
    "name": "Riviera Inn and Suites 1000 Islands",
@@ -8441,6 +7622,22 @@
    "source": null,
    "taxes": true,
    "checked": "2026-12-28"
+  },
+  "londonontariocanada": {
+   "name": "Knights Inn London",
+   "rating": 3.5,
+   "night": 69.0,
+   "source": null,
+   "taxes": true,
+   "checked": "2026-12-28"
+  },
+  "londoncanada": {
+   "name": "Knights Inn London",
+   "rating": 3.5,
+   "night": 70.0,
+   "source": null,
+   "taxes": true,
+   "checked": "2026-12-28"
   }
  },
  "packs": {
@@ -8569,6 +7766,23 @@
    "ret": "2027-01-28",
    "flight": 481,
    "stay": 1293.5
+  },
+  "sanjosedelcabomexico": {
+   "place": "San José del Cabo",
+   "country": "Mexico",
+   "checked": "2026-12-28",
+   "hotel": "Royal Decameron",
+   "rating": 4.3,
+   "source": null,
+   "dep": "2027-03-29",
+   "ret": "2027-04-07",
+   "flight": 485,
+   "stay": 1087.02
+  },
+  "kingstonjamaica": {
+   "place": "Kingston",
+   "country": "Jamaica",
+   "checked": "2026-12-28"
   }
  },
  "sellers": [],
@@ -9366,7 +8580,9 @@
    ]
   }
  },
- "notes": [],
+ "notes": [
+  "left out 47 fares that are not cheap (3+ stops or far above their region): Columbus, Georgia, Tartu, Constanța, Siem Reap, Brunswick, Clyde River, Brazzaville, Tamanrasset, Resolute, Rodrigues, Lilongwe, Norfolk Island"
+ ],
  "fx": {
   "base": "CAD",
   "date": "2026-12-28",
@@ -10645,10 +9861,6 @@
     ]
    ]
   },
-  "worcesterunitedstates": {
-   "checked": "2026-12-28",
-   "n": 2
-  },
   "puertovallartamexico": {
    "checked": "2026-12-28",
    "n": 2,
@@ -10702,6 +9914,10 @@
      "Roxy Rock House"
     ]
    ]
+  },
+  "worcesterunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2
   },
   "austinunitedstates": {
    "checked": "2026-12-28",
@@ -11405,60 +10621,6 @@
     ]
    ]
   },
-  "londonontariocanada": {
-   "checked": "2026-12-28",
-   "n": 2,
-   "v": "London (Ontario)",
-   "beach": 0.2,
-   "night": 2.9,
-   "nature": 1.6,
-   "adventure": 0.9,
-   "food": 2.2,
-   "fashion": 1.3,
-   "history": 2.0,
-   "arts": 10.3,
-   "sports": 1.1,
-   "chill": 0.0,
-   "intro": "London is a medium-sized city in Southwestern Ontario with a population of 378,000. It is west of Toronto, between Lake Huron and Lake Erie at the fork of the Thames River, which was named after the River Thames in London, England.",
-   "sights": [
-    [
-     "see",
-     "Museum London"
-    ],
-    [
-     "see",
-     "Eldon House"
-    ],
-    [
-     "see",
-     "Banting House National Historic Site"
-    ],
-    [
-     "see",
-     "Blackfriars Street Bridge"
-    ],
-    [
-     "do",
-     "Fanshawe Pioneer Village"
-    ],
-    [
-     "do",
-     "Storybook Gardens"
-    ],
-    [
-     "do",
-     "Labatt Brewery Tours"
-    ],
-    [
-     "drink",
-     "Barney's"
-    ],
-    [
-     "drink",
-     "The Ceeps"
-    ]
-   ]
-  },
   "yellowknifecanada": {
    "checked": "2026-12-28",
    "n": 2,
@@ -11897,7 +11059,7 @@
     ]
    ]
   },
-  "londoncanada": {
+  "londonontariocanada": {
    "checked": "2026-12-28",
    "n": 2,
    "v": "London (Ontario)",
@@ -12538,41 +11700,7 @@
     ]
    ]
   },
-  "deerlakecanada": {
-   "checked": "2026-12-28",
-   "n": 2,
-   "v": "Deer Lake (Newfoundland and Labrador)",
-   "beach": 4.8,
-   "night": 1.9,
-   "nature": 26.0,
-   "adventure": 1.0,
-   "food": 0.0,
-   "fashion": 1.0,
-   "history": 1.9,
-   "arts": 9.6,
-   "sports": 0.0,
-   "chill": 0.0,
-   "intro": "Deer Lake is a town of 5,200 people (2016) in Western Newfoundland. It is the gateway to the Great Northern Peninsula and the closest major town to Gros Morne National Park.",
-   "sights": [
-    [
-     "see",
-     "St. Paul's United Church"
-    ],
-    [
-     "see",
-     "Roy Whalen Museum and Valley Crafts"
-    ],
-    [
-     "do",
-     "Sir Richards Squires Memorial Provincial Park"
-    ],
-    [
-     "do",
-     "Deer Lake Beach"
-    ]
-   ]
-  },
-  "sydneycanada": {
+  "sydneynovascotiacanada": {
    "checked": "2026-12-28",
    "n": 2,
    "v": "Sydney (Nova Scotia)",
@@ -12614,57 +11742,37 @@
     ]
    ]
   },
-  "santabarbaraunitedstates": {
+  "deerlakecanada": {
    "checked": "2026-12-28",
    "n": 2,
-   "v": "Santa Barbara",
-   "beach": 8.2,
-   "night": 3.0,
-   "nature": 1.7,
-   "adventure": 1.8,
-   "food": 2.2,
-   "fashion": 1.7,
-   "history": 3.2,
-   "arts": 6.6,
-   "sports": 0.9,
-   "chill": 0.6,
-   "intro": "Santa Barbara is a city and metropolitan area less than 100 miles (160 km) from Los Angeles but vastly different in pace from its huge neighbor to the south. With a temperate climate and lush natural environs, the \"Riviera of the West\" is a pleasant day or weekend trip from L.A. Its wide beaches, highly rated wineries, and a large variety of shopping and dining choices enable the town of just 90,000 residents to enjoy the sort of cultural and social amenities which are usually found only in much larger cities.",
+   "v": "Deer Lake (Newfoundland and Labrador)",
+   "beach": 4.8,
+   "night": 1.9,
+   "nature": 26.0,
+   "adventure": 1.0,
+   "food": 0.0,
+   "fashion": 1.0,
+   "history": 1.9,
+   "arts": 9.6,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Deer Lake is a town of 5,200 people (2016) in Western Newfoundland. It is the gateway to the Great Northern Peninsula and the closest major town to Gros Morne National Park.",
    "sights": [
     [
      "see",
-     "Santa Barbara County Courthouse"
+     "St. Paul's United Church"
     ],
     [
      "see",
-     "Santa Barbara Mission"
-    ],
-    [
-     "see",
-     "Santa Barbara Museum of Natural History"
-    ],
-    [
-     "see",
-     "Santa Barbara Museum of Art"
+     "Roy Whalen Museum and Valley Crafts"
     ],
     [
      "do",
-     "MOXI, The Wolf Museum of Exploration + Innovation"
+     "Sir Richards Squires Memorial Provincial Park"
     ],
     [
      "do",
-     "Golf"
-    ],
-    [
-     "do",
-     "Hiking"
-    ],
-    [
-     "drink",
-     "Dargan's Irish Pub & Restaurant"
-    ],
-    [
-     "drink",
-     "Elsie's"
+     "Deer Lake Beach"
     ]
    ]
   },
@@ -12719,6 +11827,60 @@
     [
      "drink",
      "Bar Poás"
+    ]
+   ]
+  },
+  "santabarbaraunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Santa Barbara",
+   "beach": 8.2,
+   "night": 3.0,
+   "nature": 1.7,
+   "adventure": 1.8,
+   "food": 2.2,
+   "fashion": 1.7,
+   "history": 3.2,
+   "arts": 6.6,
+   "sports": 0.9,
+   "chill": 0.6,
+   "intro": "Santa Barbara is a city and metropolitan area less than 100 miles (160 km) from Los Angeles but vastly different in pace from its huge neighbor to the south. With a temperate climate and lush natural environs, the \"Riviera of the West\" is a pleasant day or weekend trip from L.A. Its wide beaches, highly rated wineries, and a large variety of shopping and dining choices enable the town of just 90,000 residents to enjoy the sort of cultural and social amenities which are usually found only in much larger cities.",
+   "sights": [
+    [
+     "see",
+     "Santa Barbara County Courthouse"
+    ],
+    [
+     "see",
+     "Santa Barbara Mission"
+    ],
+    [
+     "see",
+     "Santa Barbara Museum of Natural History"
+    ],
+    [
+     "see",
+     "Santa Barbara Museum of Art"
+    ],
+    [
+     "do",
+     "MOXI, The Wolf Museum of Exploration + Innovation"
+    ],
+    [
+     "do",
+     "Golf"
+    ],
+    [
+     "do",
+     "Hiking"
+    ],
+    [
+     "drink",
+     "Dargan's Irish Pub & Restaurant"
+    ],
+    [
+     "drink",
+     "Elsie's"
     ]
    ]
   },
@@ -13411,48 +12573,6 @@
     ]
    ]
   },
-  "sydneynovascotiacanada": {
-   "checked": "2026-12-28",
-   "n": 2,
-   "v": "Sydney (Nova Scotia)",
-   "beach": 0.0,
-   "night": 1.3,
-   "nature": 0.7,
-   "adventure": 0.0,
-   "food": 0.7,
-   "fashion": 0.0,
-   "history": 2.0,
-   "arts": 5.3,
-   "sports": 0.0,
-   "chill": 0.0,
-   "intro": "Sydney is a city of 30,960 people (2021). It is the main port on Cape Breton Island, in Nova Scotia.",
-   "sights": [
-    [
-     "see",
-     "World's Largest Fiddle"
-    ],
-    [
-     "see",
-     "Wentworth Park"
-    ],
-    [
-     "see",
-     "Merchant Marine Memorial Statue"
-    ],
-    [
-     "see",
-     "Old Sydney Society"
-    ],
-    [
-     "do",
-     "Casino Nova Scotia - Sydney's Neighbourhood Casino"
-    ],
-    [
-     "drink",
-     "Breton Brewing Co."
-    ]
-   ]
-  },
   "denverunitedstates": {
    "checked": "2026-12-28",
    "n": 2,
@@ -13610,6 +12730,3219 @@
     [
      "drink",
      "East Village Pub & Eatery"
+    ]
+   ]
+  },
+  "riohatopanama": {
+   "checked": "2026-12-28",
+   "n": 2
+  },
+  "saintcroixusvirginislands": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Saint Croix",
+   "beach": 6.6,
+   "night": 4.7,
+   "nature": 8.5,
+   "adventure": 1.9,
+   "food": 0.9,
+   "fashion": 0.0,
+   "history": 5.7,
+   "arts": 2.8,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Saint Croix is the largest island of the U.S. Virgin Islands (82 square miles), a territory of the United States of America. This island of rolling hills, rainforest, and picturesque towns is the home of approximately 60,000 people.",
+   "sights": []
+  },
+  "stlouisunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "St. Louis",
+   "beach": 0.1,
+   "night": 3.9,
+   "nature": 3.0,
+   "adventure": 0.6,
+   "food": 2.5,
+   "fashion": 3.5,
+   "history": 5.2,
+   "arts": 9.1,
+   "sports": 2.8,
+   "chill": 0.2,
+   "intro": "The Gateway City of St.&nbsp;Louis is the epitome of the modern Midwestern metropolis. Missouri's second-largest city is vibrant but laid-back, populous but navigable, historic but still relevant. The city's planners have created an aesthetically beautiful city, with plenty of green space amidst buildings both old and new, framed by the majestic Mississippi and Missouri rivers. And capping it all is the world's tallest man-made monument, the beautiful and iconic Gateway Arch.",
+   "sights": [
+    [
+     "see",
+     "Anheuser-Busch Brewery"
+    ],
+    [
+     "see",
+     "Cathedral Basilica of St. Louis"
+    ],
+    [
+     "see",
+     "Citygarden"
+    ],
+    [
+     "see",
+     "City Museum"
+    ],
+    [
+     "do",
+     "America's Convention Center"
+    ],
+    [
+     "do",
+     "World Chess Hall of Fame"
+    ],
+    [
+     "do",
+     "The Central West End"
+    ],
+    [
+     "drink",
+     "Blueberry Hill"
+    ],
+    [
+     "drink",
+     "Halo Bar"
+    ]
+   ]
+  },
+  "atlantaunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Atlanta",
+   "beach": 0.6,
+   "night": 3.2,
+   "nature": 0.7,
+   "adventure": 0.5,
+   "food": 1.1,
+   "fashion": 2.0,
+   "history": 3.5,
+   "arts": 7.2,
+   "sports": 5.9,
+   "chill": 0.1,
+   "intro": "Atlanta is the vanguard of the New South, with the charm and elegance of the Old. It's a city that balances southern traditions with sleek modernism, and southern hospitality with three skylines and the world’s busiest airport. It's a city that has been burnt to the ground and built back up; seen the horrors of war; felt the pain of droughts and floods; and given birth to Martin Luther King, Jr., the greatest figure of the civil rights movement. Atlanta is the capital of the state of Georgia.",
+   "sights": [
+    [
+     "do",
+     "Founders Green"
+    ],
+    [
+     "do",
+     "Atlanta Braves"
+    ],
+    [
+     "do",
+     "Atlanta Falcons"
+    ]
+   ]
+  },
+  "limaperu": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Lima",
+   "beach": 0.7,
+   "night": 1.2,
+   "nature": 0.3,
+   "adventure": 0.1,
+   "food": 1.2,
+   "fashion": 0.9,
+   "history": 2.9,
+   "arts": 1.2,
+   "sports": 0.9,
+   "chill": 0.1,
+   "intro": "Lima is the capital of Peru and its largest city. Founded in 1535 by the Spanish conquistador Francisco Pizarro, the modern city is a curious mix of the modern mega city with some 'islands of modernity', large but orderly slum areas and colonial architecture in downtown. Lima was the seat of Spanish rule for 300 years, and as such it has wonderful churches, cloisters and monasteries. Lima is the best place to try Peruvian cuisine, which has a huge variety of ingredients from the coast, mountain and Amazon regions. The cold sea current that passes Peru's long coast makes the sea very rich in fish and seafood.",
+   "sights": [
+    [
+     "do",
+     "Bike Tours of Lima"
+    ],
+    [
+     "do",
+     "The Lima Gourmet Company"
+    ],
+    [
+     "do",
+     "Exquisito Perú"
+    ]
+   ]
+  },
+  "bogotacolombia": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Bogotá",
+   "beach": 0.1,
+   "night": 2.1,
+   "nature": 0.9,
+   "adventure": 0.5,
+   "food": 0.5,
+   "fashion": 3.1,
+   "history": 5.4,
+   "arts": 5.9,
+   "sports": 1.4,
+   "chill": 0.4,
+   "intro": "Bogotá, officially Bogotá D.C, is the capital of Colombia. One of the world's mega-cities, Bogotá is a global center for finance, politics, culture, shopping, media, and entertainment. The city is a vibrant metropolis with thousands of things to do, see, and discover, including world-class museums and restaurants, glittering skyscrapers and vast financial centers, 500-year-old mansions, palaces, and historic churches. There are over 75 performing arts venues spread throughout the city, including the renowned Teatro Colon.",
+   "sights": [
+    [
+     "do",
+     "Ciclovía"
+    ],
+    [
+     "do",
+     "Sabana de Bogotá"
+    ]
+   ]
+  },
+  "anguillaanguilla": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Anguilla",
+   "beach": 23.1,
+   "night": 5.4,
+   "nature": 0.3,
+   "adventure": 1.5,
+   "food": 1.2,
+   "fashion": 0.0,
+   "history": 1.5,
+   "arts": 2.4,
+   "sports": 1.5,
+   "chill": 4.5,
+   "intro": "Anguilla is a British Overseas Territory in the Caribbean Sea, a few miles north of Saint Martin. Anguilla has everything you might expect from a Caribbean island, with gorgeous bays, some of the best white sand beaches in the world, palm trees and the turquoise ocean all around. That lovely setting is of course what draws most travelers here, and it allows for perfect lazy days of sunbathing and swimming.",
+   "sights": [
+    [
+     "see",
+     "Wallblake House"
+    ],
+    [
+     "see",
+     "Crocus Hill"
+    ],
+    [
+     "do",
+     "Seaside Stables"
+    ],
+    [
+     "drink",
+     "Elvis Beach Bar"
+    ],
+    [
+     "drink",
+     "Johnno's Beach Bar and Grill"
+    ]
+   ]
+  },
+  "nanaimocanada": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Nanaimo",
+   "beach": 3.5,
+   "night": 2.6,
+   "nature": 1.2,
+   "adventure": 4.1,
+   "food": 0.0,
+   "fashion": 2.6,
+   "history": 2.9,
+   "arts": 11.9,
+   "sports": 0.6,
+   "chill": 0.0,
+   "intro": "Nanaimo is the central hub city of Vancouver Island in BC, Canada. It is the second largest city on the island and has the second biggest harbour. In many ways it is the smaller cousin of Victoria. Like much of Vancouver Island it has moved from being primarily an industrial town to a tourist city that attracts a large number of retirees from the rest of Canada.",
+   "sights": [
+    [
+     "see",
+     "Swy-a-lana Lagoon Park"
+    ],
+    [
+     "see",
+     "Nanaimo Seawall"
+    ],
+    [
+     "see",
+     "The Bastion"
+    ],
+    [
+     "see",
+     "Nanaimo Museum"
+    ],
+    [
+     "do",
+     "WIldPlay"
+    ],
+    [
+     "do",
+     "Camping/Hiking on Newcastle Island"
+    ],
+    [
+     "do",
+     "Cottonwood Golf Course"
+    ],
+    [
+     "drink",
+     "The Old City Station"
+    ],
+    [
+     "drink",
+     "Power House Living Foods"
+    ]
+   ]
+  },
+  "philadelphiaunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Philadelphia",
+   "beach": 0.2,
+   "night": 2.6,
+   "nature": 0.1,
+   "adventure": 0.7,
+   "food": 0.5,
+   "fashion": 2.6,
+   "history": 3.8,
+   "arts": 7.0,
+   "sports": 3.6,
+   "chill": 0.1,
+   "intro": "Philadelphia, routinely referred to as Philly, is the birthplace of American democracy. In Independence Hall and in taverns and other locations around the city, the nation's founders planned and launched the American Revolution, which gave birth to the nation. Visitors interested in U.S. history will also discover that it is a city of firsts: the first library (1731), first hospital (1751), first medical school (1765), first national capital (1774), first stock exchange (1790), first zoo (1874), and first business school (1881).",
+   "sights": [
+    [
+     "do",
+     "Philadelphia Phillies"
+    ],
+    [
+     "do",
+     "Philadelphia Eagles"
+    ],
+    [
+     "do",
+     "Philadelphia 76ers"
+    ],
+    [
+     "drink",
+     "Yard's Brewing"
+    ]
+   ]
+  },
+  "huatulcomexico": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Huatulco",
+   "beach": 14.6,
+   "night": 4.6,
+   "nature": 6.1,
+   "adventure": 1.8,
+   "food": 0.7,
+   "fashion": 1.4,
+   "history": 1.8,
+   "arts": 1.1,
+   "sports": 0.0,
+   "chill": 0.7,
+   "intro": "Bahías de Huatulco (pronounced Wha-TOOL-Co), is a destination resort area on Mexico's Pacific Coast in its most southern state of Oaxaca. More commonly known to outsiders as just Huatulco, the area is locally referred to as \"Bahias\" to distinguish it from the original, further-inland town of Santa María Huatulco. Huatulco's tourism industry is centered around its nine bays, four of which have been designated as ecological preserves where no development is permitted. The bays of Huatulco and adjacent dry tropical forest are a designated UNESCO World Biosphere Reserve.",
+   "sights": []
+  },
+  "coxenholehonduras": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Roatán",
+   "beach": 18.9,
+   "night": 5.7,
+   "nature": 0.9,
+   "adventure": 12.7,
+   "food": 1.1,
+   "fashion": 0.7,
+   "history": 0.7,
+   "arts": 2.0,
+   "sports": 0.7,
+   "chill": 1.5,
+   "intro": "Roatán is the largest of the Bay Islands of Honduras, in the Caribbean Sea. The island rests on an exposed ancient coral reef, rising to about 270 metres (890 ft) above sea level. Offshore reefs offer opportunities for diving. In 2020, it was home to about 110,000 people, concentrated in the western part of the island.",
+   "sights": [
+    [
+     "see",
+     "Stone Castle Cameo Factory"
+    ],
+    [
+     "see",
+     "Roatán Butterfly Garden"
+    ],
+    [
+     "see",
+     "Roatan Brewery"
+    ],
+    [
+     "see",
+     "Spanish Lessons"
+    ],
+    [
+     "do",
+     "Roatan Insiders - Cruise Excursions & Island Tour"
+    ],
+    [
+     "do",
+     "Bahia Watersports"
+    ],
+    [
+     "do",
+     "Barefoot Divers"
+    ],
+    [
+     "drink",
+     "JavaVine Cafe & Wine Bar"
+    ],
+    [
+     "drink",
+     "La Sirena"
+    ]
+   ]
+  },
+  "oaxacamexico": {
+   "checked": "2026-12-28",
+   "n": 2
+  },
+  "portofspaintrinidadtobago": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Port of Spain",
+   "beach": 0.7,
+   "night": 1.1,
+   "nature": 0.7,
+   "adventure": 0.0,
+   "food": 0.0,
+   "fashion": 1.5,
+   "history": 2.6,
+   "arts": 1.8,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Port of Spain, on the northwest coast of Trinidad island, is the capital city of Trinidad and Tobago. The city is famous for its carnival, second only to that of Rio in importance but preferred by many because of its perceptions of being safer. A bustling and friendly city, Port of Spain is a great place to spend a couple of days and is the hub for the Trinidad's famous carnival. It has been the capital since 1757 and is the main administrative center, although not the largest town.",
+   "sights": [
+    [
+     "see",
+     "Carnival"
+    ],
+    [
+     "see",
+     "International Waterfront Centre"
+    ],
+    [
+     "see",
+     "National Academy for Performing Arts"
+    ],
+    [
+     "see",
+     "Emperor Valley Zoo"
+    ],
+    [
+     "do",
+     "Queen's Park Savannah"
+    ],
+    [
+     "do",
+     "Cricket at Queen's Park Oval"
+    ],
+    [
+     "do",
+     "Bird watching at Asa Wright"
+    ]
+   ]
+  },
+  "samanadominicanrepublic": {
+   "checked": "2026-12-28",
+   "n": 2
+  },
+  "charlotteunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Charlotte",
+   "beach": 0.1,
+   "night": 2.7,
+   "nature": 0.8,
+   "adventure": 1.4,
+   "food": 0.1,
+   "fashion": 5.4,
+   "history": 3.1,
+   "arts": 11.0,
+   "sports": 4.1,
+   "chill": 0.1,
+   "intro": "Charlotte is an ambitious and rapidly growing city in the southern part of the Piedmont of North Carolina. It is also developing its fledgling tourist industry; its central core is one of the most visitor-friendly districts in the Carolinas. Charlotte's most popular attractions include the Carolina Panthers (NFL), the Charlotte Hornets (NBA), the NASCAR Hall of Fame, the Charlotte Ballet, Children's Theatre of Charlotte, Mint Museum, Harvey B. Gantt Center, Bechtler Museum of Modern Art, the Billy Graham Library, Levine Museum of the New South, Charlotte Museum of History, Carowinds amusement park, and the U.S. National Whitewater Center.",
+   "sights": [
+    [
+     "do",
+     "Driving Tours"
+    ],
+    [
+     "do",
+     "Charlotte 101 Class and Tour"
+    ],
+    [
+     "do",
+     "Heroes Convention"
+    ]
+   ]
+  },
+  "cartagenacolombia": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Cartagena (Colombia)",
+   "beach": 4.2,
+   "night": 2.9,
+   "nature": 1.0,
+   "adventure": 0.4,
+   "food": 0.2,
+   "fashion": 0.9,
+   "history": 7.5,
+   "arts": 2.5,
+   "sports": 1.1,
+   "chill": 1.0,
+   "intro": "Cartagena or Cartagena de Indias is a city and a world heritage site on Colombia's Caribbean coast in the Bolívar. Founded by the Spanish in 1533, the impressive buildings from the Spanish time today make up a UNESCO World Heritage site. Or, you can hang out at one of the nearby sand beaches. Cartagena is the Colombian city most visited by tourists.",
+   "sights": [
+    [
+     "see",
+     "Plaza de los Coches"
+    ],
+    [
+     "see",
+     "Plaza de la Aduana"
+    ],
+    [
+     "see",
+     "Convento & Iglesia de San Pedro Claver"
+    ],
+    [
+     "see",
+     "Museo Naval del Caribe"
+    ],
+    [
+     "do",
+     "Chiva Bus"
+    ],
+    [
+     "do",
+     "Latin Dance Lessons"
+    ],
+    [
+     "do",
+     "Spanish Classes"
+    ],
+    [
+     "drink",
+     "La Avenida del Arsenal"
+    ],
+    [
+     "drink",
+     "Mister Babilla"
+    ]
+   ]
+  },
+  "parisfrance": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Paris",
+   "beach": 0.1,
+   "night": 2.0,
+   "nature": 0.3,
+   "adventure": 0.5,
+   "food": 1.1,
+   "fashion": 1.3,
+   "history": 1.7,
+   "arts": 4.6,
+   "sports": 0.9,
+   "chill": 0.0,
+   "intro": "Paris, the cosmopolitan capital of France, has the reputation of being the most beautiful and romantic of all cities, brimming with historic associations and remaining vastly influential in the realms of culture, art, fashion, food and design.",
+   "sights": [
+    [
+     "see",
+     "[[Paris/7th arrondissement#Q243"
+    ],
+    [
+     "see",
+     "[[Paris/8th arrondissement#Q64436"
+    ],
+    [
+     "see",
+     "[[Paris/8th arrondissement#Q550"
+    ],
+    [
+     "see",
+     "[[Paris/4th arrondissement#Q2981"
+    ],
+    [
+     "do",
+     "Paris By Scooter"
+    ],
+    [
+     "do",
+     "[[Paris/16th arrondissement#Q43605"
+    ],
+    [
+     "do",
+     "[[Saint-Denis (Île-de-France)#Q13205"
+    ]
+   ]
+  },
+  "dallasunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Dallas",
+   "beach": 0.0,
+   "night": 2.9,
+   "nature": 1.6,
+   "adventure": 0.2,
+   "food": 0.0,
+   "fashion": 2.2,
+   "history": 1.8,
+   "arts": 4.9,
+   "sports": 2.7,
+   "chill": 0.2,
+   "intro": "Dallas, with a population of more than 1.3 million residents, is the ninth largest city in the United States and the third largest in the state of Texas. It is an impressive melting pot of culture and character. Boasting high-end luxury hotels, innumerable fine dining spots, and one of the busiest airports in the world, Dallas maintains an upscale ethos reflected by an affluent population, world-class museums, and a shimmering modern skyline. Its history was marred by the infamous assassination of U.S. President John F. Kennedy, but there is more historic and contemporary heritage to be discovered in the city.",
+   "sights": []
+  },
+  "madridspain": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Madrid",
+   "beach": 0.0,
+   "night": 6.1,
+   "nature": 0.1,
+   "adventure": 0.3,
+   "food": 1.0,
+   "fashion": 2.9,
+   "history": 2.7,
+   "arts": 2.8,
+   "sports": 1.3,
+   "chill": 0.1,
+   "intro": "Madrid is Spain's capital and largest city. A city that has been marked by Spain's varied and tumultuous history, Madrid has some of Europe's most impressive cultural and architectural heritage, which includes grand avenues, plazas, buildings and monuments, world-class art galleries and museums, highly popular football teams, and cultural events of international fame for everyone. Madrid is also renowned for gastronomic delights and a nightlife lasting up until dawn.",
+   "sights": [
+    [
+     "do",
+     "Orquesta Nacional de España"
+    ],
+    [
+     "do",
+     "Orquesta Sinfónica de Madrid"
+    ],
+    [
+     "do",
+     "Orquesta de la Comunidad de Madrid"
+    ],
+    [
+     "drink",
+     "[[Madrid/La_Latina-Austrias#Calle Cava Baja"
+    ]
+   ]
+  },
+  "laromanadominicanrepublic": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "La Romana",
+   "beach": 6.4,
+   "night": 3.2,
+   "nature": 1.1,
+   "adventure": 1.1,
+   "food": 1.1,
+   "fashion": 1.1,
+   "history": 1.1,
+   "arts": 2.1,
+   "sports": 1.1,
+   "chill": 1.1,
+   "intro": "La Romana is a city at the southeast end of the Dominican Republic. The area along the coast is mostly taken up with various resorts, most notably Casa De Campo Resort. Cruise ships also port here.",
+   "sights": [
+    [
+     "do",
+     "Cap Cana Charters"
+    ]
+   ]
+  },
+  "dublinireland": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Dublin",
+   "beach": 0.3,
+   "night": 7.2,
+   "nature": 0.4,
+   "adventure": 0.1,
+   "food": 0.3,
+   "fashion": 1.5,
+   "history": 4.0,
+   "arts": 7.7,
+   "sports": 1.6,
+   "chill": 0.2,
+   "intro": "Dublin (Irish: Baile Átha Cliath, \"Town of the Hurdled Ford\") is the capital city of Ireland. Its vibrancy, nightlife and tourist attractions are world renowned and it's the most popular entry point for international visitors to Ireland. As a city, it is disproportionately large for the size of the country with a population of over 2 million in the Greater Dublin Region (2022); nearly half of the Republic's population lives in this metropolitan area. The central sights can be navigated by foot, with a few outlying sights, and suburbs sprawling out for miles.",
+   "sights": [
+    [
+     "see",
+     "GPO Museum"
+    ],
+    [
+     "see",
+     "St Mary's Pro-Cathedral"
+    ],
+    [
+     "see",
+     "National Leprechaun Museum"
+    ],
+    [
+     "see",
+     "Hugh Lane Gallery"
+    ],
+    [
+     "do",
+     "Guinness Storehouse"
+    ],
+    [
+     "do",
+     "Teeling Distillery"
+    ],
+    [
+     "do",
+     "Jameson Distillery"
+    ],
+    [
+     "drink",
+     "Peadar Kearney's"
+    ],
+    [
+     "drink",
+     "The Cobblestone"
+    ]
+   ]
+  },
+  "fortdefrancemartinique": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Fort-de-France",
+   "beach": 1.4,
+   "night": 2.8,
+   "nature": 6.9,
+   "adventure": 1.4,
+   "food": 0.0,
+   "fashion": 4.1,
+   "history": 8.3,
+   "arts": 4.1,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Fort-de-France is the largest city in and capital of Martinique. The center, which is always somewhat crowded, extends to the seaside promenade where multiple bars and restaurants are in a typically French atmosphere. The imposing Fort Saint-Louis dominates the center. At the side you'll find \"The Savannah\" (French: La Savane), with many species of tropical trees. To the east of the center lies the port area, where cruise ships and merchant vessels dock.",
+   "sights": [
+    [
+     "see",
+     "Fort Saint-Louis"
+    ],
+    [
+     "see",
+     "Schoelcher Library"
+    ],
+    [
+     "see",
+     "St. Louis Cathedral"
+    ],
+    [
+     "see",
+     "Le grand marché"
+    ],
+    [
+     "do",
+     "Hike to Cascade Didier"
+    ]
+   ]
+  },
+  "milanitaly": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Milan",
+   "beach": 0.3,
+   "night": 6.2,
+   "nature": 1.1,
+   "adventure": 0.0,
+   "food": 0.3,
+   "fashion": 8.8,
+   "history": 3.4,
+   "arts": 5.9,
+   "sports": 1.4,
+   "chill": 0.1,
+   "intro": "Milan (Italian: Milano; Milanese: Milan) is financially the most important city in Italy, and home to the Borsa Italiana stock exchange. It is the second most populous city proper in the country, but sits at the centre of Italy's largest urban and metropolitan area. While not considered as beautiful as some Italian cities, having been greatly destroyed by Second World War bomb raids, the city has rebuilt itself into a thriving cosmopolitan business capital. In essence, for a tourist, what makes Milan interesting compared to other places is that the city is truly more about the lifestyle of enjoying worldly pleasures: a paradise for shopping, football, opera, and nightlife.",
+   "sights": [
+    [
+     "do",
+     "Corteo dei Re Magi"
+    ],
+    [
+     "do",
+     "Plastic"
+    ],
+    [
+     "do",
+     "Milano Pride"
+    ]
+   ]
+  },
+  "floresguatemala": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Flores (Guatemala)",
+   "beach": 0.0,
+   "night": 0.7,
+   "nature": 6.5,
+   "adventure": 1.9,
+   "food": 0.7,
+   "fashion": 0.5,
+   "history": 3.7,
+   "arts": 1.2,
+   "sports": 0.0,
+   "chill": 0.7,
+   "intro": "Flores is a town in Petén, Guatemala. The town proper is an island on Lago Petén Itzá (la isla), connected to land by a causeway (el puente), on the other side of which lie the twin towns Santa Elena and San Benito. All three are often referred to as Flores, and are grouped in one article here accordingly.",
+   "sights": [
+    [
+     "see",
+     "Ak'tun Kan"
+    ],
+    [
+     "see",
+     "Petencito Zoo"
+    ],
+    [
+     "see",
+     "Tayasal"
+    ],
+    [
+     "see",
+     "Castillo de Arismendi"
+    ],
+    [
+     "do",
+     "Cinema"
+    ],
+    [
+     "do",
+     "Rent"
+    ],
+    [
+     "do",
+     "Hire a small covered boat"
+    ],
+    [
+     "drink",
+     "Las Raices"
+    ],
+    [
+     "drink",
+     "Cool Beans"
+    ]
+   ]
+  },
+  "meridamexico": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Mérida (Mexico)",
+   "beach": 0.6,
+   "night": 0.9,
+   "nature": 0.4,
+   "adventure": 0.2,
+   "food": 0.7,
+   "fashion": 1.0,
+   "history": 5.3,
+   "arts": 5.9,
+   "sports": 0.9,
+   "chill": 0.7,
+   "intro": "A short distance — yet seemingly a world away — from the rowdy, touristy beach resorts of Cancún and Cozumel that make up the Yucatán of cliché, Mérida is the cultural center of southern Mexico, boasting a panoply of excellent museums and attractions, a vibrant street life, and a wealth of historic colonial-era architecture (centered on the Plaza de la Independencia in the center of town) that's second only to Mexico City on the national scene.",
+   "sights": [
+    [
+     "see",
+     "Plaza Grande"
+    ],
+    [
+     "see",
+     "Catedral de San Idelfonso"
+    ],
+    [
+     "see",
+     "Museo de Arte Contemporaneo Arteneo de Yucatán"
+    ],
+    [
+     "see",
+     "Casa de los Montejo"
+    ],
+    [
+     "do",
+     "Centro Cultural Olimpio"
+    ],
+    [
+     "do",
+     "Teatro Peón Contreras"
+    ],
+    [
+     "do",
+     "Parque Kukulcán Alamo"
+    ],
+    [
+     "drink",
+     "La Bierhaus"
+    ],
+    [
+     "drink",
+     "El Gallito"
+    ]
+   ]
+  },
+  "sansalvadorelsalvador": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "San Salvador",
+   "beach": 0.3,
+   "night": 5.3,
+   "nature": 0.7,
+   "adventure": 0.5,
+   "food": 0.5,
+   "fashion": 4.2,
+   "history": 2.9,
+   "arts": 3.9,
+   "sports": 0.0,
+   "chill": 0.7,
+   "intro": "San Salvador is the capital city of El Salvador, approximately in the center of the country in a valley near the base of the San Salvador volcano. It provides a good base for exploring the rest of the country as it's a transportation hub, with most major roads running through it due to its central location. Spending a few days exploring this cosmopolitan and internationally-conscious city can be a rewarding experience.",
+   "sights": [
+    [
+     "see",
+     "Metropolitan Cathedral Of San Salvador"
+    ],
+    [
+     "see",
+     "National Palace"
+    ],
+    [
+     "see",
+     "Monument to the Divine Savior of the World"
+    ],
+    [
+     "see",
+     "Monument of Memory and Truth"
+    ],
+    [
+     "do",
+     "National Theatre of El Salvador"
+    ],
+    [
+     "do",
+     "Teatro Presidente"
+    ]
+   ]
+  },
+  "portoportugal": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Porto",
+   "beach": 1.1,
+   "night": 5.1,
+   "nature": 0.6,
+   "adventure": 0.2,
+   "food": 0.7,
+   "fashion": 3.2,
+   "history": 2.6,
+   "arts": 4.0,
+   "sports": 0.4,
+   "chill": 0.6,
+   "intro": "Porto is Portugal's second largest city and the capital of the Northern region, and a busy industrial and commercial centre. The city isn't very populous (about 238,000 inhabitants in 2024), but the Porto metropolitan area has some 1.8 million inhabitants in a 50-km radius, with cities like Vila Nova de Gaia, Vila do Conde, Póvoa de Varzim and Espinho. The city is built at the high ground overlooking the Douro River estuary's northern side, and its historical centre was declared a in 1996. It has been continuously inhabited since at least the 4th century BC.",
+   "sights": [
+    [
+     "see",
+     "Palácio da Bolsa"
+    ],
+    [
+     "see",
+     "Sé do Porto"
+    ],
+    [
+     "see",
+     "Port Wine Institute"
+    ],
+    [
+     "see",
+     "City Hall"
+    ],
+    [
+     "do",
+     "Douro river cruise"
+    ],
+    [
+     "do",
+     "Fado Bars"
+    ],
+    [
+     "do",
+     "Teatro Nacional São João (TNSJ)"
+    ],
+    [
+     "drink",
+     "Solar Vinho do Porto"
+    ],
+    [
+     "drink",
+     "Industria"
+    ]
+   ]
+  },
+  "guayaquilecuador": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Guayaquil",
+   "beach": 1.0,
+   "night": 1.8,
+   "nature": 1.5,
+   "adventure": 0.5,
+   "food": 0.8,
+   "fashion": 3.9,
+   "history": 2.3,
+   "arts": 2.1,
+   "sports": 0.0,
+   "chill": 0.8,
+   "intro": "Guayaquil is the largest city in Ecuador. This article also covers Durán, which is a UNESCO Creative City on the other side of the river.",
+   "sights": [
+    [
+     "do",
+     "Bosque Protector Cerro Blanco"
+    ],
+    [
+     "do",
+     "Reserva Ecologica Manglares Churute"
+    ],
+    [
+     "do",
+     "Finca Cumanda"
+    ],
+    [
+     "drink",
+     "El Gran Yate"
+    ],
+    [
+     "drink",
+     "Bar los 80s"
+    ]
+   ]
+  },
+  "quitoecuador": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Quito",
+   "beach": 0.0,
+   "night": 2.8,
+   "nature": 2.3,
+   "adventure": 1.3,
+   "food": 0.4,
+   "fashion": 1.6,
+   "history": 6.6,
+   "arts": 4.4,
+   "sports": 0.0,
+   "chill": 1.0,
+   "intro": "Quito, the capital of Ecuador, was founded in 1534 on the ruins of an ancient Inca city. Quito's Old City is the largest in the Americas and was one of the first UNESCO World Heritage Sites, recognized as the largest and most intact colonial city center remaining in the Americas. It has undergone a restoration and revitalization program and boasts more than 40 churches, and 16 convents and monasteries. In 2022, 1.8 million people lived in Quito, with 2.9 million in the metropolitan area.",
+   "sights": [
+    [
+     "see",
+     "Museo Nacional -- MuNa (formerly Museo del Banco Central)"
+    ],
+    [
+     "see",
+     "Casa de la Cultura"
+    ],
+    [
+     "see",
+     "Museo de la Ciudad"
+    ],
+    [
+     "see",
+     "Museo Etnohistorico de Artesanias del Ecuador Mindalae"
+    ],
+    [
+     "do",
+     "TelefériQo"
+    ],
+    [
+     "do",
+     "Hike Pichincha Volcano"
+    ],
+    [
+     "do",
+     "Go Mountain Biking"
+    ],
+    [
+     "drink",
+     "Sport Planet"
+    ],
+    [
+     "drink",
+     "Cherusker"
+    ]
+   ]
+  },
+  "barcelonaspain": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Barcelona",
+   "beach": 2.3,
+   "night": 1.9,
+   "nature": 0.1,
+   "adventure": 0.5,
+   "food": 2.0,
+   "fashion": 1.1,
+   "history": 2.7,
+   "arts": 5.1,
+   "sports": 0.9,
+   "chill": 0.4,
+   "intro": "Barcelona is Spain's second largest city, with a population of nearly two million people, and the capital of Catalonia. A major port on the northeastern Mediterranean coast of Spain, Barcelona has a wide variety of attractions that bring in tourists from around the globe. The many faces of Barcelona include the medieval Old Town, and the unique street grid resulting from 19th-century urban planning. The city has long sandy beaches and green parks on the hills, pretty much side-by-side. It is also famous for a number of prominent buildings, of which the most-known are by the architect Antoni Gaudí, including his Sagrada Família, which became Barcelona's symbol to many.",
+   "sights": [
+    [
+     "see",
+     "Barcelona Bus Turístic"
+    ],
+    [
+     "see",
+     "Barcelona City Tour"
+    ],
+    [
+     "see",
+     "Tibidabo Mountain amusement park"
+    ],
+    [
+     "do",
+     "Barcelona Segway Day"
+    ],
+    [
+     "do",
+     "Artoba Tours"
+    ],
+    [
+     "do",
+     "Spanish Civil War tours"
+    ]
+   ]
+  },
+  "barranquillacolombia": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Barranquilla",
+   "beach": 0.9,
+   "night": 4.7,
+   "nature": 0.0,
+   "adventure": 0.5,
+   "food": 0.5,
+   "fashion": 1.4,
+   "history": 6.6,
+   "arts": 3.3,
+   "sports": 0.5,
+   "chill": 0.9,
+   "intro": "Barranquilla is a city on Colombia’s northern Caribbean coast. It is close to the Magdalena River’s mouth, where the river flows into the Caribbean Sea. The main attraction for tourism is its carnival \"Carnaval de Barranquilla,\" that takes place during the four days before Ash Wednesday. In 2003, UNESCO proclaimed it as one of 28 \"masterpieces of the oral and intangible heritage of humanity\".",
+   "sights": [
+    [
+     "see",
+     "Castillo de Salgar"
+    ],
+    [
+     "see",
+     "Gran Malecón"
+    ],
+    [
+     "see",
+     "Museo Mapuka"
+    ],
+    [
+     "see",
+     "Zoológico de Barranquilla"
+    ],
+    [
+     "do",
+     "Go bowling at: Bolera Moñona"
+    ],
+    [
+     "do",
+     "Xtreme Park Barranquilla"
+    ],
+    [
+     "do",
+     "Mini Golf"
+    ]
+   ]
+  },
+  "manzanillomexico": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Manzanillo",
+   "beach": 7.9,
+   "night": 0.9,
+   "nature": 5.2,
+   "adventure": 5.2,
+   "food": 0.0,
+   "fashion": 0.0,
+   "history": 1.7,
+   "arts": 5.2,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Manzanillo is in Colima state in Mexico. Manzanillo makes a great getaway with world famous beaches, festivals with lots of local flavor and fabulous outdoor activities. Splash it up (grab a surf or boogie board), catch dinner (sport fishing) peek into a volcano or explore the deep blue sea.",
+   "sights": [
+    [
+     "do",
+     "Coco Loco Tours"
+    ],
+    [
+     "do",
+     "Ocean Pacific Adventures"
+    ],
+    [
+     "do",
+     "Rainforest tour"
+    ],
+    [
+     "drink",
+     "Nirvana Lounge"
+    ],
+    [
+     "drink",
+     "7/24 Lounge"
+    ]
+   ]
+  },
+  "saintthomasusvirginislands": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Saint Thomas",
+   "beach": 7.7,
+   "night": 2.4,
+   "nature": 0.0,
+   "adventure": 1.7,
+   "food": 0.8,
+   "fashion": 3.6,
+   "history": 1.5,
+   "arts": 2.1,
+   "sports": 0.2,
+   "chill": 0.0,
+   "intro": "",
+   "sights": [
+    [
+     "see",
+     "St Thomas Historical Trust Museum"
+    ],
+    [
+     "see",
+     "Fort Christian"
+    ],
+    [
+     "see",
+     "Coral World"
+    ],
+    [
+     "do",
+     "St. Thomas Skyride to Paradise Point"
+    ],
+    [
+     "do",
+     "Mahogany Run Golf Course"
+    ],
+    [
+     "do",
+     "Captain Nautica Excursions"
+    ],
+    [
+     "drink",
+     "Frenchtown Brewing Co"
+    ]
+   ]
+  },
+  "zurichswitzerland": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Zurich",
+   "beach": 0.2,
+   "night": 7.9,
+   "nature": 2.6,
+   "adventure": 0.8,
+   "food": 0.7,
+   "fashion": 2.5,
+   "history": 2.3,
+   "arts": 6.9,
+   "sports": 0.6,
+   "chill": 0.7,
+   "intro": "Zurich (German: Zürich, Swiss German: Züri) is the largest city in Switzerland and an international financial centre. Zurich is close to some excellent skiing resorts and many people headed for the Swiss Alps don't spend much time in Zurich itself, but you'd be missing a lot if you don't explore Zurich.",
+   "sights": [
+    [
+     "see",
+     "Bahnhofstrasse"
+    ],
+    [
+     "see",
+     "Lindenhof"
+    ],
+    [
+     "see",
+     "Lake Promenade"
+    ],
+    [
+     "see",
+     "Grossmünster"
+    ],
+    [
+     "do",
+     "Polybahn"
+    ],
+    [
+     "do",
+     "Oberer/Unterer Letten"
+    ],
+    [
+     "do",
+     "trip on the Zürichsee"
+    ],
+    [
+     "drink",
+     "Bar & Lounge 42"
+    ],
+    [
+     "drink",
+     "Bierhalle Wolf"
+    ]
+   ]
+  },
+  "berlingermany": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Berlin",
+   "beach": 0.1,
+   "night": 2.8,
+   "nature": 0.9,
+   "adventure": 0.2,
+   "food": 0.3,
+   "fashion": 1.1,
+   "history": 2.6,
+   "arts": 6.8,
+   "sports": 1.3,
+   "chill": 0.4,
+   "intro": "Berlin is Germany's capital and largest city. Within the city limits, Berlin in 2022 had a population of 3.7 million.",
+   "sights": [
+    [
+     "do",
+     "Berlin Tour by public bus line 100 and 200"
+    ],
+    [
+     "do",
+     "Stern und Kreisschiffahrt"
+    ],
+    [
+     "do",
+     "Segway Tour Berlin"
+    ]
+   ]
+  },
+  "georgetownguyana": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Georgetown (Guyana)",
+   "beach": 0.0,
+   "night": 2.6,
+   "nature": 2.4,
+   "adventure": 0.0,
+   "food": 0.2,
+   "fashion": 1.9,
+   "history": 3.8,
+   "arts": 3.4,
+   "sports": 0.7,
+   "chill": 0.0,
+   "intro": "Georgetown is the largest city in and capital of Guyana. Georgetown is primarily the business and governmental seat of the country but its fascinating wooden colonial buildings also provide a different experience for tourists. Most tourists visit Georgetown as a launching point to the rainforests of the interior.",
+   "sights": [
+    [
+     "see",
+     "National Museum of Guyana"
+    ],
+    [
+     "see",
+     "Walter Roth Museum of Anthropology"
+    ],
+    [
+     "see",
+     "Castellani house"
+    ],
+    [
+     "see",
+     "Cheddi Jagan Research Center"
+    ],
+    [
+     "do",
+     "Victoria"
+    ],
+    [
+     "do",
+     "Demerara Rum Distillery"
+    ],
+    [
+     "do",
+     "Providence Stadium"
+    ],
+    [
+     "drink",
+     "Latino Bar & Nightclub"
+    ],
+    [
+     "drink",
+     "Palm Court"
+    ]
+   ]
+  },
+  "pittsburghunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Pittsburgh",
+   "beach": 0.1,
+   "night": 2.2,
+   "nature": 1.0,
+   "adventure": 1.7,
+   "food": 0.4,
+   "fashion": 1.7,
+   "history": 4.3,
+   "arts": 7.4,
+   "sports": 3.9,
+   "chill": 0.1,
+   "intro": "The pleasure of Pittsburgh remains a well-kept secret. Though not built up by reputation, the city's unique combination of bridges, steep hills, and broad rivers make it one of the most naturally scenic cities in the country. Cheap food and beer abound in this true sports town and the locals are amazingly friendly. A city of about 303,000 (2021) in Allegheny County, at the center of a metro area of about 2.4 million in southwestern Pennsylvania, Pittsburgh is situated at the confluence of three rivers: the Monongahela and Allegheny Rivers, which meet to form the Ohio River.",
+   "sights": [
+    [
+     "do",
+     "Golden Triangle Bike Rental"
+    ]
+   ]
+  },
+  "princerupertcanada": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Prince Rupert",
+   "beach": 0.0,
+   "night": 0.4,
+   "nature": 2.8,
+   "adventure": 1.6,
+   "food": 0.4,
+   "fashion": 0.0,
+   "history": 1.6,
+   "arts": 6.0,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Prince Rupert, often referred to as just Rupert, is a small port city on the North Coast of British Columbia, Canada.",
+   "sights": [
+    [
+     "see",
+     "Kwinitsa Station Railway Museum"
+    ],
+    [
+     "see",
+     "Pacific Mariners Memorial Park"
+    ],
+    [
+     "see",
+     "Museum of Northern British Columbia"
+    ],
+    [
+     "see",
+     "North Pacific Cannery"
+    ],
+    [
+     "do",
+     "Fishing Prince Rupert"
+    ],
+    [
+     "do",
+     "Kaiensports Fishing Charters"
+    ],
+    [
+     "do",
+     "Northern Bounty Fishing Charters"
+    ],
+    [
+     "drink",
+     "Breaker's Pub"
+    ],
+    [
+     "drink",
+     "Charley's Lounge"
+    ]
+   ]
+  },
+  "saintkittssaintkittsnevis": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Saint Kitts",
+   "beach": 18.9,
+   "night": 12.0,
+   "nature": 6.9,
+   "adventure": 5.2,
+   "food": 0.9,
+   "fashion": 0.9,
+   "history": 7.7,
+   "arts": 0.9,
+   "sports": 2.6,
+   "chill": 0.9,
+   "intro": "Saint Kitts is the larger of the two islands that make up the small Caribbean island nation of Saint Kitts and Nevis.",
+   "sights": [
+    [
+     "see",
+     "Brimstone Hill Fortress National Park"
+    ],
+    [
+     "drink",
+     "Reggae Beach Bar and Restaurant"
+    ]
+   ]
+  },
+  "hamburggermany": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Hamburg",
+   "beach": 2.1,
+   "night": 2.6,
+   "nature": 1.6,
+   "adventure": 0.5,
+   "food": 0.5,
+   "fashion": 1.2,
+   "history": 2.9,
+   "arts": 5.1,
+   "sports": 1.1,
+   "chill": 0.3,
+   "intro": "The Free and Hanseatic City of Hamburg (Freie und Hansestadt Hamburg) is Germany's second-largest city and, at the same time, one of Germany's 16 federal states or Bundesländer. Prior to the formation of the modern German state, Hamburg for centuries enjoyed a status as de facto independent city state and regional power and trade hub in the North Sea. Although situated over upriver from the North Sea on the Elbe, Hamburg has been one of Europe's most important ports for centuries, as reflected in its full name referencing the Hanseatic League.",
+   "sights": [
+    [
+     "do",
+     "Hafengeburtstag"
+    ],
+    [
+     "do",
+     "Kirschblütenfest"
+    ],
+    [
+     "do",
+     "Hamburger Dom"
+    ],
+    [
+     "drink",
+     "Wacken Open Air"
+    ]
+   ]
+  },
+  "santiagochile": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Santiago",
+   "beach": 0.6,
+   "night": 3.7,
+   "nature": 0.6,
+   "adventure": 3.1,
+   "food": 0.8,
+   "fashion": 2.3,
+   "history": 3.7,
+   "arts": 2.7,
+   "sports": 1.9,
+   "chill": 0.4,
+   "intro": "Santiago is the capital and economic center of Chile. With its many museums, events, theaters, restaurants, bars and other entertainment and cultural opportunities, it is also the cultural center of the country. For visitors it's both the gateway to the country and a destination in its own right with an eclectic architecture, a vibrant culinary and cultural scene, surrounded by the mighty Andes welcoming skiers, trekkers and friends of wine. Its central location in the country makes it a great base for visiting other areas, and it is possible to ski in the nearby Andes and later be on the beach in the same day.",
+   "sights": [
+    [
+     "do",
+     "Turistik Santiago Hop on – Hop off"
+    ],
+    [
+     "do",
+     "Paso de Uspallata"
+    ]
+   ]
+  },
+  "antiguaantiguabarbuda": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Antigua",
+   "beach": 18.3,
+   "night": 2.4,
+   "nature": 0.0,
+   "adventure": 4.9,
+   "food": 1.2,
+   "fashion": 2.4,
+   "history": 2.4,
+   "arts": 1.2,
+   "sports": 1.2,
+   "chill": 0.0,
+   "intro": "Antigua is the larger of the two main islands that make up Antigua and Barbuda. It is a beautiful getaway and many tourists enjoy the really energetic island culture but also the peace and tranquility that the surrounding seas bring.",
+   "sights": []
+  },
+  "neworleansunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "New Orleans",
+   "beach": 0.2,
+   "night": 3.7,
+   "nature": 1.9,
+   "adventure": 0.1,
+   "food": 1.6,
+   "fashion": 0.4,
+   "history": 4.1,
+   "arts": 6.8,
+   "sports": 0.1,
+   "chill": 0.1,
+   "intro": "Way down yonder in New Orleans (French: La Nouvelle-Orléans), you'll find the roots of jazz and a blossoming culture that is unlike anything else on Earth. Here, the laid-back atmosphere of the riverfront South has mixed with French sophistication, Spanish style, and African-American energy to create something greater than the sum of its parts. \"NOLA\" is the largest city in Louisiana and one of the top tourist destinations in the United States.",
+   "sights": [
+    [
+     "see",
+     "St. Louis Cathedral"
+    ],
+    [
+     "see",
+     "Alombrados Encampment"
+    ],
+    [
+     "see",
+     "Island of Salvation Botanica"
+    ],
+    [
+     "see",
+     "Esoterica"
+    ],
+    [
+     "do",
+     "Carousel Gardens Amusement Park"
+    ],
+    [
+     "do",
+     "Steamboat Natchez Riverboat Harbor Jazz Sightseeing Cruise"
+    ],
+    [
+     "do",
+     "Creole Queen Sightseeing Cruise"
+    ],
+    [
+     "drink",
+     "Tales of the Cocktail"
+    ]
+   ]
+  },
+  "saguenaycanada": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Saguenay",
+   "beach": 0.0,
+   "night": 3.2,
+   "nature": 1.6,
+   "adventure": 1.1,
+   "food": 3.2,
+   "fashion": 2.1,
+   "history": 2.6,
+   "arts": 5.8,
+   "sports": 1.1,
+   "chill": 0.0,
+   "intro": "Saguenay is a city of 145,000 (2021) in the Saguenay–Lac-Saint-Jean region of Québec.",
+   "sights": [
+    [
+     "see",
+     "La fabuleuse histoire d'un royaume"
+    ],
+    [
+     "see",
+     "La Pulperie de Chicoutimi"
+    ],
+    [
+     "see",
+     "Musée du Fjord"
+    ],
+    [
+     "see",
+     "Pont d'aluminium d'Arvida"
+    ],
+    [
+     "do",
+     "Croisières du Fjord"
+    ],
+    [
+     "do",
+     "LNAH hockey"
+    ],
+    [
+     "drink",
+     "Brasserie Arvida"
+    ],
+    [
+     "drink",
+     "Café-Théâtre Côté-Cour"
+    ]
+   ]
+  },
+  "viennaaustria": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Vienna",
+   "beach": 0.0,
+   "night": 2.4,
+   "nature": 0.1,
+   "adventure": 0.2,
+   "food": 0.3,
+   "fashion": 0.9,
+   "history": 3.3,
+   "arts": 5.2,
+   "sports": 0.4,
+   "chill": 0.4,
+   "intro": "Vienna (German: Wien; Austro-Bavarian: Wean) is the capital of Austria and by far its most populous city, with an urban population of 2 million and a metropolitan population of 2.9 million (2023). It is the country's artistic, cultural, economic and political centre. It is known for its high living standards, relaxed yet elegant lifestyle and rich musical life.",
+   "sights": [
+    [
+     "drink",
+     "Oberlaa"
+    ],
+    [
+     "drink",
+     "Aida"
+    ]
+   ]
+  },
+  "anchorageunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Anchorage",
+   "beach": 0.1,
+   "night": 3.4,
+   "nature": 3.3,
+   "adventure": 4.9,
+   "food": 1.6,
+   "fashion": 2.2,
+   "history": 0.8,
+   "arts": 6.3,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Anchorage is the largest city in Alaska, in the Southcentral region. Anchorage is a cosmopolitan port city with a population of 291 247 (2020). It is a consolidated city-borough referred to as a municipality. The urbanized city is defined by Muldoon Road to the east, Rabbit Creek Road to the south, and Cook Inlet to the north and west. Several small suburbs are within the Municipality of Anchorage while physically outside what most Anchorageites would call the \"Anchorage\" proper area. These include Eagle River and Chugiak to the north and Girdwood to the south.",
+   "sights": [
+    [
+     "see",
+     "Anchorage Museum"
+    ],
+    [
+     "see",
+     "Alaska Native Heritage Center"
+    ],
+    [
+     "see",
+     "FOAST Law Enforcement Museum"
+    ],
+    [
+     "see",
+     "Alaska Veterans Museum"
+    ],
+    [
+     "do",
+     "Alaska Center for the Performing Arts"
+    ],
+    [
+     "do",
+     "Anchorage Summer Music Concerts"
+    ],
+    [
+     "do",
+     "H2Oasis Indoor Water Park"
+    ],
+    [
+     "drink",
+     "Bernie's Bungalow Lounge"
+    ],
+    [
+     "drink",
+     "Chilkoot Charlie's"
+    ]
+   ]
+  },
+  "valenciaspain": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Valencia",
+   "beach": 1.9,
+   "night": 3.4,
+   "nature": 0.3,
+   "adventure": 0.1,
+   "food": 1.8,
+   "fashion": 0.2,
+   "history": 3.7,
+   "arts": 5.5,
+   "sports": 0.4,
+   "chill": 0.4,
+   "intro": "Valencia (València in Valencian, pronounced [vaˈlensia], vahl-EHN-see-ah; baˈlenθja [bahl-EHN-thyah] in Spanish) is a charming old city and the capital of the Valencian Community. With just over 830,000 inhabitants in 2023, it is Spain’s third-largest city and, after Barcelona, the most significant cultural centre along the Spanish Mediterranean coast. It is the capital of the autonomous Valencian Community, and is known for tourism and cuisine. In March visitors flock to the city for the annual UNESCO-listed Falles celebration, but the city is worth visiting at other times of year for its paella, ultramodern architecture, and good beaches.",
+   "sights": [
+    [
+     "see",
+     "Ciutat de les Arts i les Ciències"
+    ],
+    [
+     "see",
+     "El Museu de les Ciències Príncipe Felipe"
+    ],
+    [
+     "see",
+     "L’Oceanogràfic"
+    ],
+    [
+     "see",
+     "L’Umbracle"
+    ],
+    [
+     "do",
+     "Festivitat Verge dels Desemparats"
+    ],
+    [
+     "do",
+     "Festa del Corpus Christi"
+    ],
+    [
+     "do",
+     "Els Focs de la Fira"
+    ],
+    [
+     "drink",
+     "Aigua de València"
+    ],
+    [
+     "drink",
+     "Orxata"
+    ]
+   ]
+  },
+  "havanacuba": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Havana",
+   "beach": 0.3,
+   "night": 4.2,
+   "nature": 0.1,
+   "adventure": 0.5,
+   "food": 0.3,
+   "fashion": 0.3,
+   "history": 3.4,
+   "arts": 3.6,
+   "sports": 0.0,
+   "chill": 0.1,
+   "intro": "Havana (Spanish: La Habana) is the capital city of Cuba, and one of the fifteen provinces of the Republic of Cuba. Visitors come to Havana for its music, history, culture, architecture and monuments. Havana is a lively city that retains a lot of beautiful buildings from its heyday in the late 19th and early 20th centuries, many of which have been deteriorating since the 1950s, creating a romantic atmosphere of a bygone era.",
+   "sights": [
+    [
+     "see",
+     "Museum of the Revolution"
+    ],
+    [
+     "see",
+     "Partagás Cigar factory"
+    ],
+    [
+     "see",
+     "Havana Club Rum Museum"
+    ],
+    [
+     "see",
+     "Plaza de la Revolución"
+    ],
+    [
+     "do",
+     "Walk along the Malecón"
+    ],
+    [
+     "do",
+     "Walk down the Paseo del Prado"
+    ],
+    [
+     "do",
+     "Latin American New Cinema Festival"
+    ],
+    [
+     "drink",
+     "La Bodeguita del Medio"
+    ],
+    [
+     "drink",
+     "El Floridita Bar"
+    ]
+   ]
+  },
+  "santamartacolombia": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Santa Marta",
+   "beach": 10.4,
+   "night": 3.9,
+   "nature": 1.6,
+   "adventure": 6.8,
+   "food": 1.6,
+   "fashion": 2.0,
+   "history": 3.3,
+   "arts": 1.6,
+   "sports": 0.0,
+   "chill": 0.3,
+   "intro": "Santa Marta is a Caribbean beach city in the Magdalena Department of Colombia's Costa Norte.",
+   "sights": [
+    [
+     "see",
+     "Museo del Oro"
+    ],
+    [
+     "see",
+     "Simon Bolivar's place of death"
+    ],
+    [
+     "do",
+     "beach near the port"
+    ],
+    [
+     "do",
+     "Playa de Bahia"
+    ],
+    [
+     "do",
+     "Playa los cocos"
+    ],
+    [
+     "drink",
+     "Santo Domingo"
+    ],
+    [
+     "drink",
+     "Crab's Bar"
+    ]
+   ]
+  },
+  "stockholmsweden": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Stockholm",
+   "beach": 0.6,
+   "night": 3.6,
+   "nature": 1.2,
+   "adventure": 0.7,
+   "food": 0.5,
+   "fashion": 2.3,
+   "history": 3.2,
+   "arts": 6.1,
+   "sports": 2.0,
+   "chill": 0.2,
+   "intro": "Stockholm is Sweden's capital and largest city, with nearly a million inhabitants in the city, and 2.4 million within Stockholm County (as of 2021). The inner city is made up of 14 islands across Lake Mälaren and three streams into the brackish Baltic Sea, with the Stockholm archipelago with some 24,000 islands, islets and skerries. Over 30% of the city area is made up of waterways, and another 30% is made up of green areas. Air and water are said to be the freshest of any European capital. Stockholm hosts the Nobel Prize ceremony and has around 70 museums.",
+   "sights": [
+    [
+     "do",
+     "Hop On - Hop Off Boat"
+    ],
+    [
+     "do",
+     "Under the bridges of Stockholm"
+    ],
+    [
+     "do",
+     "Royal Canal Tour"
+    ],
+    [
+     "drink",
+     "Systembolaget"
+    ],
+    [
+     "drink",
+     "Drottninggatan"
+    ]
+   ]
+  },
+  "pointeapitreguadeloupe": {
+   "checked": "2026-12-28",
+   "n": 2
+  },
+  "dominicadominica": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Roseau",
+   "beach": 3.5,
+   "night": 3.5,
+   "nature": 6.9,
+   "adventure": 6.9,
+   "food": 3.5,
+   "fashion": 0.0,
+   "history": 12.7,
+   "arts": 9.2,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Roseau is the capital city of Dominica and has many restaurants, small shops and wonderful views of the mountains (to the east) and the Caribbean Sea (to the west).",
+   "sights": [
+    [
+     "see",
+     "French Quarter"
+    ],
+    [
+     "see",
+     "Roseau Cathedral"
+    ],
+    [
+     "see",
+     "Dominica Museum"
+    ],
+    [
+     "see",
+     "Botanical Gardens"
+    ],
+    [
+     "do",
+     "Emerald Pool"
+    ],
+    [
+     "do",
+     "Champagne Beach"
+    ]
+   ]
+  },
+  "munichgermany": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Munich",
+   "beach": 0.9,
+   "night": 5.7,
+   "nature": 0.8,
+   "adventure": 0.2,
+   "food": 1.0,
+   "fashion": 0.6,
+   "history": 2.9,
+   "arts": 9.1,
+   "sports": 1.4,
+   "chill": 0.3,
+   "intro": "Munich (German: München, Bavarian: Minga) is the capital of the federal state of Bavaria in the south of Germany. Within the city limits, Munich in 2024 has a population of just under 1.6 million, the third most populous city in Germany. Greater Munich including its suburbs has a population of 3 million. The Munich metropolitan region, which encompasses cities such as Augsburg and Ingolstadt, has a population of 6.2 million.",
+   "sights": []
+  },
+  "pragueczechia": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Prague",
+   "beach": 0.1,
+   "night": 2.3,
+   "nature": 0.7,
+   "adventure": 0.7,
+   "food": 0.3,
+   "fashion": 0.8,
+   "history": 12.3,
+   "arts": 5.9,
+   "sports": 0.6,
+   "chill": 0.5,
+   "intro": "Prague (Czech: Praha) is the capital and largest city of the Czech Republic. The city's historic buildings and narrow, winding streets are testament to its centuries-old role as capital of the historic region of Bohemia. Prague lies on the banks of the beautiful, meandering Vltava River that reflects the city's golden spires and 9th century castle that dominates the skyline. This historic atmosphere is combined with a certain quirkiness that embraces the entire city. From the Museum of Czech Cubism to the technicolour Jubilee Synagogue; the castle to the river, Prague is a Bohemian capital in every sense.",
+   "sights": [
+    [
+     "see",
+     "Prague Visitor Pass"
+    ],
+    [
+     "see",
+     "Prague Cool Pass"
+    ],
+    [
+     "see",
+     "Prague City Pass"
+    ],
+    [
+     "see",
+     "National Gallery Gift Ticket"
+    ],
+    [
+     "do",
+     "Prague Spring"
+    ],
+    [
+     "do",
+     "Prague Advent Choral Meeting"
+    ],
+    [
+     "do",
+     "Signal Festival"
+    ]
+   ]
+  },
+  "copenhagendenmark": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Copenhagen",
+   "beach": 0.8,
+   "night": 3.4,
+   "nature": 0.5,
+   "adventure": 0.6,
+   "food": 0.8,
+   "fashion": 1.4,
+   "history": 3.2,
+   "arts": 6.0,
+   "sports": 0.5,
+   "chill": 0.4,
+   "intro": "Copenhagen (Danish: København) is the capital city of Denmark and forms the moderate conurbation that one million Danes call home. It is big enough to form a small Danish metropolis, with shopping, culture and nightlife par excellence, yet small enough still to feel intimate and be safe. Although mixed in its urban scene, the city is easy to navigate. Overlooking the Øresund Strait, connected to Sweden by a 15-km bridge-tunnel. Copenhagen serves as a cultural and geographic link between the Nordic countries and central Europe.",
+   "sights": [
+    [
+     "do",
+     "Crafts Fair"
+    ],
+    [
+     "do",
+     "Copenhagen Fashion Week"
+    ],
+    [
+     "do",
+     "International Workers Day"
+    ]
+   ]
+  },
+  "cardiffunitedkingdom": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Cardiff",
+   "beach": 0.3,
+   "night": 4.1,
+   "nature": 0.6,
+   "adventure": 0.4,
+   "food": 1.7,
+   "fashion": 2.1,
+   "history": 8.9,
+   "arts": 7.2,
+   "sports": 4.3,
+   "chill": 0.6,
+   "intro": "Cardiff (Welsh: Caerdydd) is the capital and largest city of Wales. It used to be an industrial city, but is now a lively and modern capital city and a tourism hot spot. The city is friendly to pedestrians, and summer is by far the best time to visit, with large festivals, and outdoor dining and drinking.",
+   "sights": [
+    [
+     "see",
+     "Cardiff Castle"
+    ],
+    [
+     "see",
+     "The Millennium Stadium"
+    ],
+    [
+     "see",
+     "The Wales Millennium Centre"
+    ],
+    [
+     "see",
+     "The Welsh Parliament or Senedd Cymru"
+    ],
+    [
+     "do",
+     "Canyoning Wales"
+    ],
+    [
+     "do",
+     "New Theatre"
+    ],
+    [
+     "do",
+     "Sherman Theatre"
+    ],
+    [
+     "drink",
+     "Cardiff Cottage"
+    ],
+    [
+     "drink",
+     "The Old Arcade"
+    ]
+   ]
+  },
+  "santodomingodominicanrepublic": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Santo Domingo",
+   "beach": 0.7,
+   "night": 6.6,
+   "nature": 0.7,
+   "adventure": 0.1,
+   "food": 0.9,
+   "fashion": 5.3,
+   "history": 11.1,
+   "arts": 6.0,
+   "sports": 0.0,
+   "chill": 0.7,
+   "intro": "Santo Domingo is the capital of the Dominican Republic, the oldest European city in the Americas, and the most developed city on the island of Hispaniola. The old city is on the UNESCO World Heritage List. Elsewhere in the Dominican Republic, which is named after Santo Domingo, it's more common to just call this city \"the capital\" than to call it by its name.",
+   "sights": [
+    [
+     "see",
+     "Colonial Zone"
+    ],
+    [
+     "see",
+     "Basilica Cathedral of Santa María la Menor"
+    ],
+    [
+     "see",
+     "Fortaleza Ozama"
+    ],
+    [
+     "see",
+     "Malecon"
+    ],
+    [
+     "do",
+     "Mirador Sur Park"
+    ],
+    [
+     "do",
+     "Enriquillo Park"
+    ],
+    [
+     "do",
+     "Columbus Park"
+    ],
+    [
+     "drink",
+     "Meringue Bar"
+    ],
+    [
+     "drink",
+     "Cacibajagua"
+    ]
+   ]
+  },
+  "longbeachunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Long Beach",
+   "beach": 31.2,
+   "night": 3.8,
+   "nature": 0.9,
+   "adventure": 0.1,
+   "food": 1.9,
+   "fashion": 3.0,
+   "history": 2.7,
+   "arts": 4.1,
+   "sports": 1.7,
+   "chill": 0.1,
+   "intro": "Long Beach is a large port city in Los Angeles County in Southern California. Long Beach has some nice people-gathering amenities and genuine tourist attractions, such as a world-class aquarium and the Queen Mary floating museum/hotel. Special events are also held in the city like the annual Long Beach Grand Prix (a premier racing event held on city streets) and the annual Long Beach Lesbian & Gay Pride event. When compared to other areas like Hollywood, West Hollywood, Santa Monica and West L.A., Long Beach may not always be at the top of someone's tourist visit to the Los Angeles area, but the city draws its fair share of visitors and has proven it can definitely hold its own.",
+   "sights": [
+    [
+     "see",
+     "Aquarium of the Pacific"
+    ],
+    [
+     "see",
+     "Queen Mary"
+    ],
+    [
+     "see",
+     "Russian Foxtrot Submarine: SCORPION"
+    ],
+    [
+     "see",
+     "Earl Burns Miller Japanese Garden"
+    ],
+    [
+     "do",
+     "Long Beach City Beach"
+    ],
+    [
+     "do",
+     "Belmont Veterans Memorial Pier"
+    ],
+    [
+     "do",
+     "Rosie's Dog Beach"
+    ],
+    [
+     "drink",
+     "Joe Jost's"
+    ],
+    [
+     "drink",
+     "The Yard House"
+    ]
+   ]
+  },
+  "whitehorsecanada": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Whitehorse",
+   "beach": 0.0,
+   "night": 1.1,
+   "nature": 6.2,
+   "adventure": 2.9,
+   "food": 3.3,
+   "fashion": 0.0,
+   "history": 2.2,
+   "arts": 9.5,
+   "sports": 0.0,
+   "chill": 1.1,
+   "intro": "Whitehorse is the capital of the Yukon. It has spectacular scenery, and easy access to the natural splendor and recreational opportunities around it, such as paddling on the Yukon River and hiking, biking, or skiing its many trails. As the territory's largest city, it has museums and services.",
+   "sights": [
+    [
+     "see",
+     "S.S. Klondike National Historic Site"
+    ],
+    [
+     "see",
+     "Miles Canyon"
+    ],
+    [
+     "see",
+     "MacBride Museum"
+    ],
+    [
+     "see",
+     "Beringia Interpretive Centre"
+    ],
+    [
+     "do",
+     "Canada Games Centre"
+    ],
+    [
+     "do",
+     "Frostbite Arts and Music Festival"
+    ],
+    [
+     "do",
+     "Whitehorse Cross Country Ski Club"
+    ],
+    [
+     "drink",
+     "Woodcutter's Blanket"
+    ],
+    [
+     "drink",
+     "Yukon Brewing"
+    ]
+   ]
+  },
+  "monterreymexico": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Monterrey",
+   "beach": 0.2,
+   "night": 1.5,
+   "nature": 1.9,
+   "adventure": 4.4,
+   "food": 2.3,
+   "fashion": 2.7,
+   "history": 3.3,
+   "arts": 5.2,
+   "sports": 4.2,
+   "chill": 0.0,
+   "intro": "Monterrey is the third largest city in Mexico and the capital of the state of Nuevo León. It is the commercial, industrial, educational, and transportation hub of northern Mexico, also third in economic importance after Mexico City and Mexico State. Although it is historically an industrial and commercial city (in fact most foreign visitors come for business purposes), tourists will be surprised at the wealth of cultural and entertainment attractions that the city has to offer.",
+   "sights": [
+    [
+     "see",
+     "Cerveceria Cuahtemoc"
+    ],
+    [
+     "see",
+     "Macroplaza"
+    ],
+    [
+     "do",
+     "Cerro de la Silla"
+    ],
+    [
+     "do",
+     "Overground trip"
+    ],
+    [
+     "do",
+     "Lucha Libre"
+    ]
+   ]
+  },
+  "corkireland": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Cork",
+   "beach": 0.5,
+   "night": 6.5,
+   "nature": 1.3,
+   "adventure": 0.6,
+   "food": 1.3,
+   "fashion": 1.8,
+   "history": 6.0,
+   "arts": 6.5,
+   "sports": 1.3,
+   "chill": 1.0,
+   "intro": "Cork is the principal city of County Cork in southwest Ireland. Known as \"the Rebel City\" the \"real capital of Ireland\", Cork has a strong independence and Corkonians are proud of its role in Irish history. This historic merchant port has a lot of Georgian architecture and lively arts, music and food scenes. It was already the second-largest city in Ireland when in 2019 its boundaries were extended, to have a population of 210,000. The new boundary includes the town of Blarney, but this is described on its own page; Cobh and Crosshaven downriver remained separate.",
+   "sights": [
+    [
+     "see",
+     "Crawford Art Gallery"
+    ],
+    [
+     "see",
+     "Elizabeth Fort"
+    ],
+    [
+     "see",
+     "St Fin Barre's Cathedral"
+    ],
+    [
+     "see",
+     "Nano Nagle Place"
+    ],
+    [
+     "do",
+     "Páirc Ui Chaoimh"
+    ],
+    [
+     "do",
+     "Cork City FC"
+    ],
+    [
+     "drink",
+     "An Bróg"
+    ],
+    [
+     "drink",
+     "An Spailpín Fánach"
+    ]
+   ]
+  },
+  "detroitunitedstates": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Detroit",
+   "beach": 0.5,
+   "night": 2.0,
+   "nature": 3.5,
+   "adventure": 0.3,
+   "food": 0.6,
+   "fashion": 1.4,
+   "history": 4.4,
+   "arts": 7.1,
+   "sports": 1.4,
+   "chill": 0.0,
+   "intro": "Detroit is a major metropolis in the U.S. state of Michigan that has had a profound impact on the world. From the advent of the automotive assembly line to the Motown sound, modern techno and rock music, Detroit continues to shape both American and global culture. The city has seen many of its historic buildings renovated, and is bustling with new developments and attractions that complement its world-class museums and theatres. After a long economic slump and decrease in population, Detroit has developed a reputation for crime and urban decline, but revitalization means that it is an exciting destination filled with technological advance and historic charm.",
+   "sights": []
+  },
+  "sanpedrosulahonduras": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "San Pedro Sula",
+   "beach": 1.7,
+   "night": 7.0,
+   "nature": 4.7,
+   "adventure": 1.7,
+   "food": 1.2,
+   "fashion": 5.8,
+   "history": 2.9,
+   "arts": 4.1,
+   "sports": 0.6,
+   "chill": 0.6,
+   "intro": "San Pedro Sula is in northern Honduras. It is the second largest city in Honduras after the capital Tegucigalpa. The focus of industry in Honduras, it is mostly a modern city (unlike more picturesque Comayagua, Tegucigalpa, etc.) It is a good base for entering the country and visiting other parts, and offers modern amenities.",
+   "sights": [
+    [
+     "see",
+     "Museum of Anthropology & History"
+    ],
+    [
+     "drink",
+     "Power Chicken"
+    ]
+   ]
+  },
+  "madeiraportugal": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Madeira",
+   "beach": 2.9,
+   "night": 0.6,
+   "nature": 2.3,
+   "adventure": 5.3,
+   "food": 0.0,
+   "fashion": 0.0,
+   "history": 2.9,
+   "arts": 3.5,
+   "sports": 1.2,
+   "chill": 0.0,
+   "intro": "Madeira is a sub-tropical archipelago in the Atlantic Ocean and is an autonomous region of Portugal. The archipelago is made up of two populated islands, Madeira and Porto Santo, and two groups of unpopulated islands called the and Selvagens Islands. Geographically in Africa, it is an ultra-peripheral region of the European Union. It is perhaps best known as the hometown of the Portuguese football (soccer) player Cristiano Ronaldo. Known worldwide as the Islands of eternal spring, Madeira, \"Ilha Jardim\" (Garden Island) or \"Pearl of the Atlantic\", has a mild climate throughout the entire year.",
+   "sights": [
+    [
+     "see",
+     "Cabo Girão"
+    ],
+    [
+     "see",
+     "São Vicente Caves"
+    ],
+    [
+     "see",
+     "Laurisilva of Madeira"
+    ]
+   ]
+  },
+  "managuanicaragua": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Managua",
+   "beach": 3.5,
+   "night": 2.7,
+   "nature": 4.3,
+   "adventure": 0.8,
+   "food": 0.6,
+   "fashion": 0.6,
+   "history": 4.2,
+   "arts": 2.2,
+   "sports": 1.6,
+   "chill": 0.5,
+   "intro": "Managua is the capital and largest city of Nicaragua. A city that saw the death of Sandino, the rise of the Somozas, and their fall from power at the hand of the Sandinistas, Managua is full of history and the closest thing to a metropolis Nicaragua has. Ever threatened by earthquakes, Managua mostly lost its historical downtown in a 1972 quake, but is slowly gaining yet another face through the urban renewal policies of the current government. While many visitors to Nicaragua try to limit their time in the capital, you should not make the same mistake, as its theaters, museums, monuments, and historical remnants are quite worthwhile, to say nothing of the nightlife.",
+   "sights": [
+    [
+     "see",
+     "Old Cathedral of Managua"
+    ],
+    [
+     "see",
+     "Plaza de la Revolucion"
+    ],
+    [
+     "see",
+     "Museum National Palace of the Culture"
+    ],
+    [
+     "see",
+     "Monumento a Ruben Dario"
+    ],
+    [
+     "do",
+     "Dennis Martinez National Stadium"
+    ],
+    [
+     "do",
+     "Rubén Darío National Theatre"
+    ],
+    [
+     "do",
+     "Pharaoh's Casino"
+    ],
+    [
+     "drink",
+     "Art Cafe"
+    ]
+   ]
+  },
+  "cagliariitaly": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Cagliari",
+   "beach": 2.5,
+   "night": 0.6,
+   "nature": 0.0,
+   "adventure": 0.3,
+   "food": 0.6,
+   "fashion": 0.0,
+   "history": 7.0,
+   "arts": 4.1,
+   "sports": 1.0,
+   "chill": 0.0,
+   "intro": "Cagliari (Sardinian: Casteddu, \"castle\"; Latin: Caralis) is the capital city of the Italian island of Sardinia.",
+   "sights": [
+    [
+     "see",
+     "Cattedrale di Santa Maria di Castello"
+    ],
+    [
+     "see",
+     "Palazzo di Città"
+    ],
+    [
+     "see",
+     "Palazzo Regio"
+    ],
+    [
+     "see",
+     "Bastione di Saint Remy"
+    ],
+    [
+     "do",
+     "Museo Archeologico Nazionale di Cagliari"
+    ],
+    [
+     "do",
+     "Galleria Comunale d'Arte"
+    ],
+    [
+     "do",
+     "Museo d'Arte Siamese \"Stefano Cardu\""
+    ]
+   ]
+  },
+  "londonunitedkingdom": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "London",
+   "beach": 0.5,
+   "night": 4.1,
+   "nature": 0.4,
+   "adventure": 0.2,
+   "food": 0.3,
+   "fashion": 1.7,
+   "history": 3.5,
+   "arts": 5.1,
+   "sports": 0.9,
+   "chill": 0.1,
+   "intro": "Vibrant and truly multicultural, London is a megalopolis of people, ideas and frenetic energy. The capital and largest city of the United Kingdom sits on the River Thames in South-East England. Greater London has a population of a little over 9 million. Considered one of the world's leading \"global cities\", London remains an international capital of culture, music, education, fashion, politics, finance and trade.",
+   "sights": []
+  },
+  "naplesitaly": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Naples",
+   "beach": 0.3,
+   "night": 1.9,
+   "nature": 0.4,
+   "adventure": 0.3,
+   "food": 1.6,
+   "fashion": 0.5,
+   "history": 7.9,
+   "arts": 6.1,
+   "sports": 0.6,
+   "chill": 0.3,
+   "intro": "Naples (Italian: Napoli; Neapolitan: Napule) in Italy is an ancient port on the Mediterranean sea. With just short of a million citizens, is the third most populous municipality. Metropolitan Naples is one of Italy's largest metropolitan areas, at three million citizens.",
+   "sights": [
+    [
+     "see",
+     "Cappella Sansevero"
+    ],
+    [
+     "see",
+     "San Francesco di Paola"
+    ],
+    [
+     "see",
+     "Gesù Nuovo"
+    ],
+    [
+     "see",
+     "San Domenico Maggiore"
+    ],
+    [
+     "do",
+     "Real Teatro San Carlo"
+    ],
+    [
+     "do",
+     "Teatro Bellini"
+    ],
+    [
+     "do",
+     "Teatro Augusteo"
+    ],
+    [
+     "drink",
+     "Gran Caffè Gambrinus"
+    ],
+    [
+     "drink",
+     "Caffè Ciorfito"
+    ]
+   ]
+  },
+  "romeitaly": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Rome",
+   "beach": 0.5,
+   "night": 2.7,
+   "nature": 0.1,
+   "adventure": 1.0,
+   "food": 0.3,
+   "fashion": 2.2,
+   "history": 5.0,
+   "arts": 5.8,
+   "sports": 0.7,
+   "chill": 0.2,
+   "intro": "Rome (Italian and Latin: Roma), the 'Eternal City', is the capital and largest city of Italy and of the Lazio region. It's the famed city of the Roman Empire, the Seven Hills, La Dolce Vita, the Vatican City and Three Coins in the Fountain. Rome, as a millennia-long centre of power, culture and religion, was the centre of one of the greatest civilisations ever, and has exerted a huge influence over the world in its circa 2500 years of existence.",
+   "sights": [
+    [
+     "do",
+     "Estate Romana Festival"
+    ],
+    [
+     "do",
+     "White Night (Notte Bianca)"
+    ],
+    [
+     "do",
+     "Opera at Caracalla"
+    ]
+   ]
+  },
+  "amsterdamnetherlands": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Amsterdam",
+   "beach": 0.2,
+   "night": 1.7,
+   "nature": 0.6,
+   "adventure": 0.2,
+   "food": 0.7,
+   "fashion": 2.6,
+   "history": 2.2,
+   "arts": 10.7,
+   "sports": 1.4,
+   "chill": 0.4,
+   "intro": "Amsterdam is the capital of the Netherlands. It is known for the canals that cross the city, its impressive architecture, museums and art galleries, its notorious red light district, and more than 1,500 bridges. The city has earned the title of Venice of the North for a good reason: few other cities have intricate web of canals, exquisite architecture, and a staggering collection of over 1500 bridges weave an undeniable charm. Whether you're here for the rich cultural heritage, the vibrant nightlife, or the serene alleyways, Amsterdam's magnetic pull is universal.",
+   "sights": [
+    [
+     "do",
+     "Amsterdam Boats B.V."
+    ],
+    [
+     "do",
+     "Amsterdam Jewel Cruises"
+    ],
+    [
+     "do",
+     "Boaty Rent a Boat"
+    ]
+   ]
+  },
+  "maltamalta": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Valletta",
+   "beach": 0.0,
+   "night": 2.7,
+   "nature": 0.2,
+   "adventure": 0.4,
+   "food": 1.3,
+   "fashion": 1.5,
+   "history": 9.3,
+   "arts": 9.7,
+   "sports": 0.8,
+   "chill": 0.4,
+   "intro": "Valletta or Il-Belt is the capital of Malta. Historically built as harbour city to first capital, Valletta preserves much of its 16th-century architectural heritage built under the Hospitallers. Valletta was one of the earliest sites inscribed on the UNESCO World Heritage List.",
+   "sights": [
+    [
+     "see",
+     "St. John's Co Cathedral"
+    ],
+    [
+     "see",
+     "Belfrey Tour"
+    ],
+    [
+     "see",
+     "Works by Caravaggio"
+    ],
+    [
+     "see",
+     "Palace of the Grand Masters"
+    ],
+    [
+     "do",
+     "Coastal Walk"
+    ],
+    [
+     "do",
+     "St. George's Square"
+    ],
+    [
+     "do",
+     "Audio Guide"
+    ],
+    [
+     "drink",
+     "Trabuxu Wine Bar"
+    ],
+    [
+     "drink",
+     "Rampila Restaurant and Wine bar"
+    ]
+   ]
+  },
+  "cataniaitaly": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Catania",
+   "beach": 1.3,
+   "night": 1.9,
+   "nature": 1.5,
+   "adventure": 0.0,
+   "food": 0.3,
+   "fashion": 0.6,
+   "history": 3.6,
+   "arts": 4.7,
+   "sports": 0.5,
+   "chill": 0.5,
+   "intro": "Catania is a city of 310,000 people (2019) on the eastern coast of Sicily at the foot of Mount Etna, the biggest volcano in Europe. It is the second largest city in Sicily with the metropolitan area reaching one million inhabitants, a major transport hub, economic centre and a university city where you will enjoy a busy downtown and an active nightlife. Catania is also well known for its particular baroque architecture and urban design (the downtown area is a World Heritage Site, along with all the Val di Noto area), consequences of the great earthquake of 1693 after which the city had to be rebuilt, like most of eastern Sicily.",
+   "sights": [
+    [
+     "see",
+     "Piazza del Duomo"
+    ],
+    [
+     "see",
+     "Cattedrale di Sant'Agata"
+    ],
+    [
+     "see",
+     "Museo Diocesano"
+    ],
+    [
+     "see",
+     "Palazzo degli Elefanti"
+    ],
+    [
+     "do",
+     "Via Etnea"
+    ],
+    [
+     "do",
+     "EtnaWay"
+    ],
+    [
+     "do",
+     "Federico II"
+    ],
+    [
+     "drink",
+     "Grammazita"
+    ],
+    [
+     "drink",
+     "Vermut"
+    ]
+   ]
+  },
+  "florenceitaly": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Florence",
+   "beach": 0.0,
+   "night": 2.6,
+   "nature": 0.1,
+   "adventure": 1.4,
+   "food": 0.3,
+   "fashion": 1.4,
+   "history": 6.0,
+   "arts": 6.1,
+   "sports": 0.6,
+   "chill": 0.7,
+   "intro": "Florence (Italian: Firenze) is the capital of the region of Tuscany in Italy, with a population of about 367,000 (2022). The city is a cultural, artistic and architectural gem, and is inscribed on the UNESCO World Heritage list. The birthplace of the Italian Renaissance, Florence was the home to powerful families, creative geniuses and scientific masterminds who left their legacies in the city's many museums and art galleries. The city also has a very rich literary history, being the birthplace of the famous poet Dante, and standard Italian today is primarily based on the dialect of Tuscan spoken in Florence.",
+   "sights": [
+    [
+     "see",
+     "Santa Maria del Fiore"
+    ],
+    [
+     "see",
+     "Giotto's Tower"
+    ],
+    [
+     "see",
+     "Baptistery"
+    ],
+    [
+     "see",
+     "Museo dell'Opera del Duomo"
+    ],
+    [
+     "do",
+     "Enjoy the view from the Piazzale Michelangelo"
+    ],
+    [
+     "do",
+     "Firenze Rafting"
+    ],
+    [
+     "do",
+     "Impruneta spa"
+    ],
+    [
+     "drink",
+     "La Cite"
+    ],
+    [
+     "drink",
+     "Enoteca Le volpi e l'Uva"
+    ]
+   ]
+  },
+  "frankfurtgermany": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Frankfurt",
+   "beach": 0.0,
+   "night": 2.4,
+   "nature": 0.9,
+   "adventure": 0.7,
+   "food": 0.0,
+   "fashion": 2.4,
+   "history": 3.6,
+   "arts": 8.9,
+   "sports": 0.3,
+   "chill": 0.3,
+   "intro": "Frankfurt (German, and sometimes in English: Frankfurt am Main) is the largest city in the German state of Hesse, and is considered the business and financial centre of Germany. It is the fifth largest city in Germany after Berlin, Hamburg, Munich and Cologne. The city is known for its modern skyline, and for hosting the headquarters of the European Central Bank, the Deutsche Börse stock exchange and numerous German financial services companies. Furthermore, it hosts some of the world's most important trade shows, such as the Frankfurt Auto Show and the Frankfurt Book Fair.",
+   "sights": [
+    [
+     "see",
+     "Historic Half-timbered Houses"
+    ],
+    [
+     "see",
+     "Goetheturm"
+    ],
+    [
+     "see",
+     "Frankfurter Zoo"
+    ],
+    [
+     "see",
+     "Höchst Old Town"
+    ],
+    [
+     "do",
+     "The Dresden Frankfurt Dance Company"
+    ],
+    [
+     "do",
+     "River cruises along the Main River"
+    ],
+    [
+     "do",
+     "Goethe Institut"
+    ]
+   ]
+  },
+  "calicolombia": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Cali",
+   "beach": 3.3,
+   "night": 9.3,
+   "nature": 1.3,
+   "adventure": 2.0,
+   "food": 0.5,
+   "fashion": 4.3,
+   "history": 3.0,
+   "arts": 3.0,
+   "sports": 1.0,
+   "chill": 0.3,
+   "intro": "Cali is a city in southwestern Colombia, capital of the Valle del Cauca department. It has about 2 million inhabitants and is a significant industrial and commercial center.",
+   "sights": [
+    [
+     "see",
+     "St. Peter the Apostle Cathedral"
+    ],
+    [
+     "see",
+     "The River Cat statue"
+    ],
+    [
+     "do",
+     "Motolombia"
+    ],
+    [
+     "drink",
+     "Blues Brothers Bar"
+    ],
+    [
+     "drink",
+     "La Matraca"
+    ]
+   ]
+  },
+  "reykjavikiceland": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Reykjavík",
+   "beach": 0.5,
+   "night": 5.4,
+   "nature": 1.4,
+   "adventure": 0.6,
+   "food": 0.7,
+   "fashion": 1.1,
+   "history": 2.6,
+   "arts": 8.3,
+   "sports": 0.5,
+   "chill": 1.4,
+   "intro": "Reykjavík is the capital of and largest city in Iceland and with an urban area population of around 233,000 (2019), it is the home to two-thirds of Iceland's population. It is the centre of culture and life of the Icelandic people, and is one of the focal points of tourism in Iceland. The city is spread out, and has sprawling suburbs. The city centre, however, is a very small area characterised by eclectic and colourful houses, with good shopping, dining and drinking. Reykjavik has the distinction of being the world's northernmost capital city of a UN member state, though its winters are surprisingly mild for a city of its latitude.",
+   "sights": [
+    [
+     "see",
+     "Tjörnin"
+    ],
+    [
+     "see",
+     "Austurvöllur"
+    ],
+    [
+     "see",
+     "Klambratún"
+    ],
+    [
+     "see",
+     "Reykjavík Botanical Gardens"
+    ],
+    [
+     "do",
+     "Nordic House"
+    ],
+    [
+     "do",
+     "National Theatre of Iceland"
+    ],
+    [
+     "do",
+     "Reykjavík City Theatre"
+    ],
+    [
+     "drink",
+     "Den Danske Kro"
+    ],
+    [
+     "drink",
+     "The English Pub"
+    ]
+   ]
+  },
+  "oslonorway": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Oslo",
+   "beach": 0.5,
+   "night": 2.8,
+   "nature": 2.3,
+   "adventure": 4.1,
+   "food": 0.0,
+   "fashion": 1.3,
+   "history": 3.7,
+   "arts": 6.7,
+   "sports": 0.5,
+   "chill": 0.0,
+   "intro": "Oslo is Norway's capital and largest city, with 700,000 citizens in the city proper and about 1.5 million inhabitants in greater Oslo. It is in the East of the country in the Oslofjorden fjord, extending over an inlet of the Skagerrak strait. It is spaciously laid out and surrounded by green hills and mountains and includes 40 islands and 343 lakes. Oslo offers ski slopes for alpine skiing and ski trails for cross-country skiing in the winter. In the summer, the temperature in Oslo may make it comfortable to swim. There are several well-visited beach resorts. Oslo is one of the world's northernmost capitals and so gets only 6 hours of sunlight in the winter.",
+   "sights": [
+    [
+     "see",
+     "Viking Ship Museum and Historical Museum"
+    ],
+    [
+     "do",
+     "Øyafestivalen"
+    ],
+    [
+     "do",
+     "by:Larm"
+    ],
+    [
+     "do",
+     "Findings"
+    ]
+   ]
+  },
+  "sevillespain": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Seville",
+   "beach": 0.1,
+   "night": 3.7,
+   "nature": 0.0,
+   "adventure": 0.1,
+   "food": 2.6,
+   "fashion": 1.4,
+   "history": 7.5,
+   "arts": 4.2,
+   "sports": 0.9,
+   "chill": 0.3,
+   "intro": "Seville (Spanish: Sevilla) is Andalusia's capital. With heritage from the Arabs and from the Age of Discovery, as well as the flamenco scene, Seville is a diverse destination. Tourist facilities are top-notch and the city is buzzing with festivals, color and a thriving nightlife scene.",
+   "sights": [
+    [
+     "see",
+     "Cathedral"
+    ],
+    [
+     "see",
+     "Real Alcázar"
+    ],
+    [
+     "see",
+     "Hospital de los Venerables"
+    ],
+    [
+     "see",
+     "Torre del Oro"
+    ],
+    [
+     "do",
+     "Museo del Baile Flamenco"
+    ],
+    [
+     "do",
+     "La Casa del Flamenco"
+    ],
+    [
+     "do",
+     "La Carbonería"
+    ],
+    [
+     "drink",
+     "Parcería Café"
+    ],
+    [
+     "drink",
+     "Utopía Café"
+    ]
+   ]
+  },
+  "veracruzmexico": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Veracruz",
+   "beach": 3.7,
+   "night": 3.1,
+   "nature": 0.6,
+   "adventure": 5.5,
+   "food": 2.1,
+   "fashion": 0.0,
+   "history": 6.7,
+   "arts": 2.1,
+   "sports": 0.6,
+   "chill": 0.3,
+   "intro": "Veracruz is a large city in the state of Veracruz in Central Mexico. The locals call their city \"Puerto\" (port) to differentiate the city from the state of Veracruz. The Port of Veracruz remains the core of its economy. It is also famous for its nightlife, and its spacious downtown area near the harbor (zocalo) comes alive with music and dancing with a strong Cuban influence. Highlights are the annual carnival celebrations around February when the party atmosphere is particularly raucous and hotel rooms become difficult to find.",
+   "sights": [
+    [
+     "see",
+     "San Juan de Ulúa Castle"
+    ],
+    [
+     "see",
+     "Casa Museo de Agustín Lara"
+    ],
+    [
+     "see",
+     "Zocalo de Veracruz"
+    ],
+    [
+     "see",
+     "Museum of the City"
+    ],
+    [
+     "do",
+     "Carnival"
+    ],
+    [
+     "do",
+     "Aquarium"
+    ],
+    [
+     "do",
+     "Playa Villa de Mar"
+    ],
+    [
+     "drink",
+     "Bar Titos"
+    ],
+    [
+     "drink",
+     "La Parroquia de Veracruz"
+    ]
+   ]
+  },
+  "tobagotrinidadtobago": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Tobago",
+   "beach": 26.1,
+   "night": 5.2,
+   "nature": 9.1,
+   "adventure": 2.6,
+   "food": 0.0,
+   "fashion": 0.0,
+   "history": 1.3,
+   "arts": 3.9,
+   "sports": 2.6,
+   "chill": 0.0,
+   "intro": "Tobago is one of the two islands that comprise the Caribbean nation of Trinidad and Tobago.",
+   "sights": [
+    [
+     "do",
+     "Nylon Pool"
+    ],
+    [
+     "do",
+     "Pigeon Point"
+    ],
+    [
+     "do",
+     "Englishman's Bay"
+    ]
+   ]
+  },
+  "queretaromexico": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Querétaro",
+   "beach": 0.0,
+   "night": 4.2,
+   "nature": 0.3,
+   "adventure": 0.0,
+   "food": 2.4,
+   "fashion": 4.5,
+   "history": 8.1,
+   "arts": 4.8,
+   "sports": 3.3,
+   "chill": 0.9,
+   "intro": "Querétaro is a city in Central Mexico. It is the capital of the state of Querétaro. Its historic center is a UNESCO World Heritage Site and the city is notable for the many ornate civil and religious Baroque monuments from its golden age in the 17th and 18th centuries.",
+   "sights": [
+    [
+     "see",
+     "Teatro de la República"
+    ],
+    [
+     "see",
+     "Palacio del Gobierno del Estado"
+    ],
+    [
+     "see",
+     "Palacio Municipal"
+    ],
+    [
+     "see",
+     "Templo de Santa Clara"
+    ],
+    [
+     "do",
+     "Parque Ecologico Joya-La Barreta"
+    ],
+    [
+     "do",
+     "Estadio Corregidora"
+    ],
+    [
+     "drink",
+     "Pluma Lounge Cafe"
+    ],
+    [
+     "drink",
+     "Hank's Querétaro"
+    ]
+   ]
+  },
+  "lyonfrance": {
+   "checked": "2026-12-28",
+   "n": 2,
+   "v": "Lyon",
+   "beach": 0.2,
+   "night": 2.7,
+   "nature": 0.7,
+   "adventure": 1.4,
+   "food": 1.4,
+   "fashion": 1.2,
+   "history": 3.2,
+   "arts": 8.0,
+   "sports": 0.5,
+   "chill": 0.2,
+   "intro": "Lyon is the capital of the French administrative region of Auvergne-Rhône-Alpes. A city of half a million, Lyon alone is the country's third-largest city, but its metropolitan area is only second in population to Paris. Lyon is mostly known as the gastronomic epicentre of France, with one of the highest concentrations of restaurants per capita in the country. Lyon was a Roman provincial capital and thus has extensive Roman ruins. Architecture in old Lyon ranges from 12th century to modern, and is primarily influenced by its position in the Renaissance as a centre of silk production.",
+   "sights": [
+    [
+     "see",
+     "St Jean Cathedral"
+    ],
+    [
+     "see",
+     "St Jean archaeological garden"
+    ],
+    [
+     "see",
+     "Traboules"
+    ],
+    [
+     "see",
+     "Renaissance courtyards"
+    ],
+    [
+     "do",
+     "Auditorium"
+    ],
+    [
+     "do",
+     "Transbordeur"
+    ],
+    [
+     "do",
+     "Ninkasi"
+    ],
+    [
+     "drink",
+     "Kelly's Pub"
+    ],
+    [
+     "drink",
+     "Paddy's Corner"
     ]
    ]
   }
