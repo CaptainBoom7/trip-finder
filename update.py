@@ -2,11 +2,11 @@
 """Refresh prices.json from Google Flights and Google Hotels through SerpApi. Standard library only.
 
   SERPAPI_KEY=... python3 update.py     refresh once
-  PEXELS_KEY=... python3 update.py --photos   add Pexels photos for places that have none, or old ones
+  UNSPLASH_KEY=... python3 update.py --photos add Unsplash photos for places that have none, or old ones
   python3 update.py --card                    make card.png and caption.txt: today's best trip, ready to post
   python3 update.py --serve             refresh if older than 20 hours, then open the site on this computer
 
-The keys are read from SERPAPI_KEY and PEXELS_KEY, or from ~/.trip-finder-key and ~/.trip-finder-pexels, never from this folder.
+The keys are read from SERPAPI_KEY and UNSPLASH_KEY, or from ~/.trip-finder-key and ~/.trip-finder-unsplash, never from this folder.
 """
 import csv, re, datetime as dt, json, os, pathlib, statistics, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 
@@ -233,7 +233,7 @@ def refresh():
     print(f"{len(fresh)} fares refreshed, {len(trips)} places listed, {ok} of {len(wide) + len(turn)} fare searches worked. " + "; ".join(notes))
 
 
-PX = os.environ.get("PEXELS_URL", "https://api.pexels.com")
+UX = os.environ.get("UNSPLASH_URL", "https://api.unsplash.com")
 PARTY = set("cancun puntacana miami lasvegas neworleans nashville montreal barcelona berlin amsterdam eivissa ibiza mykonos budapest prague lisbon madrid "
             "london dublin playadelcarmen tulum puertovallarta cabosanlucas sanjosedelcabo montegobay negril nassau havana panamacity cartagena medellin "
             "riodejaneiro buenosaires saopaulo bangkok phuket denpasar seoul tokyo dubai telaviv belgrade split krakow athens newyork losangeles chicago "
@@ -247,22 +247,22 @@ PEOPLE = re.compile(r"\b(woman|women|man|men|girl|boy|couple|portrait|selfie|mod
 NIGHT = re.compile(r"night|club|\bbars?\b|\bpubs?\b|party|neon|concert|festival|\bdj\b|disco|crowd|lights", re.I)
 
 
-def pexels(q, k):
-    req = urllib.request.Request(f"{PX}/v1/search?" + urllib.parse.urlencode({"query": q, "orientation": "landscape", "per_page": 40}),
-                                 headers={"Authorization": k, "User-Agent": "trip-finder/1.0"})
+def unsplash(q, k):
+    req = urllib.request.Request(f"{UX}/search/photos?" + urllib.parse.urlencode({"query": q, "orientation": "landscape", "per_page": 30, "content_filter": "high"}),
+                                 headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1", "User-Agent": "trip-finder/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
-            return json.load(r).get("photos", [])
+            return json.load(r).get("results", [])
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Pexels said {e.code}" + (" (check the PEXELS_KEY secret)" if e.code in (401, 403) else " (hourly limit)" if e.code == 429 else ""))
+        raise RuntimeError(f"Unsplash said {e.code}" + (" (check the UNSPLASH_KEY secret)" if e.code in (401, 403) else " (hourly limit)" if e.code == 429 else ""))
 
 
 def photos():
-    """Professional, free-to-use photos from Pexels for each place: scenery first, a nightlife shot for party cities."""
-    f = pathlib.Path.home() / ".trip-finder-pexels"
-    k = os.environ.get("PEXELS_KEY", "").strip() or (f.read_text().strip() if f.exists() else "")
+    """Professional, free-to-use photos from Unsplash for each place: scenery first, a nightlife shot for party cities."""
+    f = pathlib.Path.home() / ".trip-finder-unsplash"
+    k = os.environ.get("UNSPLASH_KEY", "").strip() or (f.read_text().strip() if f.exists() else "")
     if not k:
-        sys.exit("No Pexels key. Add the PEXELS_KEY secret on GitHub, or save the key in ~/.trip-finder-pexels.")
+        sys.exit("No Unsplash key. Add the UNSPLASH_KEY secret on GitHub, or save the key in ~/.trip-finder-unsplash.")
     c, d, today = load(ROOT / "config.json"), load(OUT), dt.date.today()
     have, old = d.get("photos", {}), (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat()
     off = lambda t: 1 - t["price"] / t["usual"] if t.get("usual") else 0
@@ -282,18 +282,19 @@ def photos():
         if calls >= limit:
             break
         hint = norm(where or co) if home and want in SAME_NAME else ""
-        fits = lambda x: want in norm(f"{x.get('alt') or ''} {x.get('url', '')}") and (not hint or hint in norm(f"{x.get('alt') or ''} {x.get('url', '')}")) \
-            and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4
-        text = lambda x: f"{x.get('alt') or ''} {x.get('url', '')}"
+        text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
+                                   *[t.get("title", "") for t in x.get("tags") or []]])
+        fits = lambda x: want in norm(text(x)) and (not hint or hint in norm(text(x))) and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4 \
+            and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/")
         try:
             calls += 1
-            got = [x for x in pexels(f"{name} {where or co}", k) if fits(x)]
+            got = [x for x in unsplash(f"{name} {where or co}", k) if fits(x)]
             got.sort(key=lambda x: (2 if SCENE.search(text(x)) else 0) - (3 if PEOPLE.search(text(x)) else 0), reverse=True)
             pick = [x for x in got if not PEOPLE.search(text(x)) or SCENE.search(text(x))][:4]
             if want in PARTY and calls < limit:
                 calls += 1
                 ids = {x["id"] for x in pick}
-                night = [x for x in pexels(f"{name} nightlife", k) if fits(x) and NIGHT.search(text(x)) and x["id"] not in ids]
+                night = [x for x in unsplash(f"{name} nightlife", k) if fits(x) and NIGHT.search(text(x)) and x["id"] not in ids]
                 pick[1:1] = night[:1]
                 pick = pick[:5]
         except RuntimeError as e:
@@ -302,7 +303,8 @@ def photos():
         except (urllib.error.URLError, TimeoutError, ValueError) as e:
             print(f"Photos for {p}: {e}")
             continue
-        have[norm(p + co)] = {"checked": today.isoformat(), "p": [[x["id"], (x.get("photographer") or "")[:40], x.get("avg_color") or ""] for x in pick]}
+        have[norm(p + co)] = {"checked": today.isoformat(), "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
+                                                           (x.get("user") or {}).get("username") or ""] for x in pick]}
         done += 1
     d["photos"] = have
     tmp = OUT.with_suffix(".tmp")
@@ -345,7 +347,7 @@ def card():
     if pic(t):
         pid, credit = pic(t)[0][0], pic(t)[0][1]
         try:
-            req = urllib.request.Request(f"https://images.pexels.com/photos/{int(pid)}/pexels-photo-{int(pid)}.jpeg?auto=compress&cs=tinysrgb&w=1600",
+            req = urllib.request.Request(f"{pid}&w=1600&q=80&fm=jpg",
                                          headers={"User-Agent": "trip-finder/1.0"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 photo = Image.open(__import__("io").BytesIO(r.read()))
@@ -384,13 +386,13 @@ def card():
     dr.text((60, H - 82), "electivetravels.com", font=bold(38), fill=white)
     if credit:
         f = text(26)
-        dr.text((W - 60 - dr.textlength(f"Photo: {credit} / Pexels", font=f), H - 74), f"Photo: {credit} / Pexels", font=f, fill=(200, 196, 186))
+        dr.text((W - 60 - dr.textlength(f"Photo: {credit} / Unsplash", font=f), H - 74), f"Photo: {credit} / Unsplash", font=f, fill=(200, 196, 186))
     img.save(ROOT / "card.png")
     deal = f" That's {off(t)}% below the usual ${round(t['usual']):,}." if off(t) >= 15 else ""
     cap = (f"{home} to {place}, ${round(t['price']):,} return ({md(t['dep'])} to {md(t['ret'])}, {nights} nights).{deal}\n\n"
            f"The cheapest trip of the day, with where to stay and what to do there: electivetravels.com (link in bio). "
            f"Prices change fast; this one was seen {md(t.get('checked', today))}.\n\n"
-           + (f"Photo: {credit} / Pexels\n" if credit else "") + "#studenttravel #readingweek #cheapflights #toronto")
+           + (f"Photo: {credit} / Unsplash\n" if credit else "") + "#studenttravel #readingweek #cheapflights #toronto")
     (ROOT / "caption.txt").write_text(cap, "utf-8")
     print(f"Card made: {place}, ${round(t['price'])}")
 
