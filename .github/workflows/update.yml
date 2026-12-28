@@ -14,7 +14,7 @@ concurrency:
 jobs:
   site:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
@@ -33,12 +33,20 @@ jobs:
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python3 update.py
+      - name: Score places for what people like
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python3 update.py --tags
+      - name: Refresh the list of cities people can leave from
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python3 update.py --places
       - name: Save prices
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add prices.json history.csv
+          git add prices.json history.csv places.json 2>/dev/null || git add prices.json history.csv
           git diff --cached --quiet || git commit -m "Update prices"
           git pull --rebase
           git push
@@ -48,6 +56,7 @@ jobs:
       - name: Build site
         run: |
           mkdir -p _site && cp index.html prices.json config.json _site/
+          cp places.json _site/ 2>/dev/null || true
           cp card.png caption.txt _site/ 2>/dev/null || true
       - uses: actions/upload-pages-artifact@v5
       # GitHub sometimes cannot find the upload right away, so publishing gets three tries
