@@ -30,9 +30,12 @@
     "Mexico",
     "Central America"
   ],
-  "photo_searches_per_run": 45,
+  "photo_searches_per_run": 1500,
+  "photos_min": 5,
+  "photos_max": 8,
   "photos_refresh_days": 90,
   "site": {
+    "api": "",
     "email": "",
     "newsletter_url": "",
     "affiliates": {
@@ -57,6 +60,7 @@
       "selloffvacations.com": "",
       "redtag.ca": "",
       "itravel2000.com": ""
-    }
+    },
+    "_api_how": "Paste the web address of your Cloudflare worker here, like https://elective-api.yourname.workers.dev. It turns on prices from any city and trips with friends."
   }
 }

@@ -2,7 +2,9 @@
 """Refresh prices.json from Google Flights and Google Hotels through SerpApi. Standard library only.
 
   SERPAPI_KEY=... python3 update.py     refresh once
-  UNSPLASH_KEY=... python3 update.py --photos add Unsplash photos for places that have none, or old ones
+  UNSPLASH_KEY=... python3 update.py --photos add Unsplash photos (5 to 8 a place) for places that have too few, or old ones
+  python3 update.py --tags                    score each place for beaches, nightlife, nature and more, from Wikivoyage
+  python3 update.py --places                  write places.json: every city with an airport, for "leaving from"
   python3 update.py --card                    make card.png and caption.txt: today's best trip, ready to post
   python3 update.py --serve             refresh if older than 20 hours, then open the site on this computer
 
@@ -244,73 +246,206 @@ SAME_NAME = set("london windsor kingston paris hamilton cambridge sydney victori
 SCENE = re.compile(r"beach|night|skyline|cityscape|aerial|drone|sunset|sunrise|dusk|panoram|view|coast|bay\b|harbou?r|marina|old town|street|plaza|square|island|"
                    r"mountain|lake|waterfall|cliff|ocean|sea\b|lagoon|resort|pool|neon|lights|bridge|downtown|tower|castle|palace|temple|ruins|market", re.I)
 PEOPLE = re.compile(r"\b(woman|women|man|men|girl|boy|couple|portrait|selfie|model|posing|bride|groom|child|kid|baby|person|people)\b", re.I)
+BAD = re.compile(r"airport|terminal|airplane|aeroplane|\bplanes?\b|aircraft|runway|(?<!neon )\bsigns?\b|signage|logo|\bmaps?\b|menu|document|passport|ticket|screenshot|\btext\b|poster|flag\b", re.I)  # not what sells a trip
 NIGHT = re.compile(r"night|club|\bbars?\b|\bpubs?\b|party|neon|concert|festival|\bdj\b|disco|crowd|lights", re.I)
 
 
 def unsplash(q, k):
+    """One Unsplash search: (results, searches left this hour, hourly limit)."""
     req = urllib.request.Request(f"{UX}/search/photos?" + urllib.parse.urlencode({"query": q, "orientation": "landscape", "per_page": 30, "content_filter": "high"}),
                                  headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1", "User-Agent": "trip-finder/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
-            return json.load(r).get("results", [])
+            h = r.headers
+            return json.load(r).get("results", []), int(h.get("X-Ratelimit-Remaining") or 99), int(h.get("X-Ratelimit-Limit") or 50)
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Unsplash said {e.code}" + (" (check the UNSPLASH_KEY secret)" if e.code in (401, 403) else " (hourly limit)" if e.code == 429 else ""))
 
 
 def photos():
-    """Professional, free-to-use photos from Unsplash for each place: scenery first, a nightlife shot for party cities."""
+    """At least 5 professional, free-to-use photos from Unsplash per place: scenery first, a nightlife shot for party cities."""
     f = pathlib.Path.home() / ".trip-finder-unsplash"
     k = os.environ.get("UNSPLASH_KEY", "").strip() or (f.read_text().strip() if f.exists() else "")
     if not k:
         sys.exit("No Unsplash key. Add the UNSPLASH_KEY secret on GitHub, or save the key in ~/.trip-finder-unsplash.")
     c, d, today = load(ROOT / "config.json"), load(OUT), dt.date.today()
-    have, old = d.get("photos", {}), (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat()
+    have = d.get("photos", {})
+    old, retry = (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat(), (today - dt.timedelta(7)).isoformat()
+    want_n, keep_n = c.get("photos_min", 5), c.get("photos_max", 8)
     off = lambda t: 1 - t["price"] / t["usual"] if t.get("usual") else 0
     places = [(t["place"], t["country"], "") for t in sorted(d["trips"], key=lambda t: (-(off(t) >= .15), t["price"]))]
     places += [(t["place"], t["country"], t.get("where", "")) for t in d.get("ground", {}).get("trips", [])]
     places += [(x["place"], x["country"], "") for x in d.get("sellers", []) + list(d.get("packs", {}).values())]
     todo, seen = [], set()
     for p, co, where in places:
-        kk = norm(p + co)
-        if kk not in seen and (kk not in have or have[kk]["checked"] < old):
+        kk, h = norm(p + co), have.get(norm(p + co))
+        if kk not in seen and (not h or h.get("n") != 2 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry)):
             seen.add(kk)
             todo.append((p, co, where))
-    calls, limit, done = 0, c.get("photo_searches_per_run", 150), 0
+    todo.sort(key=lambda x: len((have.get(norm(x[0] + x[1])) or {}).get("p", [])) >= 3)  # places with no photos at all first
+    cap, calls, left, limit, done = c.get("photo_searches_per_run", 4000), 0, 99, 50, 0
+    text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
+                               *[t.get("title", "") for t in x.get("tags") or []]])
     for p, co, where in todo:
+        if calls >= cap or left <= 1:
+            break
         name = p.split(",")[0].strip()
         want, home = norm(name), co in ("Canada", "United States")
-        if calls >= limit:
-            break
         hint = norm(where or co) if home and want in SAME_NAME else ""
-        text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
-                                   *[t.get("title", "") for t in x.get("tags") or []]])
         fits = lambda x: want in norm(text(x)) and (not hint or hint in norm(text(x))) and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4 \
-            and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/photo-")
+            and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/photo-") and not BAD.search(text(x))
+        party = want in PARTY and not (home and want in SAME_NAME)
+        queries = [f"{name} {where or co}"] + ([f"{name} nightlife"] if party else []) + [f"{name} {hint or 'city'}", f"{name} {hint} travel".replace("  ", " ")]
+        got, night, ids = [], [], set()
         try:
-            calls += 1
-            got = [x for x in unsplash(f"{name} {where or co}", k) if fits(x)]
-            got.sort(key=lambda x: (2 if SCENE.search(text(x)) else 0) - (3 if PEOPLE.search(text(x)) else 0), reverse=True)
-            pick = [x for x in got if not PEOPLE.search(text(x)) or SCENE.search(text(x))][:4]
-            if want in PARTY and calls < limit:
+            for i, q in enumerate(queries):
+                if (i and len(got) + len(night) >= keep_n and "nightlife" not in q) or calls >= cap or left <= 1:
+                    break
                 calls += 1
-                ids = {x["id"] for x in pick}
-                night = [x for x in unsplash(f"{name} nightlife", k) if fits(x) and NIGHT.search(text(x)) and x["id"] not in ids]
-                pick[1:1] = night[:1]
-                pick = pick[:5]
+                res, left, limit = unsplash(q, k)
+                for x in res:
+                    if x["id"] in ids or not fits(x):
+                        continue
+                    ids.add(x["id"])
+                    (night if "nightlife" in q and NIGHT.search(text(x)) else got).append(x)
         except RuntimeError as e:
             print(f"Photos stopped after {done} places: {e}")
             break
         except (urllib.error.URLError, TimeoutError, ValueError) as e:
             print(f"Photos for {p}: {e}")
             continue
-        have[norm(p + co)] = {"checked": today.isoformat(), "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
+        got.sort(key=lambda x: (2 if SCENE.search(text(x)) else 0) - (3 if PEOPLE.search(text(x)) else 0), reverse=True)
+        pick, by = [], {}
+        for x in [y for y in got if not PEOPLE.search(text(y)) or SCENE.search(text(y))] + [y for y in got if PEOPLE.search(text(y)) and not SCENE.search(text(y))]:
+            u = (x.get("user") or {}).get("username", "")
+            if by.get(u, 0) < 3:  # no more than 3 photos from one photographer
+                by[u] = by.get(u, 0) + 1
+                pick.append(x)
+        pick[1:1] = night[:2]
+        pick = pick[:keep_n]
+        if limit > 50:  # production keys: tell Unsplash each photo is used, as its API guidelines ask
+            for x in pick:
+                if calls >= cap or left <= 1:
+                    break
+                try:
+                    calls += 1
+                    urllib.request.urlopen(urllib.request.Request((x.get("links") or {}).get("download_location", ""),
+                                           headers={"Authorization": f"Client-ID {k}", "User-Agent": "trip-finder/1.0"}), timeout=20).close()
+                except (urllib.error.URLError, ValueError, TimeoutError):
+                    pass
+        have[norm(p + co)] = {"checked": today.isoformat(), "n": 2, "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
                                                            (x.get("user") or {}).get("username") or ""] for x in pick]}
         done += 1
     d["photos"] = have
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
     tmp.replace(OUT)
-    print(f"Photos: {done} places checked with {calls} searches, {sum(1 for v in have.values() if v['p'])} of {len(have)} places have photos.")
+    full = sum(1 for v in have.values() if len(v["p"]) >= want_n)
+    print(f"Photos: {done} places checked with {calls} calls ({left} left this hour). {full} of {len(have)} places have {want_n}+ photos.")
+
+
+TAGS = {"beach": r"beach|snorkel|surf|lagoon|coral reef|seaside",
+        "night": r"nightlife|nightclub|\bclubs?\b|\bbars?\b|\bpubs?\b|party|cocktail|rooftop|dj\b",
+        "nature": r"national park|waterfall|\blakes?\b|forest|wildlife|scenic|canyon|volcano|glacier|botanical",
+        "adventure": r"hik(?:e|ing)|trek|zip.?line|rafting|kayak|scuba|div(?:e|ing)\b|climb|paraglid|bungee|canyoning|\bski|snowboard|surf lesson",
+        "food": r"street food|food market|cuisine|tapas|taco|bakery|food tour|winery|brewery|night market",
+        "fashion": r"shopping|boutique|fashion|designer|\bmalls?\b|outlet|vintage|department store",
+        "history": r"histor|ruins|castle|ancient|colonial|old town|cathedral|unesco|palace|fortress",
+        "arts": r"museum|galler|live music|concert|festival|theatre|theater|street art|opera",
+        "sports": r"stadium|football|soccer|baseball|hockey|basketball|\bgolf|tennis|\barena\b",
+        "chill": r"\bspa\b|hot spring|yoga|relax|wellness|thermal|massage|hammock"}
+
+
+def interest(w):
+    """How much a Wikivoyage guide talks about each interest: hits per 10,000 characters (index.html, tagsOf, does the same)."""
+    w = re.sub(r"<!--.*?-->", "", w, flags=re.S).lower()
+    n = max(len(w), 4000) / 1e4
+    return {t: round(len(re.findall(rx, w)) / n, 1) for t, rx in TAGS.items()}
+
+
+def tags():
+    """Interest scores (beaches, nightlife, nature...) for every place, from its Wikivoyage guide. No key needed."""
+    d, today = load(OUT), dt.date.today()
+    have, old = d.get("tags", {}), (today - dt.timedelta(120)).isoformat()
+    ap = json.loads(re.search(r"const AP=(\{.*?\});", (ROOT / "index.html").read_text("utf-8")).group(1))
+    seen, todo = set(), []
+    for t in d["trips"] + d.get("ground", {}).get("trips", []):
+        kk = norm(t["place"] + t["country"])
+        if kk in seen or (kk in have and have[kk].get("checked", "") >= old):
+            continue
+        seen.add(kk)
+        a = (ap.get(kk) or "").split(":")
+        city, st = ((a[1] if len(a) > 1 else "").split(", ") + [""])[:2]
+        p = re.sub(r" (Municipality|Province)$", "", t["place"].split(",")[0])
+        home = t["country"] in ("Canada", "United States")
+        cand = ([f"{city} ({st})"] if st else []) + ([f"{p} ({t.get('where')})"] if t.get("where") else []) + [f"{p} ({t['country']})"]
+        cand += [] if home and (st or t.get("where")) else [p]
+        todo.append((kk, cand))
+    done = 0
+    for i in range(0, min(len(todo), 400), 10):
+        part = todo[i:i + 10]
+        names = sorted({n for _, c in part for n in c})
+        q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2, "redirects": 1, "prop": "revisions|pageprops",
+                                    "rvprop": "content", "rvslots": "main", "ppprop": "disambiguation", "titles": "|".join(names)})
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"https://en.wikivoyage.org/w/api.php?{q}", headers={"User-Agent": "trip-finder/1.0 (Elective Travels)"}), timeout=60) as r:
+                j = json.load(r)["query"]
+        except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as e:
+            print(f"Tags stopped: {e}")
+            break
+        go = {x["from"]: x["to"] for x in j.get("normalized", []) + j.get("redirects", [])}
+        page = {x["title"]: x for x in j.get("pages", [])}
+        for kk, cand in part:
+            cut_off = False
+            for n in cand:
+                for _ in range(4):
+                    n = go.get(n, n)
+                x = page.get(n)
+                if not x or x.get("missing") or x.get("pageprops"):
+                    continue
+                body = (x.get("revisions") or [{}])[0].get("slots", {}).get("main", {}).get("content", "")
+                if not x.get("revisions"):
+                    cut_off = True  # the answer was too big and left this page out: try again next run
+                elif len(body) > 3000:
+                    have[kk] = {"checked": today.isoformat(), "v": x["title"], **interest(body)}
+                    done += 1
+                    break
+            else:
+                if not cut_off:
+                    have[kk] = {"checked": today.isoformat()}
+        time.sleep(1)
+    d["tags"] = have
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
+    tmp.replace(OUT)
+    print(f"Tags: {done} places scored, {sum(1 for v in have.values() if 'v' in v)} of {len(have)} have a guide.")
+
+
+def places():
+    """places.json: every city with an airport, so people can leave from anywhere. From Travelpayouts' free data files, no key needed."""
+    if (ROOT / "places.json").exists() and time.time() - (ROOT / "places.json").stat().st_mtime < 25 * 86400 and "--force" not in sys.argv:
+        return print("places.json is recent.")
+    grab = lambda n: json.load(urllib.request.urlopen(urllib.request.Request(f"https://api.travelpayouts.com/data/en/{n}.json", headers={"User-Agent": "trip-finder/1.0"}), timeout=120))
+    cities, countries = grab("cities"), grab("countries")
+    same = lambda s: norm(s.replace("&", "and").replace("’", "'"))
+    reg = {same(n): r for r, names in load(ROOT / "regions.json").items() for n in names}
+    reg.update({same(n): r for n, r in [("Turkey", "Middle East"), ("Russia", "Europe"), ("Belarus", "Europe"), ("Myanmar", "Asia"), ("Macau", "Asia"),
+                                       ("Czech Republic", "Europe"), ("Bosnia and Herzegovina", "Europe"), ("Ivory Coast", "Africa"), ("Cote d'Ivoire", "Africa"),
+                                       ("Andorra", "Europe"), ("Monaco", "Europe"), ("Cabo Verde", "Africa"), ("Republic of the Congo", "Africa"),
+                                       ("Democratic Republic of the Congo", "Africa"), ("Afghanistan", "Asia"), ("North Korea", "Asia"), ("Timor-Leste", "Asia")]})
+    cn = {x["code"]: ((x.get("name_translations") or {}).get("en") or x.get("name") or x["code"]) for x in countries}
+    out = []
+    for x in cities:
+        if not x.get("has_flightable_airport") or not x.get("code"):
+            continue
+        co = cn.get(x.get("country_code"), x.get("country_code") or "")
+        g = x.get("coordinates") or {}
+        out.append([x["code"], (x.get("name_translations") or {}).get("en") or x.get("name") or x["code"], co, reg.get(same(co), ""),
+                    round(g.get("lat") or 0, 2), round(g.get("lon") or 0, 2)])
+    out.sort(key=lambda r: r[1])
+    (ROOT / "places.json").write_text(json.dumps({"updated": dt.date.today().isoformat(), "fields": ["code", "name", "country", "region", "lat", "lon"], "c": out},
+                                                 ensure_ascii=False, separators=(",", ":")), "utf-8")
+    print(f"places.json: {len(out)} cities with airports.")
 
 
 KNOWN = {"New York": "NYC", "Los Angeles": "LAX", "San Francisco": "SFO", "Fort Lauderdale": "FLL", "West Palm Beach": "PBI",
@@ -412,4 +547,4 @@ def serve():
 
 
 if __name__ == "__main__":
-    photos() if "--photos" in sys.argv else card() if "--card" in sys.argv else serve() if "--serve" in sys.argv else refresh()
+    {"--photos": photos, "--card": card, "--serve": serve, "--tags": tags, "--places": places}.get(next((x for x in sys.argv[1:] if x.startswith("--") and x != "--force"), ""), refresh)()
