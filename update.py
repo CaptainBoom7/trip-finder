@@ -347,7 +347,12 @@ PARTY = set("cancun puntacana miami lasvegas neworleans nashville montreal barce
 SAME_NAME = set("london windsor kingston paris hamilton cambridge sydney victoria perth birmingham manchester dover athens rome florence waterloo "
                 "brunswick richmond berlin dublin toledo valencia cordoba stjohns saintjohn portland worcester montrose".split())  # places in Canada/US that share a famous name
 AMBIG = set("manta liberia regina victoria nice split bath reading mobile orange phoenix montrose worcester kingston hamilton florence santiago "
-            "georgetown concepcion salvador colon cordoba valencia trinidad".split())  # names that are also common words or other places: the photo must name the country too
+            "georgetown concepcion salvador colon cordoba valencia trinidad "
+            "terrace brandon charlotte cork david darwin deerlake flores gan goa augusta austin knock leon lima male palma savannah sal saba van "
+            "washington wellington windsor santafe princegeorge princerupert thunderbay grandeprairie whitehorse yellowknife goldcoast keywest "
+            "longbeach palmsprings portland perth naples venice granada merida durango colima nevis dominica grenada guam cairns queenstown "
+            "tours nancy side bend eagle aspen jackson buffalo columbus lincoln madison bristol derby hull jersey cochin kandy hue bologna kobe "
+            "midland amarillo eugene anchorage kodiak nelson napier adelaide mackay newcastle lancaster plymouth durham brest sunshinecoast".split())  # names that are also common words or other places: the photo must name the country too
 SCENE = re.compile(r"beach|night|skyline|cityscape|aerial|drone|sunset|sunrise|dusk|panoram|view|coast|bay\b|harbou?r|marina|old town|street|plaza|square|island|"
                    r"mountain|lake|waterfall|cliff|ocean|sea\b|lagoon|resort|pool|neon|lights|bridge|downtown|tower|castle|palace|temple|ruins|market", re.I)
 PEOPLE = re.compile(r"\b(woman|women|man|men|girl|boy|couple|portrait|selfie|model|posing|bride|groom|child|kid|baby|person|people)\b", re.I)
@@ -456,10 +461,17 @@ def photos():
         places += away(c, have)
     todo, seen = [], set()
     for p, co, where in places:
-        kk, h = norm(p + co), have.get(norm(p + co))
+        kk = norm(p + co)
         if kk in seen:
             continue
         seen.add(kk)
+        if norm(p.split(",")[0]) in AMBIG and not (cands.get(kk) or {}).get("a") and not (have.get(kk) or {}).get("a"):  # a common-word name searched before the stricter rule: drop photos nobody voted on, look again
+            if kk in cands or kk in main:
+                cc = cands.setdefault(kk, {"pg": 0, "c": []})
+                cc["c"], cc["pg"], cc["a"] = [x for x in cc.get("c", []) if pid(x[0]) in voted(kk)], 0, 1
+            if not reviewed(kk):
+                have.pop(kk, None)
+        h = have.get(kk)
         auto = (not approve or kk not in main) and not reviewed(kk) and (not h or h.get("n") != 3 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry))
         cc = cands.get(kk)  # photos for you to review: needed once per place, and again when you have voted on them all without 5 yeses
         more = (kk in main or cc is not None) and (cc is None or (not cc.get("c") and cc.get("pg", 1) < 8) or (reviewed(kk) and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", []))))
@@ -479,7 +491,8 @@ def photos():
         want, home = norm(name), co in ("Canada", "United States")
         state = ((ap.get(norm(p + co)) or "").split(":") + ["", ""])[1].split(", ")[1:2]
         hint = norm(state[0] if state else where or co) if want in SAME_NAME | AMBIG and (home or want in AMBIG) else ""
-        fits = lambda x: want in norm(text(x)) and (not hint or hint in norm(text(x))) and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4 \
+        hints = {h for h in (hint, norm(co), "usa" if co == "United States" else "") if h} if want in AMBIG else {hint} - {""}  # a common-word name: the photo must also name the state or country
+        fits = lambda x: want in norm(text(x)) and (not hints or any(h in norm(text(x)) for h in hints)) and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4 \
             and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/photo-") and not BAD.search(text(x)) \
             and not blocked(x["urls"]["raw"]) and lum(x.get("color")) >= .06
         party = want in PARTY and not (home and want in SAME_NAME)
@@ -515,7 +528,7 @@ def photos():
                   (x.get("links") or {}).get("download_location", ""), (x.get("alt_description") or x.get("description") or "")[:90]] for x in night + got]
         have_ids = {pid(x[0]) for x in old_c}
         if kk in main or kk in cands:  # other cities' places stay off your review list unless you started reviewing them
-            cands[kk] = {"pg": n, "c": (old_c + [x for x in new_c if pid(x[0]) not in have_ids and pid(x[0]) not in no])[:30]}
+            cands[kk] = {"pg": n, "c": (old_c + [x for x in new_c if pid(x[0]) not in have_ids and pid(x[0]) not in no])[:30], **({"a": 1} if want in AMBIG else {})}
         if not auto:
             done += 1
             continue
@@ -537,7 +550,7 @@ def photos():
                                            headers={"Authorization": f"Client-ID {k}", "User-Agent": "trip-finder/1.0"}), timeout=20).close()
                 except (OSError, ValueError):  # any network hiccup: skip it, never stop the run
                     pass
-        have[norm(p + co)] = {"checked": today.isoformat(), "n": 3, "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
+        have[norm(p + co)] = {**({"a": 1} if want in AMBIG else {}), "checked": today.isoformat(), "n": 3, "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
                                                            (x.get("user") or {}).get("username") or ""] for x in pick]}
         done += 1
     for kk, v in votes.items():  # once you have voted on a place, only your yes photos show, in the order you chose them
