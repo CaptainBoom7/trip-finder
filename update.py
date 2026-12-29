@@ -389,6 +389,36 @@ def picks(c):
         return {}
 
 
+def away(c, have, n=8):
+    """Places people see when the site is set to another city (Los Angeles, London, Sydney...): asked from the Cloudflare helper, a few cities each run, in turn."""
+    api = str((c.get("site") or {}).get("api") or "").rstrip("/")
+    tz = re.search(r"const TZC=(\{.*?\});", (ROOT / "index.html").read_text("utf-8"))
+    if not re.match(r"https://|http://127\.0\.0\.1[:/]", api) or not tz or not (ROOT / "places.json").exists():
+        return []
+    cities = sorted(set(re.findall(r"'([A-Z]{3})'", tz.group(1))) - set(str(c.get("airports", "")).split(",")))
+    start = (int(time.time() // 3600) * n) % max(1, len(cities))
+    turn = (cities + cities)[start:start + n]
+    code = {r[0]: (r[1], r[2]) for r in load(ROOT / "places.json").get("c", []) if len(r) > 2}
+    count, cheap = {}, {}
+    for city in turn:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"{api}/prices?" + urllib.parse.urlencode({"from": city, "cur": "usd"}),
+                                                               headers={"User-Agent": "trip-finder/1.0"}), timeout=30) as r:
+                rows = json.load(r)
+        except (OSError, ValueError) as e:
+            print(f"Places from {city} not read: {e}")
+            continue
+        for x in rows if isinstance(rows, list) else rows.get("prices", []) if isinstance(rows, dict) else []:
+            pl = code.get(str((x or {}).get("to", "")).upper())
+            if pl:
+                count[pl] = count.get(pl, 0) + 1
+                cheap[pl] = min(cheap.get(pl, 10**9), float(x.get("p") or 10**9))
+    out = [pl for pl in count if not (have.get(norm(pl[0] + pl[1])) or {}).get("p")]
+    out.sort(key=lambda pl: (-count[pl], cheap[pl]))  # seen from more cities first, then the cheapest
+    print(f"Places from other cities: {len(count)} seen from {', '.join(turn)}, {len(out)} without photos.")
+    return [(p, co, "") for p, co in out]
+
+
 def photos():
     """At least 5 professional, free-to-use photos from Unsplash per place: scenery first, a nightlife shot for party cities."""
     f = pathlib.Path.home() / ".trip-finder-unsplash"
@@ -407,8 +437,13 @@ def photos():
     reviewed = lambda kk: bool((votes.get(kk) or {}).get("y") or (votes.get(kk) or {}).get("n"))
     voted = lambda kk: {str(x[4]) for x in (votes.get(kk) or {}).get("y", []) if len(x) > 4} | {str(i) for i in (votes.get(kk) or {}).get("n", [])}
     approve = c.get("photos_need_approval", True)
+    off = lambda t: 1 - t["price"] / t["usual"] if t.get("usual") else 0
+    places = [(t["place"], t["country"], "") for t in sorted(d["trips"], key=lambda t: (-(off(t) >= .15), t["price"]))]
+    places += [(t["place"], t["country"], t.get("where", "")) for t in d.get("ground", {}).get("trips", [])]
+    places += [(x["place"], x["country"], "") for x in d.get("sellers", []) + list(d.get("packs", {}).values())]
+    main = {norm(p + co) for p, co, _ in places}  # the home city's trips: these wait for your yes on the review page
     if approve:  # nothing goes on the site until you say yes: earlier automatic picks become photos to review instead
-        for kk in [x for x in have if not reviewed(x)]:
+        for kk in [x for x in have if not reviewed(x) and x in main]:
             cc = cands.setdefault(kk, {"pg": 1, "c": []})
             ids = {pid(x[0]) for x in cc["c"]}
             cc["c"] = ([(list(x[:4]) + ["", "", "", ""])[:4] + ["", ""] for x in have[kk].get("p", []) if pid(x[0]) not in ids] + cc["c"])[:30]
@@ -417,19 +452,17 @@ def photos():
     lum = lambda h: (lambda r, g, b: (.299 * r + .587 * g + .114 * b) / 255)(*[int(h[i:i + 2], 16) for i in (1, 3, 5)]) if re.fullmatch(r"#[0-9a-fA-F]{6}", h or "") else .5
     old, retry = (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat(), (today - dt.timedelta(7)).isoformat()
     want_n, keep_n = c.get("photos_min", 5), c.get("photos_max", 8)
-    off = lambda t: 1 - t["price"] / t["usual"] if t.get("usual") else 0
-    places = [(t["place"], t["country"], "") for t in sorted(d["trips"], key=lambda t: (-(off(t) >= .15), t["price"]))]
-    places += [(t["place"], t["country"], t.get("where", "")) for t in d.get("ground", {}).get("trips", [])]
-    places += [(x["place"], x["country"], "") for x in d.get("sellers", []) + list(d.get("packs", {}).values())]
+    if c.get("photos_for_other_cities", True):  # places only other cities see get the site's own picks, so no card is left blank; your votes still win
+        places += away(c, have)
     todo, seen = [], set()
     for p, co, where in places:
         kk, h = norm(p + co), have.get(norm(p + co))
         if kk in seen:
             continue
         seen.add(kk)
-        auto = not approve and not reviewed(kk) and (not h or h.get("n") != 3 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry))
+        auto = (not approve or kk not in main) and not reviewed(kk) and (not h or h.get("n") != 3 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry))
         cc = cands.get(kk)  # photos for you to review: needed once per place, and again when you have voted on them all without 5 yeses
-        more = cc is None or (not cc.get("c") and cc.get("pg", 1) < 8) or (reviewed(kk) and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", [])))
+        more = (kk in main or cc is not None) and (cc is None or (not cc.get("c") and cc.get("pg", 1) < 8) or (reviewed(kk) and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", []))))
         if auto or more:
             todo.append((p, co, where, auto))
     todo.sort(key=lambda x: (not reviewed(norm(x[0] + x[1])), bool((cands.get(norm(x[0] + x[1])) or {}).get("c")) or len((have.get(norm(x[0] + x[1])) or {}).get("p", [])) >= 3, not x[3]))  # places you are reviewing, then places with nothing to show
@@ -481,7 +514,8 @@ def photos():
         new_c = [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "", (x.get("user") or {}).get("username") or "",
                   (x.get("links") or {}).get("download_location", ""), (x.get("alt_description") or x.get("description") or "")[:90]] for x in night + got]
         have_ids = {pid(x[0]) for x in old_c}
-        cands[kk] = {"pg": n, "c": (old_c + [x for x in new_c if pid(x[0]) not in have_ids and pid(x[0]) not in no])[:30]}
+        if kk in main or kk in cands:  # other cities' places stay off your review list unless you started reviewing them
+            cands[kk] = {"pg": n, "c": (old_c + [x for x in new_c if pid(x[0]) not in have_ids and pid(x[0]) not in no])[:30]}
         if not auto:
             done += 1
             continue
