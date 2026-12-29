@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:36+00:00",
+ "updated": "2026-12-29T04:41+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
@@ -9,8 +9,8 @@
   "Caribbean": "2026-12-29",
   "Canada": "2026-12-29",
   "Mexico": "2026-12-29",
-  "Central America": "2026-12-28",
-  "South America": "2026-12-28",
+  "Central America": "2026-12-29",
+  "South America": "2026-12-29",
   "Europe": "2026-12-28",
   "Africa": "2026-12-28",
   "Middle East": "2026-12-28",
@@ -608,7 +608,7 @@
    "dep": "2027-02-05",
    "ret": "2027-02-13",
    "price": 369,
-   "usual": null,
+   "usual": 386.0,
    "stops": 0,
    "minutes": 275,
    "airline": "Flair Airlines",
@@ -867,7 +867,7 @@
    "minutes": 470,
    "airline": "United",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Brandon",
@@ -1250,6 +1250,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Medellín",
+   "country": "Colombia",
+   "region": "South America",
+   "dep": "2027-03-05",
+   "ret": "2027-03-11",
+   "price": 531,
+   "usual": null,
+   "stops": 1,
+   "minutes": 555,
+   "airline": "Arajet",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Montrose",
    "country": "United States",
    "region": "United States",
@@ -1289,7 +1303,7 @@
    "minutes": 546,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Raleigh",
@@ -1373,20 +1387,6 @@
    "stops": 2,
    "minutes": 830,
    "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Medellín",
-   "country": "Colombia",
-   "region": "South America",
-   "dep": "2027-04-02",
-   "ret": "2027-04-08",
-   "price": 578,
-   "usual": null,
-   "stops": 1,
-   "minutes": 555,
-   "airline": "Arajet",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -1570,7 +1570,7 @@
    "minutes": 565,
    "airline": "Arajet",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Anguilla",
@@ -1583,6 +1583,20 @@
    "stops": 1,
    "minutes": 385,
    "airline": "BermudAir",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
+   "place": "Guayaquil",
+   "country": "Ecuador",
+   "region": "South America",
+   "dep": "2027-01-08",
+   "ret": "2027-01-16",
+   "price": 607,
+   "usual": null,
+   "stops": 1,
+   "minutes": 548,
+   "airline": "COPA",
    "src": "Google Flights",
    "checked": "2026-12-29"
   },
@@ -1712,7 +1726,7 @@
    "minutes": 620,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Paris",
@@ -1799,20 +1813,6 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Fort-de-France",
-   "country": "Martinique",
-   "region": "Caribbean",
-   "dep": "2027-01-16",
-   "ret": "2027-01-23",
-   "price": 650,
-   "usual": null,
-   "stops": 0,
-   "minutes": 300,
-   "airline": "Air Transat",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
    "place": "Milan",
    "country": "Italy",
    "region": "Europe",
@@ -1827,6 +1827,20 @@
    "checked": "2026-12-28"
   },
   {
+   "place": "Fort-de-France",
+   "country": "Martinique",
+   "region": "Caribbean",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
+   "price": 650,
+   "usual": null,
+   "stops": 0,
+   "minutes": 300,
+   "airline": "Air Transat",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Flores",
    "country": "Guatemala",
    "region": "Central America",
@@ -1838,7 +1852,7 @@
    "minutes": 955,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Merida",
@@ -1869,6 +1883,20 @@
    "checked": "2026-12-27"
   },
   {
+   "place": "Quito",
+   "country": "Ecuador",
+   "region": "South America",
+   "dep": "2027-04-02",
+   "ret": "2027-04-08",
+   "price": 658,
+   "usual": null,
+   "stops": 1,
+   "minutes": 525,
+   "airline": "Avianca",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Porto",
    "country": "Portugal",
    "region": "Europe",
@@ -1883,32 +1911,18 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Guayaquil",
-   "country": "Ecuador",
+   "place": "Barranquilla",
+   "country": "Colombia",
    "region": "South America",
-   "dep": "2027-01-08",
-   "ret": "2027-01-14",
-   "price": 661,
+   "dep": "2027-01-24",
+   "ret": "2027-01-30",
+   "price": 665,
    "usual": null,
    "stops": 1,
-   "minutes": 548,
+   "minutes": 905,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Quito",
-   "country": "Ecuador",
-   "region": "South America",
-   "dep": "2027-01-07",
-   "ret": "2027-01-14",
-   "price": 662,
-   "usual": null,
-   "stops": 1,
-   "minutes": 516,
-   "airline": "COPA",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Barcelona",
@@ -1921,20 +1935,6 @@
    "stops": 1,
    "minutes": 650,
    "airline": "Tap Air Portugal",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Barranquilla",
-   "country": "Colombia",
-   "region": "South America",
-   "dep": "2027-01-21",
-   "ret": "2027-01-27",
-   "price": 671,
-   "usual": null,
-   "stops": 1,
-   "minutes": 595,
-   "airline": "Avianca",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -2006,7 +2006,7 @@
    "minutes": 586,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Pittsburgh",
@@ -2076,7 +2076,7 @@
    "minutes": 1033,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Antigua",
@@ -2188,7 +2188,7 @@
    "minutes": 885,
    "airline": "Delta and LATAM",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Stockholm",
@@ -2385,7 +2385,7 @@
    "minutes": 790,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Madeira",
@@ -2413,7 +2413,7 @@
    "minutes": 545,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-27"
+   "checked": "2026-12-29"
   },
   {
    "place": "Cagliari",
@@ -2562,15 +2562,15 @@
    "place": "Cali",
    "country": "Colombia",
    "region": "South America",
-   "dep": "2027-01-18",
-   "ret": "2027-01-26",
-   "price": 746,
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 745,
    "usual": null,
    "stops": 2,
-   "minutes": 830,
-   "airline": "COPA and United",
+   "minutes": 934,
+   "airline": "Air Canada, Avianca, COPA, and United",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Oslo",
@@ -2660,15 +2660,15 @@
    "place": "Manaus",
    "country": "Brazil",
    "region": "South America",
-   "dep": "2027-03-04",
-   "ret": "2027-03-13",
+   "dep": "2027-04-16",
+   "ret": "2027-04-24",
    "price": 760,
    "usual": null,
    "stops": 1,
-   "minutes": 1580,
+   "minutes": 1090,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Nice",
@@ -2824,7 +2824,7 @@
    "minutes": 530,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Leon",
@@ -3009,6 +3009,20 @@
    "checked": "2026-12-17"
   },
   {
+   "place": "São Paulo",
+   "country": "Brazil",
+   "region": "South America",
+   "dep": "2027-03-01",
+   "ret": "2027-03-09",
+   "price": 817,
+   "usual": null,
+   "stops": 1,
+   "minutes": 835,
+   "airline": "Arajet",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Budapest",
    "country": "Hungary",
    "region": "Europe",
@@ -3147,7 +3161,7 @@
    "minutes": 755,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Santa Cruz de la Sierra",
@@ -3161,7 +3175,7 @@
    "minutes": 1165,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Kraków",
@@ -3237,15 +3251,15 @@
    "place": "Arequipa",
    "country": "Peru",
    "region": "South America",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
+   "dep": "2027-03-01",
+   "ret": "2027-03-07",
    "price": 866,
    "usual": null,
    "stops": 2,
    "minutes": 1674,
    "airline": "American and JetSMART",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Florianópolis",
@@ -3259,7 +3273,7 @@
    "minutes": 890,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Durango",
@@ -3358,7 +3372,7 @@
    "minutes": 750,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Tepic",
@@ -3625,11 +3639,11 @@
    "ret": "2027-03-10",
    "price": 951,
    "usual": null,
-   "stops": 1,
-   "minutes": 1134,
+   "stops": 2,
+   "minutes": 1168,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Montevideo",
@@ -3643,7 +3657,7 @@
    "minutes": 1383,
    "airline": "Air Canada and LATAM",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Bonaire",
@@ -3675,20 +3689,6 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "São Paulo",
-   "country": "Brazil",
-   "region": "South America",
-   "dep": "2027-02-22",
-   "ret": "2027-03-02",
-   "price": 961,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1080,
-   "airline": "Air Canada and LATAM",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Bucaramanga",
    "country": "Colombia",
    "region": "South America",
@@ -3707,15 +3707,15 @@
    "place": "Baltra Island",
    "country": "Ecuador",
    "region": "South America",
-   "dep": "2027-01-16",
-   "ret": "2027-01-22",
+   "dep": "2027-01-11",
+   "ret": "2027-01-19",
    "price": 965,
    "usual": null,
    "stops": 2,
-   "minutes": 835,
+   "minutes": 890,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Fairbanks",
@@ -3758,7 +3758,7 @@
    "minutes": 1465,
    "airline": "Air Canada and LATAM",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Cusco",
@@ -3786,7 +3786,7 @@
    "minutes": 1220,
    "airline": "Air Canada, Avianca, and United",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Bordeaux",
@@ -3806,15 +3806,15 @@
    "place": "Belo Horizonte",
    "country": "Brazil",
    "region": "South America",
-   "dep": "2027-02-18",
-   "ret": "2027-02-24",
+   "dep": "2027-03-01",
+   "ret": "2027-03-08",
    "price": 990,
    "usual": null,
    "stops": 2,
-   "minutes": 1310,
+   "minutes": 2215,
    "airline": "American and Gol",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Akureyri",
@@ -3928,7 +3928,7 @@
    "minutes": 1866,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Vieques",
@@ -4241,7 +4241,7 @@
    "minutes": 1275,
    "airline": "Avianca and Gol",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Praia",
@@ -4430,6 +4430,20 @@
    "checked": "2026-12-18"
   },
   {
+   "place": "Iquitos",
+   "country": "Peru",
+   "region": "South America",
+   "dep": "2027-01-22",
+   "ret": "2027-01-29",
+   "price": 1140,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1400,
+   "airline": "Air Canada and LATAM",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Belém",
    "country": "Brazil",
    "region": "South America",
@@ -4441,7 +4455,7 @@
    "minutes": 1695,
    "airline": "Avianca",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Fes",
@@ -4485,20 +4499,6 @@
    "url": "https://kiwi.com/u/gqq7vrmmv9",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Iquitos",
-   "country": "Peru",
-   "region": "South America",
-   "dep": "2027-01-22",
-   "ret": "2027-01-28",
-   "price": 1159,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1400,
-   "airline": "Air Canada, Delta, and LATAM",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Kuala Lumpur",
@@ -4628,7 +4628,7 @@
    "minutes": 1860,
    "airline": "Air Canada and LATAM",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Dubai",
@@ -4686,6 +4686,20 @@
    "airline": "Aegean and Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-28"
+  },
+  {
+   "place": "Salvador",
+   "country": "Brazil",
+   "region": "South America",
+   "dep": "2027-06-10",
+   "ret": "2027-06-16",
+   "price": 1232,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1385,
+   "airline": "Avianca and Gol",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
   },
   {
    "place": "Hilo",
@@ -4839,7 +4853,7 @@
    "minutes": 1160,
    "airline": "Gol and United",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Tel Aviv",
@@ -4854,6 +4868,20 @@
    "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-28"
+  },
+  {
+   "place": "Cuiabá",
+   "country": "Brazil",
+   "region": "South America",
+   "dep": "2027-03-05",
+   "ret": "2027-03-11",
+   "price": 1311,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1600,
+   "airline": "Air Canada, Azul, and Gol",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
   },
   {
    "place": "Knock",
@@ -4883,6 +4911,20 @@
    "src": "Google Flights",
    "checked": "2026-12-29",
    "low60": 1
+  },
+  {
+   "place": "Fortaleza",
+   "country": "Brazil",
+   "region": "South America",
+   "dep": "2027-04-24",
+   "ret": "2027-05-02",
+   "price": 1317,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1325,
+   "airline": "Avianca and Gol",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
   },
   {
    "place": "Busan",
@@ -4925,48 +4967,6 @@
    "airline": "Korean Air and WestJet",
    "src": "Google Flights",
    "checked": "2026-12-26"
-  },
-  {
-   "place": "Salvador",
-   "country": "Brazil",
-   "region": "South America",
-   "dep": "2027-02-26",
-   "ret": "2027-03-05",
-   "price": 1324,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1905,
-   "airline": "American and Gol",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Fortaleza",
-   "country": "Brazil",
-   "region": "South America",
-   "dep": "2027-04-26",
-   "ret": "2027-05-02",
-   "price": 1324,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1435,
-   "airline": "Avianca and Gol",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Cuiabá",
-   "country": "Brazil",
-   "region": "South America",
-   "dep": "2027-03-04",
-   "ret": "2027-03-10",
-   "price": 1330,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1580,
-   "airline": "Air Canada, Gol, and United",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Palanga",
@@ -5559,6 +5559,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Salta",
+   "country": "Argentina",
+   "region": "South America",
+   "dep": "2027-02-14",
+   "ret": "2027-02-21",
+   "price": 1469,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1230,
+   "airline": "Delta and LATAM",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Durban",
    "country": "South Africa",
    "region": "Africa",
@@ -5627,7 +5641,7 @@
    "minutes": 1255,
    "airline": "Air Canada and Aerolineas Argentinas",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "place": "Hong Kong",
@@ -5903,6 +5917,20 @@
    "checked": "2026-12-26"
   },
   {
+   "place": "Fernando de Noronha",
+   "country": "Brazil",
+   "region": "South America",
+   "dep": "2027-01-21",
+   "ret": "2027-01-28",
+   "price": 1588,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1610,
+   "airline": "Avianca and Gol",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Nadi",
    "country": "Fiji",
    "region": "Oceania",
@@ -5929,20 +5957,6 @@
    "airline": "Korean Air",
    "src": "Google Flights",
    "checked": "2026-12-17"
-  },
-  {
-   "place": "Fernando de Noronha",
-   "country": "Brazil",
-   "region": "South America",
-   "dep": "2027-03-06",
-   "ret": "2027-03-13",
-   "price": 1596,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1610,
-   "airline": "Avianca and Gol",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
   },
   {
    "place": "Vientiane",
@@ -5988,6 +6002,20 @@
    "url": null,
    "src": "Google Flights",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Ushuaia",
+   "country": "Argentina",
+   "region": "South America",
+   "dep": "2027-04-29",
+   "ret": "2027-05-08",
+   "price": 1621,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1620,
+   "airline": "Air Canada, Aerolineas Argentinas, and United",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
   },
   {
    "place": "Benghazi",
@@ -6071,20 +6099,6 @@
    "stops": 1,
    "minutes": 1185,
    "airline": "Qatar Airways",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Salta",
-   "country": "Argentina",
-   "region": "South America",
-   "dep": "2027-02-21",
-   "ret": "2027-02-28",
-   "price": 1637,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1180,
-   "airline": "Air Canada and LATAM",
    "src": "Google Flights",
    "checked": "2026-12-28"
   },
@@ -6794,20 +6808,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Ushuaia",
-   "country": "Argentina",
-   "region": "South America",
-   "dep": "2027-02-21",
-   "ret": "2027-03-02",
-   "price": 2126,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1965,
-   "airline": "Air Canada and Aerolineas Argentinas",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
    "place": "Wellington",
    "country": "New Zealand",
    "region": "Oceania",
@@ -7419,11 +7419,12 @@
    "checked": "2026-12-16"
   },
   "orlandounitedstates": {
-   "name": "Kay Poze Elegant Home",
-   "rating": 4.1,
-   "night": 81,
+   "name": "Rosen Inn Closest to Universal",
+   "rating": 4,
+   "night": 84.5,
+   "source": null,
    "taxes": true,
-   "checked": "2026-12-16"
+   "checked": "2026-12-29"
   },
   "fortlauderdaleunitedstates": {
    "name": "La Quinta Inn & Suites by Wyndham Fort Lauderdale Tamarac",
@@ -7810,6 +7811,30 @@
    "ret": "2027-04-12",
    "flight": 574,
    "stay": 770.98
+  },
+  "mazatlanmexico": {
+   "place": "Mazatlán",
+   "country": "Mexico",
+   "checked": "2026-12-29",
+   "hotel": "Costa De Oro Beach Hotel",
+   "rating": 4,
+   "source": null,
+   "dep": "2027-04-17",
+   "ret": "2027-04-24",
+   "flight": 580,
+   "stay": 280.0
+  },
+  "cozumelmexico": {
+   "place": "Cozumel",
+   "country": "Mexico",
+   "checked": "2026-12-29",
+   "hotel": "Hotel Cozumel & Resort",
+   "rating": 4.2,
+   "source": null,
+   "dep": "2027-04-03",
+   "ret": "2027-04-12",
+   "flight": 591,
+   "stay": 736.02
   }
  },
  "sellers": [],
@@ -8608,7 +8633,7 @@
   }
  },
  "notes": [
-  "left out 4 fares that are not cheap (3+ stops or far above their region): Campbell River, Cap-Haitien, San Salvador Island, Ciudad Juárez"
+  "left out 3 fares that are not cheap (3+ stops or far above their region): El Calafate, Punta Arenas, Curitiba"
  ],
  "fx": {
   "base": "CAD",
@@ -10910,7 +10935,7 @@
    "night": 1.7,
    "nature": 6.3,
    "adventure": 1.1,
-   "food": 2.7,
+   "food": 2.6,
    "fashion": 1.2,
    "history": 0.7,
    "arts": 6.7,
@@ -12049,6 +12074,60 @@
     ]
    ]
   },
+  "medellincolombia": {
+   "checked": "2026-12-29",
+   "n": 2,
+   "v": "Medellín",
+   "beach": 0.1,
+   "night": 5.3,
+   "nature": 1.4,
+   "adventure": 1.1,
+   "food": 0.3,
+   "fashion": 4.3,
+   "history": 0.8,
+   "arts": 2.7,
+   "sports": 1.1,
+   "chill": 0.3,
+   "intro": "Medellín is the second largest city in Colombia. It has 2.62 million residents (2024) and is the capital of the department of Antioquia. It's set in a valley running south to north and just a one-hour flight from Bogotá. For international travelers, Medellín is perhaps most famous for the Antioquia Museum, with its extensive collection of Botero paintings inside and Botero sculptures outside on its main plaza. The city is also known for its perfect climate with its nickname \"city of the eternal spring\".",
+   "sights": [
+    [
+     "see",
+     "Museo de Antioquia"
+    ],
+    [
+     "see",
+     "Museo Universidad de Antioquia"
+    ],
+    [
+     "see",
+     "Casa Museo Fernando González"
+    ],
+    [
+     "see",
+     "Museo Pedro Nel Gómez"
+    ],
+    [
+     "do",
+     "Metrocables"
+    ],
+    [
+     "do",
+     "GTOPIK Paragliding Medellin San Felix"
+    ],
+    [
+     "do",
+     "Biblioteca España"
+    ],
+    [
+     "drink",
+     "Academia de Baile el Último Café"
+    ],
+    [
+     "drink",
+     "El Blue"
+    ]
+   ]
+  },
   "montroseunitedstates": {
    "checked": "2026-12-29",
    "n": 2
@@ -12397,60 +12476,6 @@
     [
      "drink",
      "Jamba Juice"
-    ]
-   ]
-  },
-  "medellincolombia": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Medellín",
-   "beach": 0.1,
-   "night": 5.3,
-   "nature": 1.4,
-   "adventure": 1.1,
-   "food": 0.3,
-   "fashion": 4.3,
-   "history": 0.8,
-   "arts": 2.7,
-   "sports": 1.1,
-   "chill": 0.3,
-   "intro": "Medellín is the second largest city in Colombia. It has 2.62 million residents (2024) and is the capital of the department of Antioquia. It's set in a valley running south to north and just a one-hour flight from Bogotá. For international travelers, Medellín is perhaps most famous for the Antioquia Museum, with its extensive collection of Botero paintings inside and Botero sculptures outside on its main plaza. The city is also known for its perfect climate with its nickname \"city of the eternal spring\".",
-   "sights": [
-    [
-     "see",
-     "Museo de Antioquia"
-    ],
-    [
-     "see",
-     "Museo Universidad de Antioquia"
-    ],
-    [
-     "see",
-     "Casa Museo Fernando González"
-    ],
-    [
-     "see",
-     "Museo Pedro Nel Gómez"
-    ],
-    [
-     "do",
-     "Metrocables"
-    ],
-    [
-     "do",
-     "GTOPIK Paragliding Medellin San Felix"
-    ],
-    [
-     "do",
-     "Biblioteca España"
-    ],
-    [
-     "drink",
-     "Academia de Baile el Último Café"
-    ],
-    [
-     "drink",
-     "El Blue"
     ]
    ]
   },
