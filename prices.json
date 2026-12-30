@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T15:45+00:00",
+ "updated": "2026-12-30T15:06+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
- "ground_from": "2027-01-19",
+ "ground_from": "2027-01-26",
  "areas_checked": {
   "United States": "2026-12-29",
   "Caribbean": "2026-12-29",
@@ -13,8 +13,8 @@
   "South America": "2026-12-29",
   "Europe": "2026-12-29",
   "Africa": "2026-12-29",
-  "Middle East": "2026-12-28",
-  "Asia": "2026-12-28",
+  "Middle East": "2026-12-30",
+  "Asia": "2026-12-30",
   "Oceania": "2026-12-28"
  },
  "origin_used": {
@@ -116,15 +116,15 @@
    "place": "Halifax",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-02-09",
-   "ret": "2027-02-14",
+   "dep": "2027-02-02",
+   "ret": "2027-02-04",
    "price": 173,
    "usual": 175,
    "stops": 0,
    "minutes": 135,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -145,15 +145,15 @@
    "place": "Miami",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-16",
-   "ret": "2027-01-22",
+   "dep": "2027-03-04",
+   "ret": "2027-03-10",
    "price": 184,
-   "usual": 294,
+   "usual": 307,
    "stops": 0,
-   "minutes": 195,
+   "minutes": 205,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -196,7 +196,7 @@
    "minutes": 190,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -248,15 +248,15 @@
    "place": "West Palm Beach",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-19",
-   "ret": "2027-01-21",
+   "dep": "2027-01-24",
+   "ret": "2027-01-26",
    "price": 252,
    "usual": 323,
    "stops": 0,
    "minutes": 200,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -278,15 +278,15 @@
    "place": "Moncton",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-04-16",
-   "ret": "2027-04-23",
+   "dep": "2027-04-12",
+   "ret": "2027-04-16",
    "price": 271,
-   "usual": 436,
+   "usual": 433,
    "stops": 0,
    "minutes": 120,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -373,7 +373,7 @@
    "minutes": 195,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -388,7 +388,8 @@
    "minutes": 70,
    "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "low60": 1
   },
   {
    "place": "Kelowna",
@@ -416,7 +417,7 @@
    "minutes": 260,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "San Francisco",
@@ -430,7 +431,8 @@
    "minutes": 680,
    "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "low60": 1
   },
   {
    "place": "Nashville",
@@ -532,21 +534,6 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Puerto Vallarta",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2027-01-19",
-   "ret": "2027-01-21",
-   "price": 366,
-   "usual": 515,
-   "stops": 0,
-   "minutes": 330,
-   "airline": "Flair Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-26",
-   "low60": 1
-  },
-  {
    "place": "Worcester",
    "country": "United States",
    "region": "United States",
@@ -606,15 +593,15 @@
    "place": "Punta Cana",
    "country": "Dominican Republic",
    "region": "Caribbean",
-   "dep": "2027-02-05",
-   "ret": "2027-02-13",
+   "dep": "2027-02-20",
+   "ret": "2027-02-23",
    "price": 369,
-   "usual": 386.0,
+   "usual": 484,
    "stops": 0,
    "minutes": 275,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -657,7 +644,8 @@
    "minutes": 582,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "low60": 1
   },
   {
    "place": "Providenciales",
@@ -756,7 +744,7 @@
    "minutes": 330,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Comox",
@@ -813,6 +801,20 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-29"
+  },
+  {
+   "place": "Puerto Vallarta",
+   "country": "Mexico",
+   "region": "Mexico",
+   "dep": "2027-01-14",
+   "ret": "2027-01-19",
+   "price": 416,
+   "usual": 525,
+   "stops": 0,
+   "minutes": 330,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-30"
   },
   {
    "place": "Yellowknife",
@@ -953,7 +955,8 @@
    "minutes": 350,
    "airline": "Porter Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "low60": 1
   },
   {
    "place": "London, Ontario",
@@ -1082,6 +1085,20 @@
    "checked": "2026-12-29"
   },
   {
+   "place": "Loreto",
+   "country": "Mexico",
+   "region": "Mexico",
+   "dep": "2027-01-09",
+   "ret": "2027-01-16",
+   "price": 481,
+   "usual": 835,
+   "stops": 1,
+   "minutes": 493,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-30"
+  },
+  {
    "place": "Tulum",
    "country": "Mexico",
    "region": "Mexico",
@@ -1093,7 +1110,8 @@
    "minutes": 1579,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "low60": 1
   },
   {
    "place": "Minneapolis",
@@ -1220,7 +1238,7 @@
    "minutes": 532,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Kingston",
@@ -1277,6 +1295,20 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-28"
+  },
+  {
+   "place": "Bogotá",
+   "country": "Colombia",
+   "region": "South America",
+   "dep": "2027-01-01",
+   "ret": "2027-01-06",
+   "price": 548,
+   "usual": 681,
+   "stops": 1,
+   "minutes": 513,
+   "airline": "COPA",
+   "src": "Google Flights",
+   "checked": "2026-12-30"
   },
   {
    "place": "Grenada",
@@ -1375,7 +1407,7 @@
    "minutes": 1715,
    "airline": "Air Transat",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Kailua-Kona",
@@ -1390,6 +1422,20 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-28"
+  },
+  {
+   "place": "Port of Spain",
+   "country": "Trinidad & Tobago",
+   "region": "Caribbean",
+   "dep": "2027-01-14",
+   "ret": "2027-01-16",
+   "price": 579,
+   "usual": 752,
+   "stops": 0,
+   "minutes": 340,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-30"
   },
   {
    "place": "Mazatlán",
@@ -1501,7 +1547,7 @@
    "minutes": 350,
    "airline": "Air Transat",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Saint Croix",
@@ -1542,34 +1588,6 @@
    "stops": 1,
    "minutes": 266,
    "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Lima",
-   "country": "Peru",
-   "region": "South America",
-   "dep": "2026-12-30",
-   "ret": "2027-01-02",
-   "price": 602,
-   "usual": 1301,
-   "stops": 1,
-   "minutes": 597,
-   "airline": "COPA",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
-   "place": "Bogotá",
-   "country": "Colombia",
-   "region": "South America",
-   "dep": "2027-02-22",
-   "ret": "2027-03-02",
-   "price": 604,
-   "usual": null,
-   "stops": 1,
-   "minutes": 565,
-   "airline": "Arajet",
    "src": "Google Flights",
    "checked": "2026-12-29"
   },
@@ -1615,6 +1633,21 @@
    "url": "https://kiwi.com/u/ggbkktttvt",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
+  },
+  {
+   "place": "Zürich",
+   "country": "Switzerland",
+   "region": "Europe",
+   "dep": "2027-03-21",
+   "ret": "2027-03-30",
+   "price": 610,
+   "usual": 910,
+   "stops": 1,
+   "minutes": 760,
+   "airline": "Condor",
+   "src": "Google Flights",
+   "checked": "2026-12-30",
+   "low60": 1
   },
   {
    "place": "Philadelphia",
@@ -1674,20 +1707,6 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Port of Spain",
-   "country": "Trinidad & Tobago",
-   "region": "Caribbean",
-   "dep": "2027-01-15",
-   "ret": "2027-01-22",
-   "price": 623,
-   "usual": null,
-   "stops": 0,
-   "minutes": 340,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
    "place": "Samana",
    "country": "Dominican Republic",
    "region": "Caribbean",
@@ -1713,7 +1732,8 @@
    "minutes": 1055,
    "airline": "Condor",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "low60": 1
   },
   {
    "place": "Milan",
@@ -1722,7 +1742,7 @@
    "dep": "2027-02-19",
    "ret": "2027-02-26",
    "price": 630,
-   "usual": null,
+   "usual": 620.0,
    "stops": 1,
    "minutes": 750,
    "airline": "Condor",
@@ -1800,6 +1820,21 @@
    "checked": "2026-12-29"
   },
   {
+   "place": "Dublin",
+   "country": "Ireland",
+   "region": "Europe",
+   "dep": "2027-04-08",
+   "ret": "2027-04-10",
+   "price": 644,
+   "usual": 811,
+   "stops": 0,
+   "minutes": 395,
+   "airline": null,
+   "src": "Google Flights",
+   "checked": "2026-12-30",
+   "low60": 1
+  },
+  {
    "place": "Reykjavík",
    "country": "Iceland",
    "region": "Europe",
@@ -1811,7 +1846,7 @@
    "minutes": 345,
    "airline": "Icelandair",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "La Romana",
@@ -1828,18 +1863,19 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Dublin",
-   "country": "Ireland",
+   "place": "Munich",
+   "country": "Germany",
    "region": "Europe",
-   "dep": "2027-04-08",
-   "ret": "2027-04-12",
-   "price": 647,
-   "usual": 900,
-   "stops": 0,
-   "minutes": 395,
-   "airline": null,
+   "dep": "2027-03-21",
+   "ret": "2027-03-30",
+   "price": 650,
+   "usual": 1000,
+   "stops": 1,
+   "minutes": 600,
+   "airline": "Condor",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30",
+   "low60": 1
   },
   {
    "place": "Fort-de-France",
@@ -1915,15 +1951,16 @@
    "place": "Porto",
    "country": "Portugal",
    "region": "Europe",
-   "dep": "2027-01-13",
-   "ret": "2027-01-18",
+   "dep": "2027-04-28",
+   "ret": "2027-05-02",
    "price": 660,
-   "usual": 945,
+   "usual": 857,
    "stops": 1,
-   "minutes": 585,
+   "minutes": 625,
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-30",
+   "low60": 1
   },
   {
    "place": "Barranquilla",
@@ -1950,20 +1987,6 @@
    "stops": 1,
    "minutes": 720,
    "airline": "Tap Air Portugal",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Zürich",
-   "country": "Switzerland",
-   "region": "Europe",
-   "dep": "2027-03-21",
-   "ret": "2027-03-30",
-   "price": 670,
-   "usual": null,
-   "stops": 1,
-   "minutes": 760,
-   "airline": "Condor",
    "src": "Google Flights",
    "checked": "2026-12-29"
   },
@@ -2052,20 +2075,6 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Vienna",
-   "country": "Austria",
-   "region": "Europe",
-   "dep": "2027-03-21",
-   "ret": "2027-03-30",
-   "price": 690,
-   "usual": null,
-   "stops": 1,
-   "minutes": 740,
-   "airline": "Condor",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
    "place": "Hamburg",
    "country": "Germany",
    "region": "Europe",
@@ -2078,6 +2087,20 @@
    "airline": "Condor",
    "src": "Google Flights",
    "checked": "2026-12-28"
+  },
+  {
+   "place": "Vienna",
+   "country": "Austria",
+   "region": "Europe",
+   "dep": "2027-03-21",
+   "ret": "2027-03-30",
+   "price": 690,
+   "usual": null,
+   "stops": 1,
+   "minutes": 740,
+   "airline": "Condor",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
   },
   {
    "place": "Santiago",
@@ -2164,18 +2187,19 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Munich",
-   "country": "Germany",
+   "place": "Cardiff",
+   "country": "United Kingdom",
    "region": "Europe",
-   "dep": "2027-03-21",
-   "ret": "2027-03-30",
-   "price": 710,
-   "usual": null,
-   "stops": 1,
-   "minutes": 600,
-   "airline": "Condor",
+   "dep": "2027-05-24",
+   "ret": "2027-05-31",
+   "price": 709,
+   "usual": 1114,
+   "stops": 0,
+   "minutes": 425,
+   "airline": "WestJet",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30",
+   "low60": 1
   },
   {
    "place": "Havana",
@@ -2304,21 +2328,6 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Cardiff",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "dep": "2027-05-24",
-   "ret": "2027-05-31",
-   "price": 722,
-   "usual": 1114,
-   "stops": 0,
-   "minutes": 425,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-29",
-   "low60": 1
-  },
-  {
    "place": "Long Beach",
    "country": "United States",
    "region": "United States",
@@ -2417,6 +2426,20 @@
    "checked": "2026-12-29"
   },
   {
+   "place": "Ponta Delgada",
+   "country": "Portugal",
+   "region": "Europe",
+   "dep": "2027-01-17",
+   "ret": "2027-01-20",
+   "price": 726,
+   "usual": 913,
+   "stops": 1,
+   "minutes": 950,
+   "airline": "Tap Air Portugal",
+   "src": "Google Flights",
+   "checked": "2026-12-30"
+  },
+  {
    "place": "Managua",
    "country": "Nicaragua",
    "region": "Central America",
@@ -2499,7 +2522,8 @@
    "minutes": 745,
    "airline": "Air France, KLM, and KM Malta Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "low60": 1
   },
   {
    "place": "Catania",
@@ -2513,7 +2537,7 @@
    "minutes": 880,
    "airline": null,
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -2613,7 +2637,7 @@
    "minutes": 955,
    "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Veracruz",
@@ -2655,7 +2679,7 @@
    "minutes": 740,
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-30"
   },
   {
    "place": "Aguascalientes",
@@ -2697,7 +2721,7 @@
    "minutes": 915,
    "airline": "KLM",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Glasgow",
@@ -2725,7 +2749,7 @@
    "minutes": 840,
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Brindisi",
@@ -2895,7 +2919,8 @@
    "minutes": 775,
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30",
+   "low60": 1
   },
   {
    "place": "Tromsø Municipality",
@@ -2951,7 +2976,7 @@
    "minutes": 810,
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Chihuahua",
@@ -3091,7 +3116,7 @@
    "minutes": 526,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -3120,21 +3145,7 @@
    "minutes": 905,
    "airline": "Scandinavian Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Loreto",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2027-01-07",
-   "ret": "2027-01-13",
-   "price": 843,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1143,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
+   "checked": "2026-12-30"
   },
   {
    "place": "Lanzarote",
@@ -3402,7 +3413,7 @@
    "minutes": 830,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -3971,7 +3982,7 @@
    "minutes": 830,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -4000,7 +4011,8 @@
    "minutes": 840,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30",
+   "low60": 1
   },
   {
    "place": "Dubrovnik",
@@ -4200,7 +4212,7 @@
    "minutes": 840,
    "airline": null,
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "place": "Rabat",
@@ -4428,7 +4440,8 @@
    "minutes": 1130,
    "airline": "British Airways and Aer Lingus",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "low60": 1
   },
   {
    "place": "Iquitos",
@@ -4857,6 +4870,20 @@
    "checked": "2026-12-29"
   },
   {
+   "place": "Busan",
+   "country": "South Korea",
+   "region": "Asia",
+   "dep": "2027-06-13",
+   "ret": "2027-06-22",
+   "price": 1292,
+   "usual": 2248,
+   "stops": 1,
+   "minutes": 1735,
+   "airline": "Philippine Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-30"
+  },
+  {
    "place": "Tel Aviv",
    "country": "Israel",
    "region": "Middle East",
@@ -4910,7 +4937,7 @@
    "minutes": 1040,
    "airline": "Azores Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -4924,20 +4951,6 @@
    "stops": 2,
    "minutes": 1325,
    "airline": "Avianca and Gol",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Busan",
-   "country": "South Korea",
-   "region": "Asia",
-   "dep": "2027-05-20",
-   "ret": "2027-05-28",
-   "price": 1318,
-   "usual": 2136,
-   "stops": 1,
-   "minutes": 1735,
-   "airline": "Philippine Airlines",
    "src": "Google Flights",
    "checked": "2026-12-29"
   },
@@ -5139,20 +5152,6 @@
    "checked": "2026-12-26"
   },
   {
-   "place": "Manila",
-   "country": "Philippines",
-   "region": "Asia",
-   "dep": "2027-05-23",
-   "ret": "2027-06-01",
-   "price": 1362,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1325,
-   "airline": "Korean Air",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
-  },
-  {
    "place": "Hurghada",
    "country": "Egypt",
    "region": "Africa",
@@ -5179,6 +5178,20 @@
    "airline": "Royal Air Maroc",
    "src": "Google Flights",
    "checked": "2026-12-29"
+  },
+  {
+   "place": "Manila",
+   "country": "Philippines",
+   "region": "Asia",
+   "dep": "2027-05-09",
+   "ret": "2027-05-14",
+   "price": 1392,
+   "usual": 1732,
+   "stops": 2,
+   "minutes": 1505,
+   "airline": "Korean Air",
+   "src": "Google Flights",
+   "checked": "2026-12-30"
   },
   {
    "place": "Shanghai",
@@ -5476,20 +5489,6 @@
    "checked": "2026-12-26"
   },
   {
-   "place": "Dar es Salaam",
-   "country": "Tanzania",
-   "region": "Africa",
-   "dep": "2027-02-01",
-   "ret": "2027-02-09",
-   "price": 1456,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1360,
-   "airline": "Turkish Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
    "place": "Taipei",
    "country": "Taiwan",
    "region": "Asia",
@@ -5502,6 +5501,20 @@
    "airline": "Air Canada and EVA Air",
    "src": "Google Flights",
    "checked": "2026-12-28"
+  },
+  {
+   "place": "Dar es Salaam",
+   "country": "Tanzania",
+   "region": "Africa",
+   "dep": "2027-02-01",
+   "ret": "2027-02-09",
+   "price": 1456,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1360,
+   "airline": "Turkish Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
   },
   {
    "place": "Niamey",
@@ -5872,7 +5885,7 @@
    "minutes": 830,
    "airline": "Turkish Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "low60": 1
   },
   {
@@ -6518,6 +6531,21 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Easter Island",
+   "country": "Chile",
+   "region": "South America",
+   "dep": "2027-06-07",
+   "ret": "2027-06-13",
+   "price": 1877,
+   "usual": 3179,
+   "stops": 2,
+   "minutes": 1565,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-30",
+   "low60": 1
+  },
+  {
    "place": "Mersin",
    "country": "Türkiye",
    "region": "Middle East",
@@ -6779,19 +6807,18 @@
    "checked": "2026-12-28"
   },
   {
-   "place": "Easter Island",
-   "country": "Chile",
-   "region": "South America",
-   "dep": "2027-05-31",
-   "ret": "2027-06-09",
-   "price": 2098,
-   "usual": 3504,
+   "place": "Koror",
+   "country": "Palau",
+   "region": "Other",
+   "dep": "2027-02-18",
+   "ret": "2027-02-25",
+   "price": 2083,
+   "usual": 3226,
    "stops": 2,
-   "minutes": 1715,
-   "airline": "Delta",
+   "minutes": 2035,
+   "airline": null,
    "src": "Google Flights",
-   "checked": "2026-12-29",
-   "low60": 1
+   "checked": "2026-12-30"
   },
   {
    "place": "Cairns",
@@ -6892,20 +6919,6 @@
    "url": "https://kiwi.com/u/zwdbrwsjbc",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Koror",
-   "country": "Palau",
-   "region": "Oceania",
-   "dep": "2027-02-13",
-   "ret": "2027-02-20",
-   "price": 2217,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1695,
-   "airline": "Air Canada, Alaska, and China Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
   },
   {
    "place": "Perth",
@@ -7407,11 +7420,12 @@
    "checked": "2026-12-16"
   },
   "cancunmexico": {
-   "name": "Casa de Ana",
-   "rating": 4,
-   "night": 28.56,
+   "name": "Nílu by Selina Cancun Hotel Zone",
+   "rating": 4.3,
+   "night": 23.0,
+   "source": null,
    "taxes": true,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "puertoplatadominicanrepublic": {
    "name": "Residencial Doña Gloria",
@@ -7875,6 +7889,23 @@
    "ret": "2027-02-05",
    "flight": 594,
    "stay": 1882.98
+  },
+  "puertovallartamexico": {
+   "place": "Puerto Vallarta",
+   "country": "Mexico",
+   "checked": "2026-12-30",
+   "hotel": "Flamingo Vallarta Hotel & Marina",
+   "rating": 4,
+   "source": null,
+   "dep": "2027-01-14",
+   "ret": "2027-01-19",
+   "flight": 416,
+   "stay": 307.5
+  },
+  "loretomexico": {
+   "place": "Loreto",
+   "country": "Mexico",
+   "checked": "2026-12-30"
   }
  },
  "sellers": [],
@@ -8673,46 +8704,47 @@
   }
  },
  "notes": [
-  "left out 10 fares that are not cheap (3+ stops or far above their region): Kirkenes, Aswan, Freetown, Nairobi, Salzburg, Ufa, Arusha, Nosy Be, Lilongwe, Rodrigues"
+  "Middle East: no results",
+  "Asia: no results"
  ],
  "fx": {
   "base": "CAD",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "rates": {
-   "AUD": 1.0684,
-   "BRL": 3.9491,
-   "CHF": 0.60263,
-   "CNY": 4.639,
-   "CZK": 16.0042,
-   "DKK": 4.8747,
-   "EUR": 0.65206,
-   "GBP": 0.54392,
-   "HKD": 5.449,
-   "HUF": 238.23,
-   "IDR": 12842,
-   "ILS": 2.3078,
-   "INR": 65.056,
-   "ISK": 88.42,
-   "JPY": 113.18,
-   "KRW": 925.53,
-   "MXN": 13.8328,
-   "MYR": 2.8918,
-   "NOK": 6.9402,
-   "NZD": 1.2955,
-   "PHP": 44.675,
-   "PLN": 2.8919,
-   "RON": 3.4883,
-   "SEK": 7.3279,
-   "SGD": 0.90402,
-   "THB": 23.62,
-   "TRY": 35.927,
-   "USD": 0.69523,
-   "ZAR": 12.4339
+   "AUD": 1.0697,
+   "BRL": 3.9276,
+   "CHF": 0.60184,
+   "CNY": 4.6133,
+   "CZK": 16.0027,
+   "DKK": 4.8852,
+   "EUR": 0.65347,
+   "GBP": 0.5453,
+   "HKD": 5.4301,
+   "HUF": 237.52,
+   "IDR": 12811,
+   "ILS": 2.3009,
+   "INR": 64.87,
+   "ISK": 88.35,
+   "JPY": 112.55,
+   "KRW": 923.35,
+   "MXN": 13.7999,
+   "MYR": 2.8859,
+   "NOK": 6.9414,
+   "NZD": 1.2945,
+   "PHP": 44.55,
+   "PLN": 2.9011,
+   "RON": 3.4959,
+   "SEK": 7.3401,
+   "SGD": 0.90178,
+   "THB": 23.548,
+   "TRY": 35.803,
+   "USD": 0.69248,
+   "ZAR": 12.423
   }
  },
  "tags": {
   "winnipegcanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Winnipeg",
    "beach": 0.4,
@@ -8766,7 +8798,7 @@
    ]
   },
   "halifaxcanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Halifax",
    "beach": 0.1,
@@ -8820,7 +8852,7 @@
    ]
   },
   "fortlauderdaleunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Fort Lauderdale",
    "beach": 15.6,
@@ -8874,7 +8906,7 @@
    ]
   },
   "miamiunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Miami",
    "beach": 10.9,
@@ -8904,7 +8936,7 @@
    ]
   },
   "saskatooncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Saskatoon",
    "beach": 0.0,
@@ -8958,7 +8990,7 @@
    ]
   },
   "abbotsfordcanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Abbotsford",
    "beach": 0.3,
@@ -9004,7 +9036,7 @@
    ]
   },
   "orlandounitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Orlando",
    "beach": 3.1,
@@ -9058,7 +9090,7 @@
    ]
   },
   "tampaunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Tampa",
    "beach": 1.1,
@@ -9112,7 +9144,7 @@
    ]
   },
   "thunderbaycanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Thunder Bay",
    "beach": 0.6,
@@ -9166,7 +9198,7 @@
    ]
   },
   "calgarycanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Calgary",
    "beach": 0.4,
@@ -9204,7 +9236,7 @@
    ]
   },
   "westpalmbeachunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "West Palm Beach",
    "beach": 40.6,
@@ -9250,11 +9282,11 @@
    ]
   },
   "saintjohncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2
   },
   "monctoncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Moncton",
    "beach": 1.5,
@@ -9308,7 +9340,7 @@
    ]
   },
   "reginacanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Regina",
    "beach": 0.4,
@@ -9362,7 +9394,7 @@
    ]
   },
   "vancouvercanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Vancouver",
    "beach": 2.7,
@@ -9388,7 +9420,7 @@
    ]
   },
   "charlottetowncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Charlottetown",
    "beach": 0.7,
@@ -9442,7 +9474,7 @@
    ]
   },
   "montrealcanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Montreal",
    "beach": 0.9,
@@ -9472,7 +9504,7 @@
    ]
   },
   "edmontoncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Edmonton",
    "beach": 0.1,
@@ -9489,11 +9521,11 @@
    "sights": []
   },
   "stjohnscanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2
   },
   "ottawacanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Ottawa",
    "beach": 0.5,
@@ -9547,7 +9579,7 @@
    ]
   },
   "kelownacanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Kelowna",
    "beach": 6.0,
@@ -9601,7 +9633,7 @@
    ]
   },
   "montegobayjamaica": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Montego Bay",
    "beach": 14.3,
@@ -9639,7 +9671,7 @@
    ]
   },
   "sanfranciscounitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "San Francisco",
    "beach": 3.1,
@@ -9669,7 +9701,7 @@
    ]
   },
   "nashvilleunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Nashville",
    "beach": 0.0,
@@ -9723,7 +9755,7 @@
    ]
   },
   "cancunmexico": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Cancún",
    "beach": 8.7,
@@ -9777,7 +9809,7 @@
    ]
   },
   "bostonunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Boston",
    "beach": 0.6,
@@ -9794,7 +9826,7 @@
    "sights": []
   },
   "lasvegasunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Las Vegas",
    "beach": 0.0,
@@ -9824,7 +9856,7 @@
    ]
   },
   "timminscanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Timmins",
    "beach": 0.2,
@@ -9870,7 +9902,7 @@
    ]
   },
   "arubaaruba": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Aruba",
    "beach": 21.1,
@@ -9900,7 +9932,7 @@
    ]
   },
   "greatersudburycanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Sudbury (Ontario)",
    "beach": 1.5,
@@ -9953,66 +9985,12 @@
     ]
    ]
   },
-  "puertovallartamexico": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Puerto Vallarta",
-   "beach": 11.1,
-   "night": 4.3,
-   "nature": 1.4,
-   "adventure": 2.0,
-   "food": 1.9,
-   "fashion": 1.2,
-   "history": 2.0,
-   "arts": 3.4,
-   "sports": 0.7,
-   "chill": 2.5,
-   "intro": "Puerto Vallarta, colloquially known as Vallarta, is a resort city on Mexico's Pacific Coast that spreads out from the Zona Romantica, its historic old town core. Around the Bay, beautiful beaches, lush jungles, and sparkling waterfalls offer many opportunities for the adventurous, while five-star resorts, world-class shopping, and gourmet restaurants satisfy even the most sophisticated traveler. A bustling boardwalk along the ocean, called the Malecon, passes by any number of shops, restaurants, and hotels, playing host to mimes, breakdancers, clowns and artists.",
-   "sights": [
-    [
-     "see",
-     "Los Muertos Beach"
-    ],
-    [
-     "see",
-     "Muelle de Playa Los Muertos"
-    ],
-    [
-     "see",
-     "Malecón"
-    ],
-    [
-     "see",
-     "Los Arcos"
-    ],
-    [
-     "do",
-     "Mardi Gras/Carnaval"
-    ],
-    [
-     "do",
-     "Vallarta Pride Parade"
-    ],
-    [
-     "do",
-     "Marathon"
-    ],
-    [
-     "drink",
-     "Steve's Sports Bar"
-    ],
-    [
-     "drink",
-     "Roxy Rock House"
-    ]
-   ]
-  },
   "worcesterunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2
   },
   "austinunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Austin",
    "beach": 0.0,
@@ -10050,7 +10028,7 @@
    ]
   },
   "chicagounitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Chicago",
    "beach": 1.5,
@@ -10080,7 +10058,7 @@
    ]
   },
   "newyorkunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "New York City",
    "beach": 1.3,
@@ -10114,7 +10092,7 @@
    ]
   },
   "puntacanadominicanrepublic": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Punta Cana",
    "beach": 8.2,
@@ -10156,7 +10134,7 @@
    ]
   },
   "washingtondcunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Washington, D.C.",
    "beach": 0.2,
@@ -10186,7 +10164,7 @@
    ]
   },
   "baltimoreunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Baltimore",
    "beach": 0.2,
@@ -10203,7 +10181,7 @@
    "sights": []
   },
   "liberiacostarica": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Liberia (Costa Rica)",
    "beach": 1.9,
@@ -10245,7 +10223,7 @@
    ]
   },
   "providencialesturkscaicosislands": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Providenciales",
    "beach": 17.1,
@@ -10287,7 +10265,7 @@
    ]
   },
   "puertoplatadominicanrepublic": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Puerto Plata",
    "beach": 11.7,
@@ -10333,7 +10311,7 @@
    ]
   },
   "saultstemariecanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Sault Sainte Marie (Ontario)",
    "beach": 0.8,
@@ -10387,7 +10365,7 @@
    ]
   },
   "quebeccitycanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Quebec City",
    "beach": 0.0,
@@ -10441,7 +10419,7 @@
    ]
   },
   "losangelesunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Los Angeles",
    "beach": 5.6,
@@ -10458,7 +10436,7 @@
    "sights": []
   },
   "portlandunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Portland (Oregon)",
    "beach": 1.1,
@@ -10488,7 +10466,7 @@
    ]
   },
   "guadalajaramexico": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Guadalajara",
    "beach": 0.0,
@@ -10542,7 +10520,7 @@
    ]
   },
   "comoxcanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Comox",
    "beach": 1.8,
@@ -10576,7 +10554,7 @@
    ]
   },
   "mexicocitymexico": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Mexico City",
    "beach": 0.1,
@@ -10606,7 +10584,7 @@
    ]
   },
   "victoriacanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Victoria (British Columbia)",
    "beach": 1.3,
@@ -10660,7 +10638,7 @@
    ]
   },
   "phoenixunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Phoenix",
    "beach": 0.2,
@@ -10713,8 +10691,62 @@
     ]
    ]
   },
+  "puertovallartamexico": {
+   "checked": "2026-12-30",
+   "n": 2,
+   "v": "Puerto Vallarta",
+   "beach": 11.1,
+   "night": 4.3,
+   "nature": 1.4,
+   "adventure": 2.0,
+   "food": 1.9,
+   "fashion": 1.2,
+   "history": 2.0,
+   "arts": 3.4,
+   "sports": 0.7,
+   "chill": 2.5,
+   "intro": "Puerto Vallarta, colloquially known as Vallarta, is a resort city on Mexico's Pacific Coast that spreads out from the Zona Romantica, its historic old town core. Around the Bay, beautiful beaches, lush jungles, and sparkling waterfalls offer many opportunities for the adventurous, while five-star resorts, world-class shopping, and gourmet restaurants satisfy even the most sophisticated traveler. A bustling boardwalk along the ocean, called the Malecon, passes by any number of shops, restaurants, and hotels, playing host to mimes, breakdancers, clowns and artists.",
+   "sights": [
+    [
+     "see",
+     "Los Muertos Beach"
+    ],
+    [
+     "see",
+     "Muelle de Playa Los Muertos"
+    ],
+    [
+     "see",
+     "Malecón"
+    ],
+    [
+     "see",
+     "Los Arcos"
+    ],
+    [
+     "do",
+     "Mardi Gras/Carnaval"
+    ],
+    [
+     "do",
+     "Vallarta Pride Parade"
+    ],
+    [
+     "do",
+     "Marathon"
+    ],
+    [
+     "drink",
+     "Steve's Sports Bar"
+    ],
+    [
+     "drink",
+     "Roxy Rock House"
+    ]
+   ]
+  },
   "yellowknifecanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Yellowknife",
    "beach": 0.0,
@@ -10764,7 +10796,7 @@
    ]
   },
   "frederictoncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Fredericton",
    "beach": 0.2,
@@ -10818,7 +10850,7 @@
    ]
   },
   "grandeprairiecanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Grande Prairie",
    "beach": 0.4,
@@ -10868,7 +10900,7 @@
    ]
   },
   "belizecitybelize": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Belize City",
    "beach": 1.3,
@@ -10914,7 +10946,7 @@
    ]
   },
   "brandoncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Brandon (Manitoba)",
    "beach": 0.0,
@@ -10968,7 +11000,7 @@
    ]
   },
   "seattleunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Seattle",
    "beach": 0.4,
@@ -11002,7 +11034,7 @@
    ]
   },
   "windsorcanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Windsor (Ontario)",
    "beach": 0.3,
@@ -11056,7 +11088,7 @@
    ]
   },
   "fortmyersunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Fort Myers",
    "beach": 6.9,
@@ -11110,7 +11142,7 @@
    ]
   },
   "myrtlebeachunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Myrtle Beach",
    "beach": 38.0,
@@ -11152,7 +11184,7 @@
    ]
   },
   "sanjosedelcabomexico": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "San José del Cabo",
    "beach": 7.5,
@@ -11186,7 +11218,7 @@
    ]
   },
   "londonontariocanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "London (Ontario)",
    "beach": 0.2,
@@ -11240,7 +11272,7 @@
    ]
   },
   "grandcaymancaymanislands": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Booti Booti National Park",
    "beach": 13.2,
@@ -11262,7 +11294,7 @@
    ]
   },
   "terracecanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Terrace",
    "beach": 0.0,
@@ -11300,7 +11332,7 @@
    ]
   },
   "kamloopscanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Kamloops",
    "beach": 0.3,
@@ -11350,7 +11382,7 @@
    ]
   },
   "sanjuanpuertorico": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "San Juan",
    "beach": 7.2,
@@ -11404,7 +11436,7 @@
    ]
   },
   "curacaocuracao": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Curaçao",
    "beach": 11.7,
@@ -11446,7 +11478,7 @@
    ]
   },
   "sintmaartensintmaarten": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Philipsburg",
    "beach": 28.1,
@@ -11472,7 +11504,7 @@
    ]
   },
   "princegeorgecanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Prince George",
    "beach": 0.0,
@@ -11522,7 +11554,7 @@
    ]
   },
   "nassaubahamas": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Nassau",
    "beach": 4.9,
@@ -11567,8 +11599,12 @@
     ]
    ]
   },
+  "loretomexico": {
+   "checked": "2026-12-30",
+   "n": 2
+  },
   "tulummexico": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Tulum",
    "beach": 13.3,
@@ -11622,7 +11658,7 @@
    ]
   },
   "minneapolisunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Minneapolis",
    "beach": 1.6,
@@ -11639,7 +11675,7 @@
    "sights": []
   },
   "sanantoniounitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "San Antonio",
    "beach": 0.0,
@@ -11693,7 +11729,7 @@
    ]
   },
   "cranbrookcanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Cranbrook",
    "beach": 0.0,
@@ -11739,7 +11775,7 @@
    ]
   },
   "deerlakecanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Deer Lake (Newfoundland and Labrador)",
    "beach": 4.8,
@@ -11773,7 +11809,7 @@
    ]
   },
   "sydneynovascotiacanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Sydney (Nova Scotia)",
    "beach": 0.0,
@@ -11815,7 +11851,7 @@
    ]
   },
   "sanjosecostarica": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "San José (Costa Rica)",
    "beach": 1.7,
@@ -11869,7 +11905,7 @@
    ]
   },
   "santabarbaraunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Santa Barbara",
    "beach": 8.2,
@@ -11923,7 +11959,7 @@
    ]
   },
   "fortstjohncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Fort St. John",
    "beach": 0.0,
@@ -11965,7 +12001,7 @@
    ]
   },
   "mantaecuador": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Manta",
    "beach": 12.9,
@@ -12007,7 +12043,7 @@
    ]
   },
   "kingstonjamaica": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Kingston (Jamaica)",
    "beach": 1.0,
@@ -12061,7 +12097,7 @@
    ]
   },
   "pentictoncanada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Penticton",
    "beach": 6.5,
@@ -12115,7 +12151,7 @@
    ]
   },
   "medellincolombia": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Medellín",
    "beach": 0.1,
@@ -12169,11 +12205,37 @@
    ]
   },
   "montroseunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2
   },
+  "bogotacolombia": {
+   "checked": "2026-12-30",
+   "n": 2,
+   "v": "Bogotá",
+   "beach": 0.1,
+   "night": 2.1,
+   "nature": 0.9,
+   "adventure": 0.5,
+   "food": 0.5,
+   "fashion": 3.1,
+   "history": 5.4,
+   "arts": 5.9,
+   "sports": 1.4,
+   "chill": 0.4,
+   "intro": "Bogotá, officially Bogotá D.C, is the capital of Colombia. One of the world's mega-cities, Bogotá is a global center for finance, politics, culture, shopping, media, and entertainment. The city is a vibrant metropolis with thousands of things to do, see, and discover, including world-class museums and restaurants, glittering skyscrapers and vast financial centers, 500-year-old mansions, palaces, and historic churches. There are over 75 performing arts venues spread throughout the city, including the renowned Teatro Colon.",
+   "sights": [
+    [
+     "do",
+     "Ciclovía"
+    ],
+    [
+     "do",
+     "Sabana de Bogotá"
+    ]
+   ]
+  },
   "grenadagrenada": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "St. George's",
    "beach": 1.8,
@@ -12207,7 +12269,7 @@
    ]
   },
   "guatemalacityguatemala": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Guatemala City",
    "beach": 0.0,
@@ -12257,7 +12319,7 @@
    ]
   },
   "raleighunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Raleigh",
    "beach": 0.0,
@@ -12311,7 +12373,7 @@
    ]
   },
   "honoluluunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Honolulu",
    "beach": 9.7,
@@ -12328,7 +12390,7 @@
    "sights": []
   },
   "ashevilleunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Asheville",
    "beach": 0.3,
@@ -12382,7 +12444,7 @@
    ]
   },
   "bridgetownbarbados": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Bridgetown",
    "beach": 3.8,
@@ -12436,7 +12498,7 @@
    ]
   },
   "lisbonportugal": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Lisbon",
    "beach": 1.0,
@@ -12466,7 +12528,7 @@
    ]
   },
   "kailuakonaunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Kailua-Kona",
    "beach": 16.3,
@@ -12519,8 +12581,54 @@
     ]
    ]
   },
+  "portofspaintrinidadtobago": {
+   "checked": "2026-12-30",
+   "n": 2,
+   "v": "Port of Spain",
+   "beach": 0.7,
+   "night": 1.1,
+   "nature": 0.7,
+   "adventure": 0.0,
+   "food": 0.0,
+   "fashion": 1.5,
+   "history": 2.6,
+   "arts": 1.8,
+   "sports": 0.0,
+   "chill": 0.0,
+   "intro": "Port of Spain, on the northwest coast of Trinidad island, is the capital city of Trinidad and Tobago. The city is famous for its carnival, second only to that of Rio in importance but preferred by many because of its perceptions of being safer. A bustling and friendly city, Port of Spain is a great place to spend a couple of days and is the hub for the Trinidad's famous carnival. It has been the capital since 1757 and is the main administrative center, although not the largest town.",
+   "sights": [
+    [
+     "see",
+     "Carnival"
+    ],
+    [
+     "see",
+     "International Waterfront Centre"
+    ],
+    [
+     "see",
+     "National Academy for Performing Arts"
+    ],
+    [
+     "see",
+     "Emperor Valley Zoo"
+    ],
+    [
+     "do",
+     "Queen's Park Savannah"
+    ],
+    [
+     "do",
+     "Cricket at Queen's Park Oval"
+    ],
+    [
+     "do",
+     "Bird watching at Asa Wright"
+    ]
+   ]
+  },
   "mazatlanmexico": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Mazatlan",
    "beach": 9.0,
@@ -12574,7 +12682,7 @@
    ]
   },
   "palmspringsunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Palm Springs",
    "beach": 0.6,
@@ -12624,7 +12732,7 @@
    ]
   },
   "houstonunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Houston",
    "beach": 0.7,
@@ -12666,7 +12774,7 @@
    ]
   },
   "cozumelmexico": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Cozumel",
    "beach": 15.9,
@@ -12708,7 +12816,7 @@
    ]
   },
   "denverunitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "Denver",
    "beach": 0.2,
@@ -12762,7 +12870,7 @@
    ]
   },
   "sandiegounitedstates": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "n": 2,
    "v": "San Diego",
    "beach": 16.0,
@@ -12784,2009 +12892,6 @@
     [
      "see",
      "Southern California CityPass"
-    ]
-   ]
-  },
-  "fortmcmurraycanada": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Fort McMurray",
-   "beach": 0.0,
-   "night": 2.5,
-   "nature": 4.9,
-   "adventure": 0.5,
-   "food": 0.0,
-   "fashion": 4.4,
-   "history": 0.5,
-   "arts": 2.9,
-   "sports": 0.5,
-   "chill": 0.0,
-   "intro": "Fort McMurray is the largest community in the Athabasca Oil Sands in Alberta. It lost its city status in 1995 when it merged with a large rural area to form the Regional Municipality of Wood Buffalo and its fortunes have risen and fallen in lockstep with the price of Alberta crude oil; its structures were decimated by a May 2016 wildfire.",
-   "sights": [
-    [
-     "see",
-     "Oil Sands Discovery Centre"
-    ],
-    [
-     "see",
-     "Fort McMurray Tourism"
-    ],
-    [
-     "see",
-     "Fort McMurray Heritage Village"
-    ],
-    [
-     "drink",
-     "Black Horse Pub"
-    ],
-    [
-     "drink",
-     "East Village Pub & Eatery"
-    ]
-   ]
-  },
-  "riohatopanama": {
-   "checked": "2026-12-29",
-   "n": 2
-  },
-  "saintcroixusvirginislands": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Saint Croix",
-   "beach": 6.6,
-   "night": 4.7,
-   "nature": 8.5,
-   "adventure": 1.9,
-   "food": 0.9,
-   "fashion": 0.0,
-   "history": 5.7,
-   "arts": 2.8,
-   "sports": 0.0,
-   "chill": 0.0,
-   "intro": "Saint Croix is the largest island of the U.S. Virgin Islands (82 square miles), a territory of the United States of America. This island of rolling hills, rainforest, and picturesque towns is the home of approximately 60,000 people.",
-   "sights": []
-  },
-  "stlouisunitedstates": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "St. Louis",
-   "beach": 0.1,
-   "night": 3.9,
-   "nature": 3.0,
-   "adventure": 0.6,
-   "food": 2.5,
-   "fashion": 3.5,
-   "history": 5.2,
-   "arts": 9.1,
-   "sports": 2.8,
-   "chill": 0.2,
-   "intro": "The Gateway City of St.&nbsp;Louis is the epitome of the modern Midwestern metropolis. Missouri's second-largest city is vibrant but laid-back, populous but navigable, historic but still relevant. The city's planners have created an aesthetically beautiful city, with plenty of green space amidst buildings both old and new, framed by the majestic Mississippi and Missouri rivers. And capping it all is the world's tallest man-made monument, the beautiful and iconic Gateway Arch.",
-   "sights": [
-    [
-     "see",
-     "Anheuser-Busch Brewery"
-    ],
-    [
-     "see",
-     "Cathedral Basilica of St. Louis"
-    ],
-    [
-     "see",
-     "Citygarden"
-    ],
-    [
-     "see",
-     "City Museum"
-    ],
-    [
-     "do",
-     "America's Convention Center"
-    ],
-    [
-     "do",
-     "World Chess Hall of Fame"
-    ],
-    [
-     "do",
-     "The Central West End"
-    ],
-    [
-     "drink",
-     "Blueberry Hill"
-    ],
-    [
-     "drink",
-     "Halo Bar"
-    ]
-   ]
-  },
-  "atlantaunitedstates": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Atlanta",
-   "beach": 0.6,
-   "night": 3.2,
-   "nature": 0.7,
-   "adventure": 0.5,
-   "food": 1.1,
-   "fashion": 2.0,
-   "history": 3.5,
-   "arts": 7.2,
-   "sports": 5.9,
-   "chill": 0.1,
-   "intro": "Atlanta is the vanguard of the New South, with the charm and elegance of the Old. It's a city that balances southern traditions with sleek modernism, and southern hospitality with three skylines and the world’s busiest airport. It's a city that has been burnt to the ground and built back up; seen the horrors of war; felt the pain of droughts and floods; and given birth to Martin Luther King, Jr., the greatest figure of the civil rights movement. Atlanta is the capital of the state of Georgia.",
-   "sights": [
-    [
-     "do",
-     "Founders Green"
-    ],
-    [
-     "do",
-     "Atlanta Braves"
-    ],
-    [
-     "do",
-     "Atlanta Falcons"
-    ]
-   ]
-  },
-  "limaperu": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Lima",
-   "beach": 0.7,
-   "night": 1.2,
-   "nature": 0.3,
-   "adventure": 0.1,
-   "food": 1.2,
-   "fashion": 0.9,
-   "history": 2.9,
-   "arts": 1.2,
-   "sports": 0.9,
-   "chill": 0.1,
-   "intro": "Lima is the capital of Peru and its largest city. Founded in 1535 by the Spanish conquistador Francisco Pizarro, the modern city is a curious mix of the modern mega city with some 'islands of modernity', large but orderly slum areas and colonial architecture in downtown. Lima was the seat of Spanish rule for 300 years, and as such it has wonderful churches, cloisters and monasteries. Lima is the best place to try Peruvian cuisine, which has a huge variety of ingredients from the coast, mountain and Amazon regions. The cold sea current that passes Peru's long coast makes the sea very rich in fish and seafood.",
-   "sights": [
-    [
-     "do",
-     "Bike Tours of Lima"
-    ],
-    [
-     "do",
-     "The Lima Gourmet Company"
-    ],
-    [
-     "do",
-     "Exquisito Perú"
-    ]
-   ]
-  },
-  "bogotacolombia": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Bogotá",
-   "beach": 0.1,
-   "night": 2.1,
-   "nature": 0.9,
-   "adventure": 0.5,
-   "food": 0.5,
-   "fashion": 3.1,
-   "history": 5.4,
-   "arts": 5.9,
-   "sports": 1.4,
-   "chill": 0.4,
-   "intro": "Bogotá, officially Bogotá D.C, is the capital of Colombia. One of the world's mega-cities, Bogotá is a global center for finance, politics, culture, shopping, media, and entertainment. The city is a vibrant metropolis with thousands of things to do, see, and discover, including world-class museums and restaurants, glittering skyscrapers and vast financial centers, 500-year-old mansions, palaces, and historic churches. There are over 75 performing arts venues spread throughout the city, including the renowned Teatro Colon.",
-   "sights": [
-    [
-     "do",
-     "Ciclovía"
-    ],
-    [
-     "do",
-     "Sabana de Bogotá"
-    ]
-   ]
-  },
-  "anguillaanguilla": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Anguilla",
-   "beach": 23.1,
-   "night": 5.4,
-   "nature": 0.3,
-   "adventure": 1.5,
-   "food": 1.2,
-   "fashion": 0.0,
-   "history": 1.5,
-   "arts": 2.4,
-   "sports": 1.5,
-   "chill": 4.5,
-   "intro": "Anguilla is a British Overseas Territory in the Caribbean Sea, a few miles north of Saint Martin. Anguilla has everything you might expect from a Caribbean island, with gorgeous bays, some of the best white sand beaches in the world, palm trees and the turquoise ocean all around. That lovely setting is of course what draws most travelers here, and it allows for perfect lazy days of sunbathing and swimming.",
-   "sights": [
-    [
-     "see",
-     "Wallblake House"
-    ],
-    [
-     "see",
-     "Crocus Hill"
-    ],
-    [
-     "do",
-     "Seaside Stables"
-    ],
-    [
-     "drink",
-     "Elvis Beach Bar"
-    ],
-    [
-     "drink",
-     "Johnno's Beach Bar and Grill"
-    ]
-   ]
-  },
-  "guayaquilecuador": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Guayaquil",
-   "beach": 1.0,
-   "night": 1.8,
-   "nature": 1.5,
-   "adventure": 0.5,
-   "food": 0.8,
-   "fashion": 3.9,
-   "history": 2.3,
-   "arts": 2.1,
-   "sports": 0.0,
-   "chill": 0.8,
-   "intro": "Guayaquil is the largest city in Ecuador. This article also covers Durán, which is a UNESCO Creative City on the other side of the river.",
-   "sights": [
-    [
-     "do",
-     "Bosque Protector Cerro Blanco"
-    ],
-    [
-     "do",
-     "Reserva Ecologica Manglares Churute"
-    ],
-    [
-     "do",
-     "Finca Cumanda"
-    ],
-    [
-     "drink",
-     "El Gran Yate"
-    ],
-    [
-     "drink",
-     "Bar los 80s"
-    ]
-   ]
-  },
-  "nanaimocanada": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Nanaimo",
-   "beach": 3.5,
-   "night": 2.6,
-   "nature": 1.2,
-   "adventure": 4.1,
-   "food": 0.0,
-   "fashion": 2.6,
-   "history": 2.9,
-   "arts": 11.9,
-   "sports": 0.6,
-   "chill": 0.0,
-   "intro": "Nanaimo is the central hub city of Vancouver Island in BC, Canada. It is the second largest city on the island and has the second biggest harbour. In many ways it is the smaller cousin of Victoria. Like much of Vancouver Island it has moved from being primarily an industrial town to a tourist city that attracts a large number of retirees from the rest of Canada.",
-   "sights": [
-    [
-     "see",
-     "Swy-a-lana Lagoon Park"
-    ],
-    [
-     "see",
-     "Nanaimo Seawall"
-    ],
-    [
-     "see",
-     "The Bastion"
-    ],
-    [
-     "see",
-     "Nanaimo Museum"
-    ],
-    [
-     "do",
-     "WIldPlay"
-    ],
-    [
-     "do",
-     "Camping/Hiking on Newcastle Island"
-    ],
-    [
-     "do",
-     "Cottonwood Golf Course"
-    ],
-    [
-     "drink",
-     "The Old City Station"
-    ],
-    [
-     "drink",
-     "Power House Living Foods"
-    ]
-   ]
-  },
-  "philadelphiaunitedstates": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Philadelphia",
-   "beach": 0.2,
-   "night": 2.6,
-   "nature": 0.1,
-   "adventure": 0.7,
-   "food": 0.5,
-   "fashion": 2.6,
-   "history": 3.8,
-   "arts": 7.0,
-   "sports": 3.6,
-   "chill": 0.1,
-   "intro": "Philadelphia, routinely referred to as Philly, is the birthplace of American democracy. In Independence Hall and in taverns and other locations around the city, the nation's founders planned and launched the American Revolution, which gave birth to the nation. Visitors interested in U.S. history will also discover that it is a city of firsts: the first library (1731), first hospital (1751), first medical school (1765), first national capital (1774), first stock exchange (1790), first zoo (1874), and first business school (1881).",
-   "sights": [
-    [
-     "do",
-     "Philadelphia Phillies"
-    ],
-    [
-     "do",
-     "Philadelphia Eagles"
-    ],
-    [
-     "do",
-     "Philadelphia 76ers"
-    ],
-    [
-     "drink",
-     "Yard's Brewing"
-    ]
-   ]
-  },
-  "huatulcomexico": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Huatulco",
-   "beach": 14.6,
-   "night": 4.6,
-   "nature": 6.1,
-   "adventure": 1.8,
-   "food": 0.7,
-   "fashion": 1.4,
-   "history": 1.8,
-   "arts": 1.1,
-   "sports": 0.0,
-   "chill": 0.7,
-   "intro": "Bahías de Huatulco (pronounced Wha-TOOL-Co), is a destination resort area on Mexico's Pacific Coast in its most southern state of Oaxaca. More commonly known to outsiders as just Huatulco, the area is locally referred to as \"Bahias\" to distinguish it from the original, further-inland town of Santa María Huatulco. Huatulco's tourism industry is centered around its nine bays, four of which have been designated as ecological preserves where no development is permitted. The bays of Huatulco and adjacent dry tropical forest are a designated UNESCO World Biosphere Reserve.",
-   "sights": []
-  },
-  "coxenholehonduras": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Roatán",
-   "beach": 18.9,
-   "night": 5.7,
-   "nature": 0.9,
-   "adventure": 12.7,
-   "food": 1.1,
-   "fashion": 0.7,
-   "history": 0.7,
-   "arts": 2.0,
-   "sports": 0.7,
-   "chill": 1.5,
-   "intro": "Roatán is the largest of the Bay Islands of Honduras, in the Caribbean Sea. The island rests on an exposed ancient coral reef, rising to about 270 metres (890 ft) above sea level. Offshore reefs offer opportunities for diving. In 2020, it was home to about 110,000 people, concentrated in the western part of the island.",
-   "sights": [
-    [
-     "see",
-     "Stone Castle Cameo Factory"
-    ],
-    [
-     "see",
-     "Roatán Butterfly Garden"
-    ],
-    [
-     "see",
-     "Roatan Brewery"
-    ],
-    [
-     "see",
-     "Spanish Lessons"
-    ],
-    [
-     "do",
-     "Roatan Insiders - Cruise Excursions & Island Tour"
-    ],
-    [
-     "do",
-     "Bahia Watersports"
-    ],
-    [
-     "do",
-     "Barefoot Divers"
-    ],
-    [
-     "drink",
-     "JavaVine Cafe & Wine Bar"
-    ],
-    [
-     "drink",
-     "La Sirena"
-    ]
-   ]
-  },
-  "oaxacamexico": {
-   "checked": "2026-12-29",
-   "n": 2
-  },
-  "portofspaintrinidadtobago": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Port of Spain",
-   "beach": 0.7,
-   "night": 1.1,
-   "nature": 0.7,
-   "adventure": 0.0,
-   "food": 0.0,
-   "fashion": 1.5,
-   "history": 2.6,
-   "arts": 1.8,
-   "sports": 0.0,
-   "chill": 0.0,
-   "intro": "Port of Spain, on the northwest coast of Trinidad island, is the capital city of Trinidad and Tobago. The city is famous for its carnival, second only to that of Rio in importance but preferred by many because of its perceptions of being safer. A bustling and friendly city, Port of Spain is a great place to spend a couple of days and is the hub for the Trinidad's famous carnival. It has been the capital since 1757 and is the main administrative center, although not the largest town.",
-   "sights": [
-    [
-     "see",
-     "Carnival"
-    ],
-    [
-     "see",
-     "International Waterfront Centre"
-    ],
-    [
-     "see",
-     "National Academy for Performing Arts"
-    ],
-    [
-     "see",
-     "Emperor Valley Zoo"
-    ],
-    [
-     "do",
-     "Queen's Park Savannah"
-    ],
-    [
-     "do",
-     "Cricket at Queen's Park Oval"
-    ],
-    [
-     "do",
-     "Bird watching at Asa Wright"
-    ]
-   ]
-  },
-  "samanadominicanrepublic": {
-   "checked": "2026-12-29",
-   "n": 2
-  },
-  "berlingermany": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Berlin",
-   "beach": 0.1,
-   "night": 2.8,
-   "nature": 0.9,
-   "adventure": 0.2,
-   "food": 0.3,
-   "fashion": 1.1,
-   "history": 2.6,
-   "arts": 6.8,
-   "sports": 1.3,
-   "chill": 0.4,
-   "intro": "Berlin is Germany's capital and largest city. Within the city limits, Berlin in 2022 had a population of 3.7 million.",
-   "sights": [
-    [
-     "do",
-     "Berlin Tour by public bus line 100 and 200"
-    ],
-    [
-     "do",
-     "Stern und Kreisschiffahrt"
-    ],
-    [
-     "do",
-     "Segway Tour Berlin"
-    ]
-   ]
-  },
-  "milanitaly": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Milan",
-   "beach": 0.3,
-   "night": 6.2,
-   "nature": 1.1,
-   "adventure": 0.0,
-   "food": 0.3,
-   "fashion": 8.8,
-   "history": 3.4,
-   "arts": 5.9,
-   "sports": 1.4,
-   "chill": 0.1,
-   "intro": "Milan (Italian: Milano; Milanese: Milan) is financially the most important city in Italy, and home to the Borsa Italiana stock exchange. It is the second most populous city proper in the country, but sits at the centre of Italy's largest urban and metropolitan area. While not considered as beautiful as some Italian cities, having been greatly destroyed by Second World War bomb raids, the city has rebuilt itself into a thriving cosmopolitan business capital. In essence, for a tourist, what makes Milan interesting compared to other places is that the city is truly more about the lifestyle of enjoying worldly pleasures: a paradise for shopping, football, opera, and nightlife.",
-   "sights": [
-    [
-     "do",
-     "Corteo dei Re Magi"
-    ],
-    [
-     "do",
-     "Plastic"
-    ],
-    [
-     "do",
-     "Milano Pride"
-    ]
-   ]
-  },
-  "charlotteunitedstates": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Charlotte",
-   "beach": 0.1,
-   "night": 2.7,
-   "nature": 0.8,
-   "adventure": 1.4,
-   "food": 0.1,
-   "fashion": 5.4,
-   "history": 3.1,
-   "arts": 11.0,
-   "sports": 4.1,
-   "chill": 0.1,
-   "intro": "Charlotte is an ambitious and rapidly growing city in the southern part of the Piedmont of North Carolina. It is also developing its fledgling tourist industry; its central core is one of the most visitor-friendly districts in the Carolinas. Charlotte's most popular attractions include the Carolina Panthers (NFL), the Charlotte Hornets (NBA), the NASCAR Hall of Fame, the Charlotte Ballet, Children's Theatre of Charlotte, Mint Museum, Harvey B. Gantt Center, Bechtler Museum of Modern Art, the Billy Graham Library, Levine Museum of the New South, Charlotte Museum of History, Carowinds amusement park, and the U.S. National Whitewater Center.",
-   "sights": [
-    [
-     "do",
-     "Driving Tours"
-    ],
-    [
-     "do",
-     "Charlotte 101 Class and Tour"
-    ],
-    [
-     "do",
-     "Heroes Convention"
-    ]
-   ]
-  },
-  "parisfrance": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Paris",
-   "beach": 0.1,
-   "night": 2.0,
-   "nature": 0.3,
-   "adventure": 0.5,
-   "food": 1.1,
-   "fashion": 1.3,
-   "history": 1.7,
-   "arts": 4.6,
-   "sports": 0.9,
-   "chill": 0.0,
-   "intro": "Paris, the cosmopolitan capital of France, has the reputation of being the most beautiful and romantic of all cities, brimming with historic associations and remaining vastly influential in the realms of culture, art, fashion, food and design.",
-   "sights": [
-    [
-     "see",
-     "[[Paris/7th arrondissement#Q243"
-    ],
-    [
-     "see",
-     "[[Paris/8th arrondissement#Q64436"
-    ],
-    [
-     "see",
-     "[[Paris/8th arrondissement#Q550"
-    ],
-    [
-     "see",
-     "[[Paris/4th arrondissement#Q2981"
-    ],
-    [
-     "do",
-     "Paris By Scooter"
-    ],
-    [
-     "do",
-     "[[Paris/16th arrondissement#Q43605"
-    ],
-    [
-     "do",
-     "[[Saint-Denis (Île-de-France)#Q13205"
-    ]
-   ]
-  },
-  "cartagenacolombia": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Cartagena (Colombia)",
-   "beach": 4.2,
-   "night": 2.9,
-   "nature": 1.0,
-   "adventure": 0.4,
-   "food": 0.2,
-   "fashion": 0.9,
-   "history": 7.5,
-   "arts": 2.5,
-   "sports": 1.1,
-   "chill": 1.0,
-   "intro": "Cartagena or Cartagena de Indias is a city and a world heritage site on Colombia's Caribbean coast in the Bolívar. Founded by the Spanish in 1533, the impressive buildings from the Spanish time today make up a UNESCO World Heritage site. Or, you can hang out at one of the nearby sand beaches. Cartagena is the Colombian city most visited by tourists.",
-   "sights": [
-    [
-     "see",
-     "Plaza de los Coches"
-    ],
-    [
-     "see",
-     "Plaza de la Aduana"
-    ],
-    [
-     "see",
-     "Convento & Iglesia de San Pedro Claver"
-    ],
-    [
-     "see",
-     "Museo Naval del Caribe"
-    ],
-    [
-     "do",
-     "Chiva Bus"
-    ],
-    [
-     "do",
-     "Latin Dance Lessons"
-    ],
-    [
-     "do",
-     "Spanish Classes"
-    ],
-    [
-     "drink",
-     "La Avenida del Arsenal"
-    ],
-    [
-     "drink",
-     "Mister Babilla"
-    ]
-   ]
-  },
-  "dallasunitedstates": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Dallas",
-   "beach": 0.0,
-   "night": 2.9,
-   "nature": 1.6,
-   "adventure": 0.2,
-   "food": 0.0,
-   "fashion": 2.2,
-   "history": 1.8,
-   "arts": 4.9,
-   "sports": 2.7,
-   "chill": 0.2,
-   "intro": "Dallas, with a population of more than 1.3 million residents, is the ninth largest city in the United States and the third largest in the state of Texas. It is an impressive melting pot of culture and character. Boasting high-end luxury hotels, innumerable fine dining spots, and one of the busiest airports in the world, Dallas maintains an upscale ethos reflected by an affluent population, world-class museums, and a shimmering modern skyline. Its history was marred by the infamous assassination of U.S. President John F. Kennedy, but there is more historic and contemporary heritage to be discovered in the city.",
-   "sights": []
-  },
-  "madridspain": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Madrid",
-   "beach": 0.0,
-   "night": 6.1,
-   "nature": 0.1,
-   "adventure": 0.3,
-   "food": 1.0,
-   "fashion": 2.9,
-   "history": 2.7,
-   "arts": 2.8,
-   "sports": 1.3,
-   "chill": 0.1,
-   "intro": "Madrid is Spain's capital and largest city. A city that has been marked by Spain's varied and tumultuous history, Madrid has some of Europe's most impressive cultural and architectural heritage, which includes grand avenues, plazas, buildings and monuments, world-class art galleries and museums, highly popular football teams, and cultural events of international fame for everyone. Madrid is also renowned for gastronomic delights and a nightlife lasting up until dawn.",
-   "sights": [
-    [
-     "do",
-     "Orquesta Nacional de España"
-    ],
-    [
-     "do",
-     "Orquesta Sinfónica de Madrid"
-    ],
-    [
-     "do",
-     "Orquesta de la Comunidad de Madrid"
-    ],
-    [
-     "drink",
-     "[[Madrid/La_Latina-Austrias#Calle Cava Baja"
-    ]
-   ]
-  },
-  "reykjavikiceland": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Reykjavík",
-   "beach": 0.5,
-   "night": 5.4,
-   "nature": 1.4,
-   "adventure": 0.6,
-   "food": 0.7,
-   "fashion": 1.1,
-   "history": 2.6,
-   "arts": 8.3,
-   "sports": 0.5,
-   "chill": 1.4,
-   "intro": "Reykjavík is the capital of and largest city in Iceland and with an urban area population of around 233,000 (2019), it is the home to two-thirds of Iceland's population. It is the centre of culture and life of the Icelandic people, and is one of the focal points of tourism in Iceland. The city is spread out, and has sprawling suburbs. The city centre, however, is a very small area characterised by eclectic and colourful houses, with good shopping, dining and drinking. Reykjavik has the distinction of being the world's northernmost capital city of a UN member state, though its winters are surprisingly mild for a city of its latitude.",
-   "sights": [
-    [
-     "see",
-     "Tjörnin"
-    ],
-    [
-     "see",
-     "Austurvöllur"
-    ],
-    [
-     "see",
-     "Klambratún"
-    ],
-    [
-     "see",
-     "Reykjavík Botanical Gardens"
-    ],
-    [
-     "do",
-     "Nordic House"
-    ],
-    [
-     "do",
-     "National Theatre of Iceland"
-    ],
-    [
-     "do",
-     "Reykjavík City Theatre"
-    ],
-    [
-     "drink",
-     "Den Danske Kro"
-    ],
-    [
-     "drink",
-     "The English Pub"
-    ]
-   ]
-  },
-  "laromanadominicanrepublic": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "La Romana",
-   "beach": 6.4,
-   "night": 3.2,
-   "nature": 1.1,
-   "adventure": 1.1,
-   "food": 1.1,
-   "fashion": 1.1,
-   "history": 1.1,
-   "arts": 2.1,
-   "sports": 1.1,
-   "chill": 1.1,
-   "intro": "La Romana is a city at the southeast end of the Dominican Republic. The area along the coast is mostly taken up with various resorts, most notably Casa De Campo Resort. Cruise ships also port here.",
-   "sights": [
-    [
-     "do",
-     "Cap Cana Charters"
-    ]
-   ]
-  },
-  "dublinireland": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Dublin",
-   "beach": 0.3,
-   "night": 7.2,
-   "nature": 0.4,
-   "adventure": 0.1,
-   "food": 0.3,
-   "fashion": 1.5,
-   "history": 4.0,
-   "arts": 7.7,
-   "sports": 1.6,
-   "chill": 0.2,
-   "intro": "Dublin (Irish: Baile Átha Cliath, \"Town of the Hurdled Ford\") is the capital city of Ireland. Its vibrancy, nightlife and tourist attractions are world renowned and it's the most popular entry point for international visitors to Ireland. As a city, it is disproportionately large for the size of the country with a population of over 2 million in the Greater Dublin Region (2022); nearly half of the Republic's population lives in this metropolitan area. The central sights can be navigated by foot, with a few outlying sights, and suburbs sprawling out for miles.",
-   "sights": [
-    [
-     "see",
-     "GPO Museum"
-    ],
-    [
-     "see",
-     "St Mary's Pro-Cathedral"
-    ],
-    [
-     "see",
-     "National Leprechaun Museum"
-    ],
-    [
-     "see",
-     "Hugh Lane Gallery"
-    ],
-    [
-     "do",
-     "Guinness Storehouse"
-    ],
-    [
-     "do",
-     "Teeling Distillery"
-    ],
-    [
-     "do",
-     "Jameson Distillery"
-    ],
-    [
-     "drink",
-     "Peadar Kearney's"
-    ],
-    [
-     "drink",
-     "The Cobblestone"
-    ]
-   ]
-  },
-  "fortdefrancemartinique": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Fort-de-France",
-   "beach": 1.4,
-   "night": 2.8,
-   "nature": 6.9,
-   "adventure": 1.4,
-   "food": 0.0,
-   "fashion": 4.1,
-   "history": 8.3,
-   "arts": 4.1,
-   "sports": 0.0,
-   "chill": 0.0,
-   "intro": "Fort-de-France is the largest city in and capital of Martinique. The center, which is always somewhat crowded, extends to the seaside promenade where multiple bars and restaurants are in a typically French atmosphere. The imposing Fort Saint-Louis dominates the center. At the side you'll find \"The Savannah\" (French: La Savane), with many species of tropical trees. To the east of the center lies the port area, where cruise ships and merchant vessels dock.",
-   "sights": [
-    [
-     "see",
-     "Fort Saint-Louis"
-    ],
-    [
-     "see",
-     "Schoelcher Library"
-    ],
-    [
-     "see",
-     "St. Louis Cathedral"
-    ],
-    [
-     "see",
-     "Le grand marché"
-    ],
-    [
-     "do",
-     "Hike to Cascade Didier"
-    ]
-   ]
-  },
-  "floresguatemala": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Flores (Guatemala)",
-   "beach": 0.0,
-   "night": 0.7,
-   "nature": 6.5,
-   "adventure": 1.9,
-   "food": 0.7,
-   "fashion": 0.5,
-   "history": 3.7,
-   "arts": 1.2,
-   "sports": 0.0,
-   "chill": 0.7,
-   "intro": "Flores is a town in Petén, Guatemala. The town proper is an island on Lago Petén Itzá (la isla), connected to land by a causeway (el puente), on the other side of which lie the twin towns Santa Elena and San Benito. All three are often referred to as Flores, and are grouped in one article here accordingly.",
-   "sights": [
-    [
-     "see",
-     "Ak'tun Kan"
-    ],
-    [
-     "see",
-     "Petencito Zoo"
-    ],
-    [
-     "see",
-     "Tayasal"
-    ],
-    [
-     "see",
-     "Castillo de Arismendi"
-    ],
-    [
-     "do",
-     "Cinema"
-    ],
-    [
-     "do",
-     "Rent"
-    ],
-    [
-     "do",
-     "Hire a small covered boat"
-    ],
-    [
-     "drink",
-     "Las Raices"
-    ],
-    [
-     "drink",
-     "Cool Beans"
-    ]
-   ]
-  },
-  "meridamexico": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Mérida (Mexico)",
-   "beach": 0.6,
-   "night": 0.9,
-   "nature": 0.4,
-   "adventure": 0.2,
-   "food": 0.7,
-   "fashion": 1.0,
-   "history": 5.3,
-   "arts": 5.9,
-   "sports": 0.9,
-   "chill": 0.7,
-   "intro": "A short distance — yet seemingly a world away — from the rowdy, touristy beach resorts of Cancún and Cozumel that make up the Yucatán of cliché, Mérida is the cultural center of southern Mexico, boasting a panoply of excellent museums and attractions, a vibrant street life, and a wealth of historic colonial-era architecture (centered on the Plaza de la Independencia in the center of town) that's second only to Mexico City on the national scene.",
-   "sights": [
-    [
-     "see",
-     "Plaza Grande"
-    ],
-    [
-     "see",
-     "Catedral de San Idelfonso"
-    ],
-    [
-     "see",
-     "Museo de Arte Contemporaneo Arteneo de Yucatán"
-    ],
-    [
-     "see",
-     "Casa de los Montejo"
-    ],
-    [
-     "do",
-     "Centro Cultural Olimpio"
-    ],
-    [
-     "do",
-     "Teatro Peón Contreras"
-    ],
-    [
-     "do",
-     "Parque Kukulcán Alamo"
-    ],
-    [
-     "drink",
-     "La Bierhaus"
-    ],
-    [
-     "drink",
-     "El Gallito"
-    ]
-   ]
-  },
-  "sansalvadorelsalvador": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "San Salvador",
-   "beach": 0.3,
-   "night": 5.3,
-   "nature": 0.7,
-   "adventure": 0.5,
-   "food": 0.5,
-   "fashion": 4.2,
-   "history": 2.9,
-   "arts": 3.9,
-   "sports": 0.0,
-   "chill": 0.7,
-   "intro": "San Salvador is the capital city of El Salvador, approximately in the center of the country in a valley near the base of the San Salvador volcano. It provides a good base for exploring the rest of the country as it's a transportation hub, with most major roads running through it due to its central location. Spending a few days exploring this cosmopolitan and internationally-conscious city can be a rewarding experience.",
-   "sights": [
-    [
-     "see",
-     "Metropolitan Cathedral Of San Salvador"
-    ],
-    [
-     "see",
-     "National Palace"
-    ],
-    [
-     "see",
-     "Monument to the Divine Savior of the World"
-    ],
-    [
-     "see",
-     "Monument of Memory and Truth"
-    ],
-    [
-     "do",
-     "National Theatre of El Salvador"
-    ],
-    [
-     "do",
-     "Teatro Presidente"
-    ]
-   ]
-  },
-  "quitoecuador": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Quito",
-   "beach": 0.0,
-   "night": 2.8,
-   "nature": 2.3,
-   "adventure": 1.3,
-   "food": 0.4,
-   "fashion": 1.6,
-   "history": 6.6,
-   "arts": 4.4,
-   "sports": 0.0,
-   "chill": 1.0,
-   "intro": "Quito, the capital of Ecuador, was founded in 1534 on the ruins of an ancient Inca city. Quito's Old City is the largest in the Americas and was one of the first UNESCO World Heritage Sites, recognized as the largest and most intact colonial city center remaining in the Americas. It has undergone a restoration and revitalization program and boasts more than 40 churches, and 16 convents and monasteries. In 2022, 1.8 million people lived in Quito, with 2.9 million in the metropolitan area.",
-   "sights": [
-    [
-     "see",
-     "Museo Nacional -- MuNa (formerly Museo del Banco Central)"
-    ],
-    [
-     "see",
-     "Casa de la Cultura"
-    ],
-    [
-     "see",
-     "Museo de la Ciudad"
-    ],
-    [
-     "see",
-     "Museo Etnohistorico de Artesanias del Ecuador Mindalae"
-    ],
-    [
-     "do",
-     "TelefériQo"
-    ],
-    [
-     "do",
-     "Hike Pichincha Volcano"
-    ],
-    [
-     "do",
-     "Go Mountain Biking"
-    ],
-    [
-     "drink",
-     "Sport Planet"
-    ],
-    [
-     "drink",
-     "Cherusker"
-    ]
-   ]
-  },
-  "portoportugal": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Porto",
-   "beach": 1.1,
-   "night": 5.1,
-   "nature": 0.6,
-   "adventure": 0.2,
-   "food": 0.7,
-   "fashion": 3.2,
-   "history": 2.6,
-   "arts": 4.0,
-   "sports": 0.4,
-   "chill": 0.6,
-   "intro": "Porto is Portugal's second largest city and the capital of the Northern region, and a busy industrial and commercial centre. The city isn't very populous (about 238,000 inhabitants in 2024), but the Porto metropolitan area has some 1.8 million inhabitants in a 50-km radius, with cities like Vila Nova de Gaia, Vila do Conde, Póvoa de Varzim and Espinho. The city is built at the high ground overlooking the Douro River estuary's northern side, and its historical centre was declared a in 1996. It has been continuously inhabited since at least the 4th century BC.",
-   "sights": [
-    [
-     "see",
-     "Palácio da Bolsa"
-    ],
-    [
-     "see",
-     "Sé do Porto"
-    ],
-    [
-     "see",
-     "Port Wine Institute"
-    ],
-    [
-     "see",
-     "City Hall"
-    ],
-    [
-     "do",
-     "Douro river cruise"
-    ],
-    [
-     "do",
-     "Fado Bars"
-    ],
-    [
-     "do",
-     "Teatro Nacional São João (TNSJ)"
-    ],
-    [
-     "drink",
-     "Solar Vinho do Porto"
-    ],
-    [
-     "drink",
-     "Industria"
-    ]
-   ]
-  },
-  "barranquillacolombia": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Barranquilla",
-   "beach": 0.9,
-   "night": 4.7,
-   "nature": 0.0,
-   "adventure": 0.5,
-   "food": 0.5,
-   "fashion": 1.4,
-   "history": 6.6,
-   "arts": 3.3,
-   "sports": 0.5,
-   "chill": 0.9,
-   "intro": "Barranquilla is a city on Colombia’s northern Caribbean coast. It is close to the Magdalena River’s mouth, where the river flows into the Caribbean Sea. The main attraction for tourism is its carnival \"Carnaval de Barranquilla,\" that takes place during the four days before Ash Wednesday. In 2003, UNESCO proclaimed it as one of 28 \"masterpieces of the oral and intangible heritage of humanity\".",
-   "sights": [
-    [
-     "see",
-     "Castillo de Salgar"
-    ],
-    [
-     "see",
-     "Gran Malecón"
-    ],
-    [
-     "see",
-     "Museo Mapuka"
-    ],
-    [
-     "see",
-     "Zoológico de Barranquilla"
-    ],
-    [
-     "do",
-     "Go bowling at: Bolera Moñona"
-    ],
-    [
-     "do",
-     "Xtreme Park Barranquilla"
-    ],
-    [
-     "do",
-     "Mini Golf"
-    ]
-   ]
-  },
-  "barcelonaspain": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Barcelona",
-   "beach": 2.3,
-   "night": 1.9,
-   "nature": 0.1,
-   "adventure": 0.5,
-   "food": 2.0,
-   "fashion": 1.1,
-   "history": 2.7,
-   "arts": 5.1,
-   "sports": 0.9,
-   "chill": 0.4,
-   "intro": "Barcelona is Spain's second largest city, with a population of nearly two million people, and the capital of Catalonia. A major port on the northeastern Mediterranean coast of Spain, Barcelona has a wide variety of attractions that bring in tourists from around the globe. The many faces of Barcelona include the medieval Old Town, and the unique street grid resulting from 19th-century urban planning. The city has long sandy beaches and green parks on the hills, pretty much side-by-side. It is also famous for a number of prominent buildings, of which the most-known are by the architect Antoni Gaudí, including his Sagrada Família, which became Barcelona's symbol to many.",
-   "sights": [
-    [
-     "see",
-     "Barcelona Bus Turístic"
-    ],
-    [
-     "see",
-     "Barcelona City Tour"
-    ],
-    [
-     "see",
-     "Tibidabo Mountain amusement park"
-    ],
-    [
-     "do",
-     "Barcelona Segway Day"
-    ],
-    [
-     "do",
-     "Artoba Tours"
-    ],
-    [
-     "do",
-     "Spanish Civil War tours"
-    ]
-   ]
-  },
-  "zurichswitzerland": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Zurich",
-   "beach": 0.2,
-   "night": 7.9,
-   "nature": 2.6,
-   "adventure": 0.8,
-   "food": 0.7,
-   "fashion": 2.5,
-   "history": 2.3,
-   "arts": 6.9,
-   "sports": 0.6,
-   "chill": 0.7,
-   "intro": "Zurich (German: Zürich, Swiss German: Züri) is the largest city in Switzerland and an international financial centre. Zurich is close to some excellent skiing resorts and many people headed for the Swiss Alps don't spend much time in Zurich itself, but you'd be missing a lot if you don't explore Zurich.",
-   "sights": [
-    [
-     "see",
-     "Bahnhofstrasse"
-    ],
-    [
-     "see",
-     "Lindenhof"
-    ],
-    [
-     "see",
-     "Lake Promenade"
-    ],
-    [
-     "see",
-     "Grossmünster"
-    ],
-    [
-     "do",
-     "Polybahn"
-    ],
-    [
-     "do",
-     "Oberer/Unterer Letten"
-    ],
-    [
-     "do",
-     "trip on the Zürichsee"
-    ],
-    [
-     "drink",
-     "Bar & Lounge 42"
-    ],
-    [
-     "drink",
-     "Bierhalle Wolf"
-    ]
-   ]
-  },
-  "manzanillomexico": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Manzanillo",
-   "beach": 7.9,
-   "night": 0.9,
-   "nature": 5.2,
-   "adventure": 5.2,
-   "food": 0.0,
-   "fashion": 0.0,
-   "history": 1.7,
-   "arts": 5.2,
-   "sports": 0.0,
-   "chill": 0.0,
-   "intro": "Manzanillo is in Colima state in Mexico. Manzanillo makes a great getaway with world famous beaches, festivals with lots of local flavor and fabulous outdoor activities. Splash it up (grab a surf or boogie board), catch dinner (sport fishing) peek into a volcano or explore the deep blue sea.",
-   "sights": [
-    [
-     "do",
-     "Coco Loco Tours"
-    ],
-    [
-     "do",
-     "Ocean Pacific Adventures"
-    ],
-    [
-     "do",
-     "Rainforest tour"
-    ],
-    [
-     "drink",
-     "Nirvana Lounge"
-    ],
-    [
-     "drink",
-     "7/24 Lounge"
-    ]
-   ]
-  },
-  "saintthomasusvirginislands": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Saint Thomas",
-   "beach": 7.7,
-   "night": 2.4,
-   "nature": 0.0,
-   "adventure": 1.7,
-   "food": 0.8,
-   "fashion": 3.6,
-   "history": 1.5,
-   "arts": 2.1,
-   "sports": 0.2,
-   "chill": 0.0,
-   "intro": "",
-   "sights": [
-    [
-     "see",
-     "St Thomas Historical Trust Museum"
-    ],
-    [
-     "see",
-     "Fort Christian"
-    ],
-    [
-     "see",
-     "Coral World"
-    ],
-    [
-     "do",
-     "St. Thomas Skyride to Paradise Point"
-    ],
-    [
-     "do",
-     "Mahogany Run Golf Course"
-    ],
-    [
-     "do",
-     "Captain Nautica Excursions"
-    ],
-    [
-     "drink",
-     "Frenchtown Brewing Co"
-    ]
-   ]
-  },
-  "georgetownguyana": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Georgetown (Guyana)",
-   "beach": 0.0,
-   "night": 2.6,
-   "nature": 2.4,
-   "adventure": 0.0,
-   "food": 0.2,
-   "fashion": 1.9,
-   "history": 3.8,
-   "arts": 3.4,
-   "sports": 0.7,
-   "chill": 0.0,
-   "intro": "Georgetown is the largest city in and capital of Guyana. Georgetown is primarily the business and governmental seat of the country but its fascinating wooden colonial buildings also provide a different experience for tourists. Most tourists visit Georgetown as a launching point to the rainforests of the interior.",
-   "sights": [
-    [
-     "see",
-     "National Museum of Guyana"
-    ],
-    [
-     "see",
-     "Walter Roth Museum of Anthropology"
-    ],
-    [
-     "see",
-     "Castellani house"
-    ],
-    [
-     "see",
-     "Cheddi Jagan Research Center"
-    ],
-    [
-     "do",
-     "Victoria"
-    ],
-    [
-     "do",
-     "Demerara Rum Distillery"
-    ],
-    [
-     "do",
-     "Providence Stadium"
-    ],
-    [
-     "drink",
-     "Latino Bar & Nightclub"
-    ],
-    [
-     "drink",
-     "Palm Court"
-    ]
-   ]
-  },
-  "pittsburghunitedstates": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Pittsburgh",
-   "beach": 0.1,
-   "night": 2.2,
-   "nature": 1.0,
-   "adventure": 1.7,
-   "food": 0.4,
-   "fashion": 1.7,
-   "history": 4.3,
-   "arts": 7.4,
-   "sports": 3.9,
-   "chill": 0.1,
-   "intro": "The pleasure of Pittsburgh remains a well-kept secret. Though not built up by reputation, the city's unique combination of bridges, steep hills, and broad rivers make it one of the most naturally scenic cities in the country. Cheap food and beer abound in this true sports town and the locals are amazingly friendly. A city of about 303,000 (2021) in Allegheny County, at the center of a metro area of about 2.4 million in southwestern Pennsylvania, Pittsburgh is situated at the confluence of three rivers: the Monongahela and Allegheny Rivers, which meet to form the Ohio River.",
-   "sights": [
-    [
-     "do",
-     "Golden Triangle Bike Rental"
-    ]
-   ]
-  },
-  "princerupertcanada": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Prince Rupert",
-   "beach": 0.0,
-   "night": 0.4,
-   "nature": 2.8,
-   "adventure": 1.6,
-   "food": 0.4,
-   "fashion": 0.0,
-   "history": 1.6,
-   "arts": 6.0,
-   "sports": 0.0,
-   "chill": 0.0,
-   "intro": "Prince Rupert, often referred to as just Rupert, is a small port city on the North Coast of British Columbia, Canada.",
-   "sights": [
-    [
-     "see",
-     "Kwinitsa Station Railway Museum"
-    ],
-    [
-     "see",
-     "Pacific Mariners Memorial Park"
-    ],
-    [
-     "see",
-     "Museum of Northern British Columbia"
-    ],
-    [
-     "see",
-     "North Pacific Cannery"
-    ],
-    [
-     "do",
-     "Fishing Prince Rupert"
-    ],
-    [
-     "do",
-     "Kaiensports Fishing Charters"
-    ],
-    [
-     "do",
-     "Northern Bounty Fishing Charters"
-    ],
-    [
-     "drink",
-     "Breaker's Pub"
-    ],
-    [
-     "drink",
-     "Charley's Lounge"
-    ]
-   ]
-  },
-  "saintkittssaintkittsnevis": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Saint Kitts",
-   "beach": 18.9,
-   "night": 12.0,
-   "nature": 6.9,
-   "adventure": 5.2,
-   "food": 0.9,
-   "fashion": 0.9,
-   "history": 7.7,
-   "arts": 0.9,
-   "sports": 2.6,
-   "chill": 0.9,
-   "intro": "Saint Kitts is the larger of the two islands that make up the small Caribbean island nation of Saint Kitts and Nevis.",
-   "sights": [
-    [
-     "see",
-     "Brimstone Hill Fortress National Park"
-    ],
-    [
-     "drink",
-     "Reggae Beach Bar and Restaurant"
-    ]
-   ]
-  },
-  "viennaaustria": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Vienna",
-   "beach": 0.0,
-   "night": 2.4,
-   "nature": 0.1,
-   "adventure": 0.2,
-   "food": 0.3,
-   "fashion": 0.9,
-   "history": 3.3,
-   "arts": 5.2,
-   "sports": 0.4,
-   "chill": 0.4,
-   "intro": "Vienna (German: Wien; Austro-Bavarian: Wean) is the capital of Austria and by far its most populous city, with an urban population of 2 million and a metropolitan population of 2.9 million (2023). It is the country's artistic, cultural, economic and political centre. It is known for its high living standards, relaxed yet elegant lifestyle and rich musical life.",
-   "sights": [
-    [
-     "drink",
-     "Oberlaa"
-    ],
-    [
-     "drink",
-     "Aida"
-    ]
-   ]
-  },
-  "hamburggermany": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Hamburg",
-   "beach": 2.1,
-   "night": 2.6,
-   "nature": 1.6,
-   "adventure": 0.5,
-   "food": 0.5,
-   "fashion": 1.2,
-   "history": 2.9,
-   "arts": 5.1,
-   "sports": 1.1,
-   "chill": 0.3,
-   "intro": "The Free and Hanseatic City of Hamburg (Freie und Hansestadt Hamburg) is Germany's second-largest city and, at the same time, one of Germany's 16 federal states or Bundesländer. Prior to the formation of the modern German state, Hamburg for centuries enjoyed a status as de facto independent city state and regional power and trade hub in the North Sea. Although situated over upriver from the North Sea on the Elbe, Hamburg has been one of Europe's most important ports for centuries, as reflected in its full name referencing the Hanseatic League.",
-   "sights": [
-    [
-     "do",
-     "Hafengeburtstag"
-    ],
-    [
-     "do",
-     "Kirschblütenfest"
-    ],
-    [
-     "do",
-     "Hamburger Dom"
-    ],
-    [
-     "drink",
-     "Wacken Open Air"
-    ]
-   ]
-  },
-  "santiagochile": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Santiago",
-   "beach": 0.6,
-   "night": 3.7,
-   "nature": 0.6,
-   "adventure": 3.1,
-   "food": 0.8,
-   "fashion": 2.3,
-   "history": 3.7,
-   "arts": 2.7,
-   "sports": 1.9,
-   "chill": 0.4,
-   "intro": "Santiago is the capital and economic center of Chile. With its many museums, events, theaters, restaurants, bars and other entertainment and cultural opportunities, it is also the cultural center of the country. For visitors it's both the gateway to the country and a destination in its own right with an eclectic architecture, a vibrant culinary and cultural scene, surrounded by the mighty Andes welcoming skiers, trekkers and friends of wine. Its central location in the country makes it a great base for visiting other areas, and it is possible to ski in the nearby Andes and later be on the beach in the same day.",
-   "sights": [
-    [
-     "do",
-     "Turistik Santiago Hop on – Hop off"
-    ],
-    [
-     "do",
-     "Paso de Uspallata"
-    ]
-   ]
-  },
-  "antiguaantiguabarbuda": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Antigua",
-   "beach": 18.3,
-   "night": 2.4,
-   "nature": 0.0,
-   "adventure": 4.9,
-   "food": 1.2,
-   "fashion": 2.4,
-   "history": 2.4,
-   "arts": 1.2,
-   "sports": 1.2,
-   "chill": 0.0,
-   "intro": "Antigua is the larger of the two main islands that make up Antigua and Barbuda. It is a beautiful getaway and many tourists enjoy the really energetic island culture but also the peace and tranquility that the surrounding seas bring.",
-   "sights": []
-  },
-  "neworleansunitedstates": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "New Orleans",
-   "beach": 0.2,
-   "night": 3.7,
-   "nature": 1.9,
-   "adventure": 0.1,
-   "food": 1.6,
-   "fashion": 0.4,
-   "history": 4.1,
-   "arts": 6.8,
-   "sports": 0.1,
-   "chill": 0.1,
-   "intro": "Way down yonder in New Orleans (French: La Nouvelle-Orléans), you'll find the roots of jazz and a blossoming culture that is unlike anything else on Earth. Here, the laid-back atmosphere of the riverfront South has mixed with French sophistication, Spanish style, and African-American energy to create something greater than the sum of its parts. \"NOLA\" is the largest city in Louisiana and one of the top tourist destinations in the United States.",
-   "sights": [
-    [
-     "see",
-     "St. Louis Cathedral"
-    ],
-    [
-     "see",
-     "Alombrados Encampment"
-    ],
-    [
-     "see",
-     "Island of Salvation Botanica"
-    ],
-    [
-     "see",
-     "Esoterica"
-    ],
-    [
-     "do",
-     "Carousel Gardens Amusement Park"
-    ],
-    [
-     "do",
-     "Steamboat Natchez Riverboat Harbor Jazz Sightseeing Cruise"
-    ],
-    [
-     "do",
-     "Creole Queen Sightseeing Cruise"
-    ],
-    [
-     "drink",
-     "Tales of the Cocktail"
-    ]
-   ]
-  },
-  "saguenaycanada": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Saguenay",
-   "beach": 0.0,
-   "night": 3.2,
-   "nature": 1.6,
-   "adventure": 1.1,
-   "food": 3.2,
-   "fashion": 2.1,
-   "history": 2.6,
-   "arts": 5.8,
-   "sports": 1.1,
-   "chill": 0.0,
-   "intro": "Saguenay is a city of 145,000 (2021) in the Saguenay–Lac-Saint-Jean region of Québec.",
-   "sights": [
-    [
-     "see",
-     "La fabuleuse histoire d'un royaume"
-    ],
-    [
-     "see",
-     "La Pulperie de Chicoutimi"
-    ],
-    [
-     "see",
-     "Musée du Fjord"
-    ],
-    [
-     "see",
-     "Pont d'aluminium d'Arvida"
-    ],
-    [
-     "do",
-     "Croisières du Fjord"
-    ],
-    [
-     "do",
-     "LNAH hockey"
-    ],
-    [
-     "drink",
-     "Brasserie Arvida"
-    ],
-    [
-     "drink",
-     "Café-Théâtre Côté-Cour"
-    ]
-   ]
-  },
-  "anchorageunitedstates": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Anchorage",
-   "beach": 0.1,
-   "night": 3.4,
-   "nature": 3.3,
-   "adventure": 4.9,
-   "food": 1.6,
-   "fashion": 2.2,
-   "history": 0.8,
-   "arts": 6.3,
-   "sports": 0.0,
-   "chill": 0.0,
-   "intro": "Anchorage is the largest city in Alaska, in the Southcentral region. Anchorage is a cosmopolitan port city with a population of 291 247 (2020). It is a consolidated city-borough referred to as a municipality. The urbanized city is defined by Muldoon Road to the east, Rabbit Creek Road to the south, and Cook Inlet to the north and west. Several small suburbs are within the Municipality of Anchorage while physically outside what most Anchorageites would call the \"Anchorage\" proper area. These include Eagle River and Chugiak to the north and Girdwood to the south.",
-   "sights": [
-    [
-     "see",
-     "Anchorage Museum"
-    ],
-    [
-     "see",
-     "Alaska Native Heritage Center"
-    ],
-    [
-     "see",
-     "FOAST Law Enforcement Museum"
-    ],
-    [
-     "see",
-     "Alaska Veterans Museum"
-    ],
-    [
-     "do",
-     "Alaska Center for the Performing Arts"
-    ],
-    [
-     "do",
-     "Anchorage Summer Music Concerts"
-    ],
-    [
-     "do",
-     "H2Oasis Indoor Water Park"
-    ],
-    [
-     "drink",
-     "Bernie's Bungalow Lounge"
-    ],
-    [
-     "drink",
-     "Chilkoot Charlie's"
-    ]
-   ]
-  },
-  "valenciaspain": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Valencia",
-   "beach": 1.9,
-   "night": 3.4,
-   "nature": 0.3,
-   "adventure": 0.1,
-   "food": 1.7,
-   "fashion": 0.2,
-   "history": 3.7,
-   "arts": 5.5,
-   "sports": 0.4,
-   "chill": 0.4,
-   "intro": "Valencia (València in Valencian, pronounced [vaˈlensia], vahl-EHN-see-ah; baˈlenθja [bahl-EHN-thyah] in Spanish) is a charming old city and the capital of the Valencian Community. With just over 830,000 inhabitants in 2023, it is Spain’s third-largest city and, after Barcelona, the most significant cultural centre along the Spanish Mediterranean coast. It is the capital of the autonomous Valencian Community, and is known for tourism and cuisine. In March visitors flock to the city for the annual UNESCO-listed Falles celebration, but the city is worth visiting at other times of year for its paella, ultramodern architecture, and good beaches.",
-   "sights": [
-    [
-     "see",
-     "Ciutat de les Arts i les Ciències"
-    ],
-    [
-     "see",
-     "El Museu de les Ciències Príncipe Felipe"
-    ],
-    [
-     "see",
-     "L’Oceanogràfic"
-    ],
-    [
-     "see",
-     "L’Umbracle"
-    ],
-    [
-     "do",
-     "Festivitat Verge dels Desemparats"
-    ],
-    [
-     "do",
-     "Festa del Corpus Christi"
-    ],
-    [
-     "do",
-     "Els Focs de la Fira"
-    ],
-    [
-     "drink",
-     "Aigua de València"
-    ],
-    [
-     "drink",
-     "Orxata"
-    ]
-   ]
-  },
-  "munichgermany": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Munich",
-   "beach": 0.9,
-   "night": 5.7,
-   "nature": 0.8,
-   "adventure": 0.2,
-   "food": 1.0,
-   "fashion": 0.6,
-   "history": 2.9,
-   "arts": 9.1,
-   "sports": 1.4,
-   "chill": 0.3,
-   "intro": "Munich (German: München, Bavarian: Minga) is the capital of the federal state of Bavaria in the south of Germany. Within the city limits, Munich in 2024 has a population of just under 1.6 million, the third most populous city in Germany. Greater Munich including its suburbs has a population of 3 million. The Munich metropolitan region, which encompasses cities such as Augsburg and Ingolstadt, has a population of 6.2 million.",
-   "sights": []
-  },
-  "havanacuba": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Havana",
-   "beach": 0.3,
-   "night": 4.2,
-   "nature": 0.1,
-   "adventure": 0.5,
-   "food": 0.3,
-   "fashion": 0.3,
-   "history": 3.4,
-   "arts": 3.6,
-   "sports": 0.0,
-   "chill": 0.1,
-   "intro": "Havana (Spanish: La Habana) is the capital city of Cuba, and one of the fifteen provinces of the Republic of Cuba. Visitors come to Havana for its music, history, culture, architecture and monuments. Havana is a lively city that retains a lot of beautiful buildings from its heyday in the late 19th and early 20th centuries, many of which have been deteriorating since the 1950s, creating a romantic atmosphere of a bygone era.",
-   "sights": [
-    [
-     "see",
-     "Museum of the Revolution"
-    ],
-    [
-     "see",
-     "Partagás Cigar factory"
-    ],
-    [
-     "see",
-     "Havana Club Rum Museum"
-    ],
-    [
-     "see",
-     "Plaza de la Revolución"
-    ],
-    [
-     "do",
-     "Walk along the Malecón"
-    ],
-    [
-     "do",
-     "Walk down the Paseo del Prado"
-    ],
-    [
-     "do",
-     "Latin American New Cinema Festival"
-    ],
-    [
-     "drink",
-     "La Bodeguita del Medio"
-    ],
-    [
-     "drink",
-     "El Floridita Bar"
-    ]
-   ]
-  },
-  "stockholmsweden": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Stockholm",
-   "beach": 0.6,
-   "night": 3.6,
-   "nature": 1.2,
-   "adventure": 0.7,
-   "food": 0.5,
-   "fashion": 2.3,
-   "history": 3.2,
-   "arts": 6.1,
-   "sports": 2.0,
-   "chill": 0.2,
-   "intro": "Stockholm is Sweden's capital and largest city, with nearly a million inhabitants in the city, and 2.4 million within Stockholm County (as of 2021). The inner city is made up of 14 islands across Lake Mälaren and three streams into the brackish Baltic Sea, with the Stockholm archipelago with some 24,000 islands, islets and skerries. Over 30% of the city area is made up of waterways, and another 30% is made up of green areas. Air and water are said to be the freshest of any European capital. Stockholm hosts the Nobel Prize ceremony and has around 70 museums.",
-   "sights": [
-    [
-     "do",
-     "Hop On - Hop Off Boat"
-    ],
-    [
-     "do",
-     "Under the bridges of Stockholm"
-    ],
-    [
-     "do",
-     "Royal Canal Tour"
-    ],
-    [
-     "drink",
-     "Systembolaget"
-    ],
-    [
-     "drink",
-     "Drottninggatan"
-    ]
-   ]
-  },
-  "santamartacolombia": {
-   "checked": "2026-12-29",
-   "n": 2,
-   "v": "Santa Marta",
-   "beach": 10.4,
-   "night": 3.9,
-   "nature": 1.6,
-   "adventure": 6.8,
-   "food": 1.6,
-   "fashion": 2.0,
-   "history": 3.3,
-   "arts": 1.6,
-   "sports": 0.0,
-   "chill": 0.3,
-   "intro": "Santa Marta is a Caribbean beach city in the Magdalena Department of Colombia's Costa Norte.",
-   "sights": [
-    [
-     "see",
-     "Museo del Oro"
-    ],
-    [
-     "see",
-     "Simon Bolivar's place of death"
-    ],
-    [
-     "do",
-     "beach near the port"
-    ],
-    [
-     "do",
-     "Playa de Bahia"
-    ],
-    [
-     "do",
-     "Playa los cocos"
-    ],
-    [
-     "drink",
-     "Santo Domingo"
-    ],
-    [
-     "drink",
-     "Crab's Bar"
     ]
    ]
   }
