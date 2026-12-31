@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T15:16+00:00",
+ "updated": "2026-12-31T21:04+00:00",
  "home": "Toronto",
  "home_country": "Canada",
  "currency": "CAD",
  "ground_from": "2027-01-26",
  "areas_checked": {
-  "United States": "2026-12-29",
-  "Caribbean": "2026-12-29",
+  "United States": "2026-12-31",
+  "Caribbean": "2026-12-31",
   "Canada": "2026-12-31",
   "Mexico": "2026-12-29",
   "Central America": "2026-12-29",
@@ -136,10 +136,10 @@
    "price": 184,
    "usual": null,
    "stops": 0,
-   "minutes": 195,
+   "minutes": 205,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Miami",
@@ -160,10 +160,10 @@
    "place": "Saskatoon",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-01-28",
-   "ret": "2027-02-04",
+   "dep": "2027-01-21",
+   "ret": "2027-01-25",
    "price": 186,
-   "usual": 303,
+   "usual": 296,
    "stops": 0,
    "minutes": 226,
    "airline": null,
@@ -188,13 +188,13 @@
    "place": "Regina",
    "country": "Canada",
    "region": "Canada",
-   "dep": "2027-01-23",
-   "ret": "2027-01-31",
-   "price": 225,
-   "usual": 366,
+   "dep": "2027-02-04",
+   "ret": "2027-02-09",
+   "price": 220,
+   "usual": 307,
    "stops": 0,
-   "minutes": 215,
-   "airline": "WestJet",
+   "minutes": 223,
+   "airline": null,
    "src": "Google Flights",
    "checked": "2026-12-31",
    "low60": 1
@@ -341,7 +341,7 @@
    "dep": "2027-01-21",
    "ret": "2027-01-27",
    "price": 279,
-   "usual": null,
+   "usual": 279.0,
    "stops": 0,
    "minutes": 75,
    "airline": "Porter Airlines",
@@ -393,15 +393,29 @@
    "low60": 1
   },
   {
+   "place": "Kelowna",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-04-01",
+   "ret": "2027-04-08",
+   "price": 307,
+   "usual": null,
+   "stops": 0,
+   "minutes": 305,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Denver",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-07",
-   "ret": "2027-01-13",
+   "dep": "2027-01-06",
+   "ret": "2027-01-08",
    "price": 307,
    "usual": 618,
    "stops": 1,
-   "minutes": 387,
+   "minutes": 515,
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-31"
@@ -415,24 +429,10 @@
    "price": 307,
    "usual": 587,
    "stops": 1,
-   "minutes": 371,
+   "minutes": 355,
    "airline": "American",
    "src": "Google Flights",
    "checked": "2026-12-31"
-  },
-  {
-   "place": "Kelowna",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-04-01",
-   "ret": "2027-04-08",
-   "price": 307,
-   "usual": null,
-   "stops": 0,
-   "minutes": 305,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
   },
   {
    "place": "Fredericton",
@@ -449,6 +449,34 @@
    "checked": "2026-12-31"
   },
   {
+   "place": "Nashville",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-04-05",
+   "ret": "2027-04-11",
+   "price": 329,
+   "usual": null,
+   "stops": 0,
+   "minutes": 141,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Boston",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-24",
+   "ret": "2027-01-30",
+   "price": 329,
+   "usual": null,
+   "stops": 0,
+   "minutes": 102,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
    "place": "Montego Bay",
    "country": "Jamaica",
    "region": "Caribbean",
@@ -459,6 +487,77 @@
    "stops": 0,
    "minutes": 260,
    "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Washington, D.C.",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-24",
+   "ret": "2027-01-30",
+   "price": 339,
+   "usual": null,
+   "stops": 0,
+   "minutes": 90,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Baltimore",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-24",
+   "ret": "2027-01-30",
+   "price": 339,
+   "usual": null,
+   "stops": 0,
+   "minutes": 90,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "New York",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-24",
+   "ret": "2027-01-30",
+   "price": 339,
+   "usual": null,
+   "stops": 0,
+   "minutes": 98,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Cancún",
+   "country": "Mexico",
+   "region": "Mexico",
+   "dep": "2027-01-25",
+   "ret": "2027-01-27",
+   "price": 340,
+   "usual": 422,
+   "stops": 0,
+   "minutes": 260,
+   "airline": "Flair Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-31",
+   "low60": 1
+  },
+  {
+   "place": "Chicago",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-22",
+   "ret": "2027-01-28",
+   "price": 346,
+   "usual": null,
+   "stops": 0,
+   "minutes": 123,
+   "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-31"
   },
@@ -490,48 +589,6 @@
    "src": "Google Flights",
    "checked": "2026-12-29",
    "low60": 1
-  },
-  {
-   "place": "Nashville",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-14",
-   "ret": "2027-01-20",
-   "price": 355,
-   "usual": null,
-   "stops": 1,
-   "minutes": 289,
-   "airline": "Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Cancún",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2027-06-10",
-   "ret": "2027-06-12",
-   "price": 356,
-   "usual": 443,
-   "stops": 0,
-   "minutes": 250,
-   "airline": "Flair Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-28"
-  },
-  {
-   "place": "Boston",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-11",
-   "ret": "2027-01-17",
-   "price": 358,
-   "usual": null,
-   "stops": 0,
-   "minutes": 102,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
   },
   {
    "place": "Las Vegas",
@@ -605,6 +662,34 @@
    "checked": "2026-12-29"
   },
   {
+   "place": "Austin",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-14",
+   "ret": "2027-01-21",
+   "price": 364,
+   "usual": 367.0,
+   "stops": 0,
+   "minutes": 240,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Worcester",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-11",
+   "ret": "2027-01-17",
+   "price": 366,
+   "usual": 550,
+   "stops": 1,
+   "minutes": 344,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "St. Louis",
    "country": "United States",
    "region": "United States",
@@ -633,62 +718,6 @@
    "checked": "2026-12-31"
   },
   {
-   "place": "Worcester",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-11",
-   "ret": "2027-01-17",
-   "price": 366,
-   "usual": 550,
-   "stops": 1,
-   "minutes": 344,
-   "airline": "Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Austin",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-05-01",
-   "ret": "2027-05-05",
-   "price": 367,
-   "usual": 559,
-   "stops": 2,
-   "minutes": 548,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Chicago",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-11",
-   "ret": "2027-01-17",
-   "price": 368,
-   "usual": null,
-   "stops": 0,
-   "minutes": 123,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "New York",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-17",
-   "ret": "2027-01-23",
-   "price": 368,
-   "usual": null,
-   "stops": 0,
-   "minutes": 98,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
    "place": "Punta Cana",
    "country": "Dominican Republic",
    "region": "Caribbean",
@@ -704,32 +733,18 @@
    "low60": 1
   },
   {
-   "place": "Washington, D.C.",
+   "place": "Portland",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-01-24",
-   "ret": "2027-01-30",
-   "price": 370,
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 371,
    "usual": null,
-   "stops": 0,
-   "minutes": 98,
+   "stops": 2,
+   "minutes": 579,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Baltimore",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-24",
-   "ret": "2027-01-30",
-   "price": 370,
-   "usual": null,
-   "stops": 0,
-   "minutes": 98,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Liberia",
@@ -764,15 +779,15 @@
    "place": "Puerto Plata",
    "country": "Dominican Republic",
    "region": "Caribbean",
-   "dep": "2027-01-30",
-   "ret": "2027-02-06",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
    "price": 381,
-   "usual": null,
+   "usual": 623,
    "stops": 0,
    "minutes": 260,
    "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "low60": 1
   },
   {
@@ -786,20 +801,6 @@
    "stops": 1,
    "minutes": 575,
    "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Portland",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-05-27",
-   "ret": "2027-06-02",
-   "price": 391,
-   "usual": null,
-   "stops": 2,
-   "minutes": 540,
-   "airline": "Air Canada and WestJet",
    "src": "Google Flights",
    "checked": "2026-12-29"
   },
@@ -958,6 +959,21 @@
    "checked": "2026-12-31"
   },
   {
+   "place": "San Juan",
+   "country": "Puerto Rico",
+   "region": "Caribbean",
+   "dep": "2027-04-17",
+   "ret": "2027-04-24",
+   "price": 433,
+   "usual": null,
+   "stops": 0,
+   "minutes": 275,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31",
+   "low60": 1
+  },
+  {
    "place": "Kamloops",
    "country": "Canada",
    "region": "Canada",
@@ -984,6 +1000,20 @@
    "airline": "WestJet",
    "src": "Google Flights",
    "checked": "2026-12-29"
+  },
+  {
+   "place": "Grand Cayman",
+   "country": "Cayman Islands",
+   "region": "Caribbean",
+   "dep": "2027-01-07",
+   "ret": "2027-01-14",
+   "price": 435,
+   "usual": null,
+   "stops": 0,
+   "minutes": 260,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "Cranbrook",
@@ -1029,20 +1059,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Prince George",
-   "country": "Canada",
-   "region": "Canada",
-   "dep": "2027-01-21",
-   "ret": "2027-01-27",
-   "price": 452,
-   "usual": null,
-   "stops": 1,
-   "minutes": 460,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-31"
-  },
-  {
    "place": "Myrtle Beach",
    "country": "United States",
    "region": "United States",
@@ -1055,6 +1071,20 @@
    "airline": "Delta",
    "src": "Google Flights",
    "checked": "2026-12-29"
+  },
+  {
+   "place": "Prince George",
+   "country": "Canada",
+   "region": "Canada",
+   "dep": "2027-01-21",
+   "ret": "2027-01-27",
+   "price": 452,
+   "usual": null,
+   "stops": 1,
+   "minutes": 460,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "San José del Cabo",
@@ -1072,32 +1102,19 @@
    "low60": 1
   },
   {
-   "place": "Grand Cayman",
-   "country": "Cayman Islands",
+   "place": "Kingston",
+   "country": "Jamaica",
    "region": "Caribbean",
    "dep": "2027-02-18",
-   "ret": "2027-02-24",
-   "price": 456,
-   "usual": null,
-   "stops": 1,
-   "minutes": 465,
-   "airline": "American",
+   "ret": "2027-02-25",
+   "price": 460,
+   "usual": 516.0,
+   "stops": 0,
+   "minutes": 265,
+   "airline": "Flair Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "San Juan",
-   "country": "Puerto Rico",
-   "region": "Caribbean",
-   "dep": "2027-04-04",
-   "ret": "2027-04-13",
-   "price": 464,
-   "usual": null,
-   "stops": 1,
-   "minutes": 520,
-   "airline": "Arajet and United",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31",
+   "low60": 1
   },
   {
    "place": "Curaçao",
@@ -1110,6 +1127,34 @@
    "stops": 1,
    "minutes": 590,
    "airline": "Avianca",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
+   "place": "Nassau",
+   "country": "Bahamas",
+   "region": "Caribbean",
+   "dep": "2027-01-14",
+   "ret": "2027-01-20",
+   "price": 475,
+   "usual": null,
+   "stops": 0,
+   "minutes": 220,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Sint Maarten",
+   "country": "Sint Maarten",
+   "region": "Caribbean",
+   "dep": "2027-02-06",
+   "ret": "2027-02-12",
+   "price": 477,
+   "usual": null,
+   "stops": 1,
+   "minutes": 492,
+   "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-29"
   },
@@ -1142,34 +1187,6 @@
    "checked": "2026-12-31"
   },
   {
-   "place": "Sint Maarten",
-   "country": "Sint Maarten",
-   "region": "Caribbean",
-   "dep": "2027-02-06",
-   "ret": "2027-02-12",
-   "price": 477,
-   "usual": null,
-   "stops": 1,
-   "minutes": 492,
-   "airline": "United",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Nassau",
-   "country": "Bahamas",
-   "region": "Caribbean",
-   "dep": "2027-04-29",
-   "ret": "2027-05-05",
-   "price": 480,
-   "usual": null,
-   "stops": 0,
-   "minutes": 205,
-   "airline": "WestJet",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
    "place": "Tulum",
    "country": "Mexico",
    "region": "Mexico",
@@ -1199,6 +1216,20 @@
    "checked": "2026-12-30"
   },
   {
+   "place": "Minneapolis",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-06-10",
+   "ret": "2027-06-13",
+   "price": 489,
+   "usual": 615,
+   "stops": 0,
+   "minutes": 130,
+   "airline": "Sun Country Airlines",
+   "src": "Google Flights",
+   "checked": "2026-12-29"
+  },
+  {
    "place": "Penticton",
    "country": "Canada",
    "region": "Canada",
@@ -1213,18 +1244,18 @@
    "checked": "2026-12-31"
   },
   {
-   "place": "Minneapolis",
+   "place": "Palm Springs",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-06-10",
-   "ret": "2027-06-13",
-   "price": 489,
-   "usual": 615,
-   "stops": 0,
-   "minutes": 130,
-   "airline": "Sun Country Airlines",
+   "dep": "2027-04-10",
+   "ret": "2027-04-17",
+   "price": 500,
+   "usual": null,
+   "stops": 1,
+   "minutes": 435,
+   "airline": "Delta",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "San Antonio",
@@ -1287,15 +1318,15 @@
    "place": "Santa Barbara",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-02-11",
-   "ret": "2027-02-17",
+   "dep": "2027-03-22",
+   "ret": "2027-03-28",
    "price": 515,
    "usual": null,
-   "stops": 1,
-   "minutes": 509,
+   "stops": 2,
+   "minutes": 485,
    "airline": "United",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Manta",
@@ -1310,20 +1341,6 @@
    "airline": "COPA",
    "src": "Google Flights",
    "checked": "2026-12-31"
-  },
-  {
-   "place": "Kingston",
-   "country": "Jamaica",
-   "region": "Caribbean",
-   "dep": "2027-02-07",
-   "ret": "2027-02-16",
-   "price": 527,
-   "usual": 516.0,
-   "stops": 0,
-   "minutes": 265,
-   "airline": "Flair Airlines",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
   },
   {
    "place": "Medellín",
@@ -1352,6 +1369,20 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-28"
+  },
+  {
+   "place": "Honolulu",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-17",
+   "ret": "2027-01-23",
+   "price": 547,
+   "usual": null,
+   "stops": 0,
+   "minutes": 603,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "Grenada",
@@ -1440,20 +1471,6 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Honolulu",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-16",
-   "ret": "2027-01-23",
-   "price": 564,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1108,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
    "place": "Prince Rupert",
    "country": "Canada",
    "region": "Canada",
@@ -1471,15 +1488,15 @@
    "place": "Asheville",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-02-11",
-   "ret": "2027-02-17",
+   "dep": "2027-04-03",
+   "ret": "2027-04-09",
    "price": 567,
    "usual": null,
    "stops": 1,
-   "minutes": 327,
-   "airline": "Delta",
+   "minutes": 349,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Lisbon",
@@ -1554,18 +1571,32 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Palm Springs",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-04-09",
-   "ret": "2027-04-16",
-   "price": 580,
+   "place": "Fort-de-France",
+   "country": "Martinique",
+   "region": "Caribbean",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
+   "price": 582,
    "usual": null,
-   "stops": 1,
-   "minutes": 565,
-   "airline": "WestJet",
+   "stops": 0,
+   "minutes": 300,
+   "airline": "Air Transat",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Samana",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "dep": "2027-01-10",
+   "ret": "2027-01-17",
+   "price": 585,
+   "usual": 904,
+   "stops": 0,
+   "minutes": 250,
+   "airline": "Air Transat",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "Cozumel",
@@ -1599,15 +1630,29 @@
    "place": "Saint Croix",
    "country": "U.S. Virgin Islands",
    "region": "Caribbean",
-   "dep": "2027-01-30",
-   "ret": "2027-02-05",
+   "dep": "2027-02-06",
+   "ret": "2027-02-12",
    "price": 594,
    "usual": null,
    "stops": 2,
    "minutes": 1179,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Anchorage",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
+   "price": 595,
+   "usual": null,
+   "stops": 2,
+   "minutes": 746,
+   "airline": "Delta",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "Atlanta",
@@ -1635,7 +1680,7 @@
    "minutes": 385,
    "airline": "BermudAir",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Guayaquil",
@@ -1685,15 +1730,15 @@
    "place": "Philadelphia",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-02-11",
-   "ret": "2027-02-17",
-   "price": 612,
+   "dep": "2027-01-23",
+   "ret": "2027-01-30",
+   "price": 611,
    "usual": null,
    "stops": 0,
    "minutes": 96,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Huatulco",
@@ -1735,20 +1780,6 @@
    "stops": 1,
    "minutes": 510,
    "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Samana",
-   "country": "Dominican Republic",
-   "region": "Caribbean",
-   "dep": "2027-01-10",
-   "ret": "2027-01-17",
-   "price": 628,
-   "usual": null,
-   "stops": 0,
-   "minutes": 250,
-   "airline": "Air Transat",
    "src": "Google Flights",
    "checked": "2026-12-29"
   },
@@ -1853,6 +1884,20 @@
    "low60": 1
   },
   {
+   "place": "La Romana",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "dep": "2027-01-24",
+   "ret": "2027-01-31",
+   "price": 640,
+   "usual": null,
+   "stops": 1,
+   "minutes": 440,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
    "place": "Madrid",
    "country": "Spain",
    "region": "Europe",
@@ -1867,18 +1912,18 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "La Romana",
-   "country": "Dominican Republic",
+   "place": "Saint Kitts",
+   "country": "Saint Kitts & Nevis",
    "region": "Caribbean",
-   "dep": "2027-03-07",
-   "ret": "2027-03-14",
-   "price": 644,
-   "usual": 1029,
-   "stops": 1,
-   "minutes": 410,
+   "dep": "2027-04-10",
+   "ret": "2027-04-17",
+   "price": 642,
+   "usual": null,
+   "stops": 0,
+   "minutes": 290,
    "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Reykjavík",
@@ -1907,20 +1952,6 @@
    "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-31"
-  },
-  {
-   "place": "Fort-de-France",
-   "country": "Martinique",
-   "region": "Caribbean",
-   "dep": "2027-01-16",
-   "ret": "2027-01-23",
-   "price": 650,
-   "usual": null,
-   "stops": 0,
-   "minutes": 300,
-   "airline": "Air Transat",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
   },
   {
    "place": "Munich",
@@ -1999,7 +2030,7 @@
    "region": "Europe",
    "dep": "2027-03-02",
    "ret": "2027-03-06",
-   "price": 660,
+   "price": 659,
    "usual": 887,
    "stops": 1,
    "minutes": 690,
@@ -2023,6 +2054,20 @@
    "checked": "2026-12-29"
   },
   {
+   "place": "Savannah",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-01-16",
+   "ret": "2027-01-23",
+   "price": 667,
+   "usual": null,
+   "stops": 1,
+   "minutes": 285,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
    "place": "Barcelona",
    "country": "Spain",
    "region": "Europe",
@@ -2037,18 +2082,46 @@
    "checked": "2026-12-29"
   },
   {
+   "place": "Pointe-à-Pitre",
+   "country": "Guadeloupe",
+   "region": "Caribbean",
+   "dep": "2027-04-01",
+   "ret": "2027-04-08",
+   "price": 671,
+   "usual": null,
+   "stops": 1,
+   "minutes": 430,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
    "place": "Saint Thomas",
    "country": "U.S. Virgin Islands",
    "region": "Caribbean",
-   "dep": "2027-01-25",
-   "ret": "2027-02-02",
+   "dep": "2027-01-31",
+   "ret": "2027-02-09",
    "price": 679,
    "usual": null,
-   "stops": 1,
+   "stops": 2,
    "minutes": 446,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Santo Domingo",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "dep": "2027-01-17",
+   "ret": "2027-01-25",
+   "price": 682,
+   "usual": null,
+   "stops": 1,
+   "minutes": 590,
+   "airline": "Air Canada",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "Georgetown",
@@ -2094,20 +2167,6 @@
    "low60": 1
   },
   {
-   "place": "Saint Kitts",
-   "country": "Saint Kitts & Nevis",
-   "region": "Caribbean",
-   "dep": "2027-04-03",
-   "ret": "2027-04-10",
-   "price": 689,
-   "usual": null,
-   "stops": 0,
-   "minutes": 290,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
    "place": "Hamburg",
    "country": "Germany",
    "region": "Europe",
@@ -2150,20 +2209,6 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Antigua",
-   "country": "Antigua & Barbuda",
-   "region": "Caribbean",
-   "dep": "2027-01-01",
-   "ret": "2027-01-07",
-   "price": 693,
-   "usual": null,
-   "stops": 1,
-   "minutes": 454,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-27"
-  },
-  {
    "place": "New Orleans",
    "country": "United States",
    "region": "United States",
@@ -2193,18 +2238,18 @@
    "low60": 1
   },
   {
-   "place": "Anchorage",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-01-16",
-   "ret": "2027-01-23",
-   "price": 700,
+   "place": "Antigua",
+   "country": "Antigua & Barbuda",
+   "region": "Caribbean",
+   "dep": "2027-01-14",
+   "ret": "2027-01-21",
+   "price": 697,
    "usual": null,
-   "stops": 2,
-   "minutes": 766,
-   "airline": "Delta",
+   "stops": 0,
+   "minutes": 295,
+   "airline": "Air Canada",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "València",
@@ -2219,20 +2264,6 @@
    "airline": "Porter Airlines and Air Transat",
    "src": "Google Flights",
    "checked": "2026-12-29"
-  },
-  {
-   "place": "Havana",
-   "country": "Cuba",
-   "region": "Caribbean",
-   "dep": "2027-01-07",
-   "ret": "2027-01-13",
-   "price": 711,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1168,
-   "airline": "COPA",
-   "src": "Google Flights",
-   "checked": "2026-12-27"
   },
   {
    "place": "Stockholm",
@@ -2277,34 +2308,6 @@
    "checked": "2026-12-29"
   },
   {
-   "place": "Pointe-à-Pitre",
-   "country": "Guadeloupe",
-   "region": "Caribbean",
-   "dep": "2027-04-01",
-   "ret": "2027-04-08",
-   "price": 717,
-   "usual": null,
-   "stops": 1,
-   "minutes": 430,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Dominica",
-   "country": "Dominica",
-   "region": "Caribbean",
-   "dep": "2027-01-01",
-   "ret": "2027-01-09",
-   "price": 720,
-   "usual": null,
-   "stops": 2,
-   "minutes": 516,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-27"
-  },
-  {
    "place": "Prague",
    "country": "Czechia",
    "region": "Europe",
@@ -2347,15 +2350,15 @@
    "checked": "2026-12-31"
   },
   {
-   "place": "Santo Domingo",
-   "country": "Dominican Republic",
-   "region": "Caribbean",
-   "dep": "2027-01-17",
-   "ret": "2027-01-25",
-   "price": 722,
+   "place": "Monterrey",
+   "country": "Mexico",
+   "region": "Mexico",
+   "dep": "2027-03-01",
+   "ret": "2027-03-07",
+   "price": 723,
    "usual": null,
-   "stops": 1,
-   "minutes": 590,
+   "stops": 0,
+   "minutes": 285,
    "airline": "Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-29"
@@ -2373,20 +2376,6 @@
    "airline": "Delta",
    "src": "Google Flights",
    "checked": "2026-12-31"
-  },
-  {
-   "place": "Monterrey",
-   "country": "Mexico",
-   "region": "Mexico",
-   "dep": "2027-03-01",
-   "ret": "2027-03-07",
-   "price": 723,
-   "usual": null,
-   "stops": 0,
-   "minutes": 285,
-   "airline": "Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
   },
   {
    "place": "Cork",
@@ -2415,6 +2404,20 @@
    "airline": "American and Air Canada",
    "src": "Google Flights",
    "checked": "2026-12-29"
+  },
+  {
+   "place": "Havana",
+   "country": "Cuba",
+   "region": "Caribbean",
+   "dep": "2027-01-23",
+   "ret": "2027-01-29",
+   "price": 725,
+   "usual": null,
+   "stops": 1,
+   "minutes": 1051,
+   "airline": "COPA",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "Madeira",
@@ -2606,15 +2609,15 @@
    "place": "Tobago",
    "country": "Trinidad & Tobago",
    "region": "Caribbean",
-   "dep": "2027-01-11",
-   "ret": "2027-01-18",
+   "dep": "2027-01-16",
+   "ret": "2027-01-22",
    "price": 741,
    "usual": null,
    "stops": 1,
    "minutes": 510,
    "airline": "Caribbean Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Frankfurt",
@@ -2672,6 +2675,20 @@
    "airline": "United",
    "src": "Google Flights",
    "checked": "2026-12-29"
+  },
+  {
+   "place": "Salt Lake City",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-07",
+   "ret": "2027-02-13",
+   "price": 755,
+   "usual": null,
+   "stops": 2,
+   "minutes": 737,
+   "airline": "Air Canada and United",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "Querétaro",
@@ -2744,6 +2761,20 @@
    "checked": "2026-12-30"
   },
   {
+   "place": "Dominica",
+   "country": "Dominica",
+   "region": "Caribbean",
+   "dep": "2027-02-20",
+   "ret": "2027-02-27",
+   "price": 763,
+   "usual": null,
+   "stops": 2,
+   "minutes": 512,
+   "airline": "American",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
    "place": "Glasgow",
    "country": "United Kingdom",
    "region": "Europe",
@@ -2761,15 +2792,15 @@
    "place": "Las Palmas de Gran Canaria",
    "country": "Spain",
    "region": "Europe",
-   "dep": "2027-04-05",
-   "ret": "2027-04-13",
+   "dep": "2027-04-12",
+   "ret": "2027-04-18",
    "price": 767,
    "usual": 1318,
    "stops": 1,
    "minutes": 840,
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "place": "Brindisi",
@@ -2847,15 +2878,15 @@
    "place": "Charleston",
    "country": "United States",
    "region": "United States",
-   "dep": "2027-03-11",
-   "ret": "2027-03-17",
-   "price": 781,
+   "dep": "2027-04-03",
+   "ret": "2027-04-10",
+   "price": 777,
    "usual": null,
    "stops": 1,
-   "minutes": 311,
-   "airline": "American and Delta",
+   "minutes": 279,
+   "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Comayagua",
@@ -2969,20 +3000,6 @@
    "airline": "Tap Air Portugal",
    "src": "Google Flights",
    "checked": "2026-12-28"
-  },
-  {
-   "place": "Savannah",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-03-06",
-   "ret": "2027-03-13",
-   "price": 800,
-   "usual": null,
-   "stops": 1,
-   "minutes": 255,
-   "airline": "American",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
   },
   {
    "place": "Tenerife",
@@ -3137,7 +3154,7 @@
    "minutes": 526,
    "airline": "COPA",
    "src": "Google Flights",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "low60": 1
   },
   {
@@ -3158,15 +3175,15 @@
    "place": "Longyearbyen",
    "country": "Svalbard & Jan Mayen",
    "region": "Other",
-   "dep": "2027-04-25",
-   "ret": "2027-05-03",
+   "dep": "2027-04-18",
+   "ret": "2027-04-26",
    "price": 842,
    "usual": 1287,
    "stops": 2,
    "minutes": 905,
    "airline": "Scandinavian Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "place": "Lanzarote",
@@ -3453,6 +3470,20 @@
    "checked": "2026-12-16"
   },
   {
+   "place": "Kauai",
+   "country": "United States",
+   "region": "United States",
+   "dep": "2027-02-22",
+   "ret": "2027-03-02",
+   "price": 896,
+   "usual": null,
+   "stops": 2,
+   "minutes": 1387,
+   "airline": "Alaska",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
    "place": "Caracas",
    "country": "Venezuela",
    "region": "South America",
@@ -3507,7 +3538,7 @@
    "minutes": 1022,
    "airline": "American",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Akureyri",
@@ -3564,20 +3595,6 @@
    "airline": "KLM",
    "src": "Google Flights",
    "checked": "2026-12-20"
-  },
-  {
-   "place": "Kauai",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-02-01",
-   "ret": "2027-02-10",
-   "price": 923,
-   "usual": null,
-   "stops": 2,
-   "minutes": 1061,
-   "airline": "Delta",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
   },
   {
    "place": "Santiago de los Caballeros",
@@ -3647,20 +3664,6 @@
    "stops": 2,
    "minutes": 2094,
    "airline": "United and Winair",
-   "src": "Google Flights",
-   "checked": "2026-12-29"
-  },
-  {
-   "place": "Salt Lake City",
-   "country": "United States",
-   "region": "United States",
-   "dep": "2027-03-11",
-   "ret": "2027-03-17",
-   "price": 949,
-   "usual": null,
-   "stops": 1,
-   "minutes": 397,
-   "airline": "American and United",
    "src": "Google Flights",
    "checked": "2026-12-29"
   },
@@ -3904,7 +3907,7 @@
    "minutes": 622,
    "airline": "Cape Air, United, and Winair",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Campeche",
@@ -4133,7 +4136,7 @@
    "minutes": 490,
    "airline": "Caribbean Airlines",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
   },
   {
    "place": "Tallinn",
@@ -4793,18 +4796,46 @@
    "checked": "2026-12-25"
   },
   {
+   "place": "Paros",
+   "country": "Greece",
+   "region": "Europe",
+   "dep": "2027-04-04",
+   "ret": "2027-04-11",
+   "price": 1257,
+   "usual": 2310,
+   "stops": 2,
+   "minutes": 915,
+   "airline": null,
+   "src": "Google Flights",
+   "checked": "2026-12-31"
+  },
+  {
    "place": "Virgin Gorda",
    "country": "British Virgin Islands",
    "region": "Caribbean",
-   "dep": "2027-01-28",
-   "ret": "2027-02-03",
-   "price": 1276,
+   "dep": "2027-01-30",
+   "ret": "2027-02-05",
+   "price": 1262,
    "usual": null,
    "stops": 2,
-   "minutes": 1170,
-   "airline": "Cape Air, Tradewind Aviation, and United",
+   "minutes": 1073,
+   "airline": "Cape Air, Air Canada, Tradewind Aviation, and United",
    "src": "Google Flights",
-   "checked": "2026-12-29"
+   "checked": "2026-12-31"
+  },
+  {
+   "place": "Seoul",
+   "country": "South Korea",
+   "region": "Asia",
+   "dep": "2027-04-28",
+   "ret": "2027-05-03",
+   "price": 1264,
+   "usual": 1595,
+   "stops": 1,
+   "minutes": 1135,
+   "airline": "WestJet",
+   "src": "Google Flights",
+   "checked": "2026-12-31"
   },
   {
    "place": "Dalaman",
@@ -4975,20 +5006,6 @@
    "url": "https://kiwi.com/u/zc5c7fsrpn",
    "src": "Kiwi.com",
    "checked": "2026-12-16"
-  },
-  {
-   "place": "Seoul",
-   "country": "South Korea",
-   "region": "Asia",
-   "dep": "2027-02-04",
-   "ret": "2027-02-10",
-   "price": 1344,
-   "usual": null,
-   "stops": 1,
-   "minutes": 1215,
-   "airline": "Jeju Air and Air Canada",
-   "src": "Google Flights",
-   "checked": "2026-12-26"
   },
   {
    "place": "Brisbane",
@@ -7033,7 +7050,7 @@
    "checked": "2026-12-16"
   },
   {
-   "place": "Taveuni Island",
+   "place": "Taveuni",
    "country": "Fiji",
    "region": "Oceania",
    "dep": "2027-01-07",
@@ -7692,6 +7709,14 @@
    "source": null,
    "taxes": true,
    "checked": "2026-12-31"
+  },
+  "houstonunitedstates": {
+   "name": "Wanderstay Houston Hostel",
+   "rating": 4.5,
+   "night": 59.17,
+   "source": null,
+   "taxes": true,
+   "checked": "2026-12-31"
   }
  },
  "packs": {
@@ -7715,19 +7740,19 @@
   "liberiacostarica": {
    "place": "Liberia",
    "country": "Costa Rica",
-   "checked": "2026-12-28"
+   "checked": "2026-12-31"
   },
   "puntacanadominicanrepublic": {
    "place": "Punta Cana",
    "country": "Dominican Republic",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "hotel": "AC Hotel Punta Cana",
    "rating": 4.4,
    "source": null,
-   "dep": "2027-01-06",
-   "ret": "2027-01-11",
-   "flight": 376,
-   "stay": 521.5
+   "dep": "2027-01-18",
+   "ret": "2027-01-23",
+   "flight": 368,
+   "stay": 523.0
   },
   "providencialesturkscaicosislands": {
    "place": "Providenciales",
@@ -8746,7 +8771,7 @@
   }
  },
  "notes": [
-  "left out 14 fares that are not cheap (3+ stops or far above their region): Canberra, Hobart, Mo'orea, Hamilton, Mount Hagen, Rabaul, Chuuk, Dawson City, Iqaluit, Inuvik, Pond Inlet, Kuujjuaq"
+  "left out 2 fares that are not cheap (3+ stops or far above their region): Juneau, Nome"
  ],
  "fx": {
   "base": "CAD",
@@ -9619,6 +9644,60 @@
     ]
    ]
   },
+  "kelownacanada": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Kelowna",
+   "beach": 6.0,
+   "night": 2.5,
+   "nature": 6.7,
+   "adventure": 3.8,
+   "food": 2.2,
+   "fashion": 2.2,
+   "history": 0.4,
+   "arts": 3.3,
+   "sports": 3.3,
+   "chill": 0.0,
+   "intro": "Kelowna is a city in the Okanagan region of British Columbia. Kelowna is the largest inland city in British Columbia, in the heart of BC's wine country. Okanagan Lake is the main draw in the summer.",
+   "sights": [
+    [
+     "see",
+     "Bertram Creek Regional Park"
+    ],
+    [
+     "see",
+     "City Park"
+    ],
+    [
+     "see",
+     "Boyce-Gyro Beach Park"
+    ],
+    [
+     "see",
+     "Knox Mountain Park"
+    ],
+    [
+     "do",
+     "Parkinson Recreation Center"
+    ],
+    [
+     "do",
+     "Capital News Center"
+    ],
+    [
+     "do",
+     "Ballet Kelowna"
+    ],
+    [
+     "drink",
+     "97 Street Pub"
+    ],
+    [
+     "drink",
+     "The Blue Gator"
+    ]
+   ]
+  },
   "denverunitedstates": {
    "checked": "2026-12-31",
    "n": 2,
@@ -9715,60 +9794,6 @@
     ]
    ]
   },
-  "kelownacanada": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Kelowna",
-   "beach": 6.0,
-   "night": 2.5,
-   "nature": 6.7,
-   "adventure": 3.8,
-   "food": 2.2,
-   "fashion": 2.2,
-   "history": 0.4,
-   "arts": 3.3,
-   "sports": 3.3,
-   "chill": 0.0,
-   "intro": "Kelowna is a city in the Okanagan region of British Columbia. Kelowna is the largest inland city in British Columbia, in the heart of BC's wine country. Okanagan Lake is the main draw in the summer.",
-   "sights": [
-    [
-     "see",
-     "Bertram Creek Regional Park"
-    ],
-    [
-     "see",
-     "City Park"
-    ],
-    [
-     "see",
-     "Boyce-Gyro Beach Park"
-    ],
-    [
-     "see",
-     "Knox Mountain Park"
-    ],
-    [
-     "do",
-     "Parkinson Recreation Center"
-    ],
-    [
-     "do",
-     "Capital News Center"
-    ],
-    [
-     "do",
-     "Ballet Kelowna"
-    ],
-    [
-     "drink",
-     "97 Street Pub"
-    ],
-    [
-     "drink",
-     "The Blue Gator"
-    ]
-   ]
-  },
   "frederictoncanada": {
    "checked": "2026-12-31",
    "n": 2,
@@ -9823,6 +9848,77 @@
     ]
    ]
   },
+  "nashvilleunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Nashville",
+   "beach": 0.0,
+   "night": 3.7,
+   "nature": 1.3,
+   "adventure": 0.2,
+   "food": 0.9,
+   "fashion": 2.2,
+   "history": 2.6,
+   "arts": 5.4,
+   "sports": 6.4,
+   "chill": 0.1,
+   "intro": "Nashville is the capital of the American state of Tennessee. With 716,000 residents in 2022, it is the state's largest city. Nashville is sometimes called the \"Country Music Capital of the World\" or more often \"Music City, USA\"; however, Nashville has done much to escape its country music image and become a regional center of culture and commerce. In fact, Dell, Nissan, and Amazon have all moved some operations to or near the city. The music is various; major rap artists and rock bands (Jelly Roll, Young Buck, Haystak, Kings of Leon, Paramore, and Ben Folds) claim Nashville as their hometown, and the city is also the epicenter of the contemporary Christian music industry.",
+   "sights": [
+    [
+     "see",
+     "AT&T Building"
+    ],
+    [
+     "see",
+     "John Seigenthaler Pedestrian Bridge"
+    ],
+    [
+     "see",
+     "Nashville's Second Avenue"
+    ],
+    [
+     "see",
+     "Country Music Hall of Fame and Museum"
+    ],
+    [
+     "do",
+     "Adventure Science Center"
+    ],
+    [
+     "do",
+     "Yazoo Brewery"
+    ],
+    [
+     "do",
+     "The Escape Game - Berry Hill"
+    ],
+    [
+     "drink",
+     "Ugly Mugs Coffee & Tea"
+    ],
+    [
+     "drink",
+     "Barista Parlor"
+    ]
+   ]
+  },
+  "bostonunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Boston",
+   "beach": 0.6,
+   "night": 1.8,
+   "nature": 0.6,
+   "adventure": 0.3,
+   "food": 0.6,
+   "fashion": 1.0,
+   "history": 3.6,
+   "arts": 3.9,
+   "sports": 3.4,
+   "chill": 0.1,
+   "intro": "A city of history and tradition, Boston offers a proud legacy of culture, education, and numerous sporting championships. The \"shining city on a hill\"s independent spirit has been displayed to the world ever since colonists were angry over a British tax on their beloved tea and dumped shiploads of it into the harbor in protest. In the early 1600s, the peninsula in Massachusetts that would become known as Boston was controlled by Native Americans until John Smith (English soldier, explorer, colonial governor, Admiral of New England, and author) named the area New England to attract European settlers. Boston was founded in 1630 by John Winthrop, making it one of the oldest cities in the U.S.",
+   "sights": []
+  },
   "montegobayjamaica": {
    "checked": "2026-12-31",
    "n": 2,
@@ -9858,6 +9954,171 @@
     [
      "do",
      "Dunn’s River Falls & Park"
+    ]
+   ]
+  },
+  "washingtondcunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Washington, D.C.",
+   "beach": 0.2,
+   "night": 3.4,
+   "nature": 0.5,
+   "adventure": 0.8,
+   "food": 0.6,
+   "fashion": 4.2,
+   "history": 2.0,
+   "arts": 6.2,
+   "sports": 1.9,
+   "chill": 0.1,
+   "intro": "Washington, D.C., the capital of the United States of America and the seat of its three branches of government, has an unparalleled collection of free, public museums, and the lion's share of the nation's most treasured monuments and memorials. The vistas on the National Mall between the Capitol, Washington Monument, White House, and Lincoln Memorial are iconic throughout the world. D.C. is not only a political center; it is exciting, cosmopolitan, and international and has shopping, dining, and nightlife on par with a world-class metropolis.",
+   "sights": [
+    [
+     "do",
+     "A Capitol Fourth"
+    ],
+    [
+     "do",
+     "Around the World Embassy Tour"
+    ],
+    [
+     "do",
+     "National Cherry Blossom Festival"
+    ]
+   ]
+  },
+  "baltimoreunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Baltimore",
+   "beach": 0.2,
+   "night": 3.8,
+   "nature": 0.7,
+   "adventure": 0.3,
+   "food": 0.7,
+   "fashion": 1.5,
+   "history": 3.9,
+   "arts": 5.9,
+   "sports": 2.0,
+   "chill": 0.0,
+   "intro": "Slices of American history are around every corner in Baltimore. Maryland's largest city is a gritty old seaport town that's perhaps most famous as the site of Fort McHenry, where, at the height of the War of 1812, the sight of a tattered but defiant American flag flying over the harbor, despite a furious British bombardment, inspired Francis Scott Key to write the poem that was later adapted into the U.S. national anthem \"Star-Spangled Banner\".",
+   "sights": []
+  },
+  "newyorkunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "New York City",
+   "beach": 1.3,
+   "night": 1.7,
+   "nature": 0.5,
+   "adventure": 0.5,
+   "food": 0.6,
+   "fashion": 1.5,
+   "history": 0.5,
+   "arts": 6.1,
+   "sports": 3.6,
+   "chill": 0.2,
+   "intro": "New York (known as \"The Big Apple\", \"NYC,\" and often called \"New York City\") is a global center for media, entertainment, art, fashion, research, finance, and trade. The bustling, cosmopolitan heart of the 4th largest metropolis in the world and by far the most populous city in the United States, New York has long been a key entry point and a defining city for the nation.",
+   "sights": [
+    [
+     "see",
+     "GoCity Pass"
+    ],
+    [
+     "see",
+     "New York Pass"
+    ],
+    [
+     "see",
+     "New York CityPASS"
+    ],
+    [
+     "do",
+     "Brooklyn Cyclones"
+    ]
+   ]
+  },
+  "cancunmexico": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Cancún",
+   "beach": 8.7,
+   "night": 5.7,
+   "nature": 0.6,
+   "adventure": 4.2,
+   "food": 1.6,
+   "fashion": 2.0,
+   "history": 2.5,
+   "arts": 2.4,
+   "sports": 2.7,
+   "chill": 2.0,
+   "intro": "Cancún is a popular Caribbean tourist destination on the northeast tip of Mexico's Yucatán Peninsula, in Quintana Roo, which also is called the Mexican Caribbean. In addition to 22 km (14 miles) of beaches, you'll find a wide variety of resorts, spas, golf courses, night clubs, and shopping malls.",
+   "sights": [
+    [
+     "see",
+     "Interactive Aquarium"
+    ],
+    [
+     "see",
+     "El Rey Archaeological Zone"
+    ],
+    [
+     "see",
+     "Yamil Lu'um"
+    ],
+    [
+     "see",
+     "Punta Cancun lighthouse"
+    ],
+    [
+     "do",
+     "Captain Hook Cancun"
+    ],
+    [
+     "do",
+     "Xoximilco"
+    ],
+    [
+     "do",
+     "Columbus Romantic Dinner Cancun"
+    ],
+    [
+     "drink",
+     "Señor Frogs"
+    ],
+    [
+     "drink",
+     "Dady'O"
+    ]
+   ]
+  },
+  "chicagounitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Chicago",
+   "beach": 1.5,
+   "night": 2.2,
+   "nature": 2.3,
+   "adventure": 1.0,
+   "food": 0.4,
+   "fashion": 1.0,
+   "history": 3.9,
+   "arts": 4.5,
+   "sports": 2.2,
+   "chill": 0.0,
+   "intro": "Chicago is the home of the blues and the truth of jazz, the heart of comedy and the idea of the skyscraper. Here, the age of railroads found its center, and airplanes followed suit. \"Stormy, Husky, Brawling / City of Big Shoulders,\" Chicago is a Heartland boomtown, its ethos defined by urban planner Daniel Burnham's immortal vision: \"Make no little plans; they have no magic to stir men's blood.\" It is one of the world's great cities and the third largest city in the United States, behind only New York City and Los Angeles.",
+   "sights": [
+    [
+     "do",
+     "Northwestern Wildcats"
+    ],
+    [
+     "do",
+     "DePaul Blue Demons"
+    ],
+    [
+     "do",
+     "Loyola Ramblers"
     ]
    ]
   },
@@ -9936,131 +10197,6 @@
      "Italian Heritage Parade"
     ]
    ]
-  },
-  "nashvilleunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Nashville",
-   "beach": 0.0,
-   "night": 3.7,
-   "nature": 1.3,
-   "adventure": 0.2,
-   "food": 0.9,
-   "fashion": 2.2,
-   "history": 2.6,
-   "arts": 5.4,
-   "sports": 6.4,
-   "chill": 0.1,
-   "intro": "Nashville is the capital of the American state of Tennessee. With 716,000 residents in 2022, it is the state's largest city. Nashville is sometimes called the \"Country Music Capital of the World\" or more often \"Music City, USA\"; however, Nashville has done much to escape its country music image and become a regional center of culture and commerce. In fact, Dell, Nissan, and Amazon have all moved some operations to or near the city. The music is various; major rap artists and rock bands (Jelly Roll, Young Buck, Haystak, Kings of Leon, Paramore, and Ben Folds) claim Nashville as their hometown, and the city is also the epicenter of the contemporary Christian music industry.",
-   "sights": [
-    [
-     "see",
-     "AT&T Building"
-    ],
-    [
-     "see",
-     "John Seigenthaler Pedestrian Bridge"
-    ],
-    [
-     "see",
-     "Nashville's Second Avenue"
-    ],
-    [
-     "see",
-     "Country Music Hall of Fame and Museum"
-    ],
-    [
-     "do",
-     "Adventure Science Center"
-    ],
-    [
-     "do",
-     "Yazoo Brewery"
-    ],
-    [
-     "do",
-     "The Escape Game - Berry Hill"
-    ],
-    [
-     "drink",
-     "Ugly Mugs Coffee & Tea"
-    ],
-    [
-     "drink",
-     "Barista Parlor"
-    ]
-   ]
-  },
-  "cancunmexico": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Cancún",
-   "beach": 8.7,
-   "night": 5.7,
-   "nature": 0.6,
-   "adventure": 4.2,
-   "food": 1.6,
-   "fashion": 2.0,
-   "history": 2.5,
-   "arts": 2.4,
-   "sports": 2.7,
-   "chill": 2.0,
-   "intro": "Cancún is a popular Caribbean tourist destination on the northeast tip of Mexico's Yucatán Peninsula, in Quintana Roo, which also is called the Mexican Caribbean. In addition to 22 km (14 miles) of beaches, you'll find a wide variety of resorts, spas, golf courses, night clubs, and shopping malls.",
-   "sights": [
-    [
-     "see",
-     "Interactive Aquarium"
-    ],
-    [
-     "see",
-     "El Rey Archaeological Zone"
-    ],
-    [
-     "see",
-     "Yamil Lu'um"
-    ],
-    [
-     "see",
-     "Punta Cancun lighthouse"
-    ],
-    [
-     "do",
-     "Captain Hook Cancun"
-    ],
-    [
-     "do",
-     "Xoximilco"
-    ],
-    [
-     "do",
-     "Columbus Romantic Dinner Cancun"
-    ],
-    [
-     "drink",
-     "Señor Frogs"
-    ],
-    [
-     "drink",
-     "Dady'O"
-    ]
-   ]
-  },
-  "bostonunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Boston",
-   "beach": 0.6,
-   "night": 1.8,
-   "nature": 0.6,
-   "adventure": 0.3,
-   "food": 0.6,
-   "fashion": 1.0,
-   "history": 3.6,
-   "arts": 3.9,
-   "sports": 3.4,
-   "chill": 0.1,
-   "intro": "A city of history and tradition, Boston offers a proud legacy of culture, education, and numerous sporting championships. The \"shining city on a hill\"s independent spirit has been displayed to the world ever since colonists were angry over a British tax on their beloved tea and dumped shiploads of it into the harbor in protest. In the early 1600s, the peninsula in Massachusetts that would become known as Boston was controlled by Native Americans until John Smith (English soldier, explorer, colonial governor, Admiral of New England, and author) named the area New England to attract European settlers. Boston was founded in 1630 by John Winthrop, making it one of the oldest cities in the U.S.",
-   "sights": []
   },
   "lasvegasunitedstates": {
    "checked": "2026-12-31",
@@ -10284,6 +10420,48 @@
     ]
    ]
   },
+  "austinunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Austin",
+   "beach": 0.0,
+   "night": 1.6,
+   "nature": 1.2,
+   "adventure": 0.6,
+   "food": 2.6,
+   "fashion": 0.6,
+   "history": 0.6,
+   "arts": 12.9,
+   "sports": 2.6,
+   "chill": 0.0,
+   "intro": "Austin is a city of about 1,054,000 (2026) surpassing Fort Worth to become the 4th most populous city in Texas. It is on the southeast edge of the Hill Country region of Texas, making it the fourth-largest city in the state and the 11th-largest in the country. It is the capital of Texas and a college town, and also a center of an alternative culture away from the major cities on the US coasts, though the city is rapidly gentrifying with its rising popularity. Austin's attitude is commonly emblazoned about town on T-shirts and bumper stickers that read: \"Keep Austin Weird.\" Austin is also marketed as the Live Music Capital of the World due to the large number of venues.",
+   "sights": [
+    [
+     "do",
+     "Access ATX Tours"
+    ],
+    [
+     "do",
+     "Twisted Texas Tour"
+    ],
+    [
+     "do",
+     "Segway Tours"
+    ],
+    [
+     "drink",
+     "Independence Brewing Co."
+    ],
+    [
+     "drink",
+     "Live Oak Brewing"
+    ]
+   ]
+  },
+  "worcesterunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2
+  },
   "stlouisunitedstates": {
    "checked": "2026-12-31",
    "n": 2,
@@ -10392,112 +10570,6 @@
     ]
    ]
   },
-  "worcesterunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2
-  },
-  "austinunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Austin",
-   "beach": 0.0,
-   "night": 1.6,
-   "nature": 1.2,
-   "adventure": 0.6,
-   "food": 2.6,
-   "fashion": 0.6,
-   "history": 0.6,
-   "arts": 12.9,
-   "sports": 2.6,
-   "chill": 0.0,
-   "intro": "Austin is a city of about 1,054,000 (2026) surpassing Fort Worth to become the 4th most populous city in Texas. It is on the southeast edge of the Hill Country region of Texas, making it the fourth-largest city in the state and the 11th-largest in the country. It is the capital of Texas and a college town, and also a center of an alternative culture away from the major cities on the US coasts, though the city is rapidly gentrifying with its rising popularity. Austin's attitude is commonly emblazoned about town on T-shirts and bumper stickers that read: \"Keep Austin Weird.\" Austin is also marketed as the Live Music Capital of the World due to the large number of venues.",
-   "sights": [
-    [
-     "do",
-     "Access ATX Tours"
-    ],
-    [
-     "do",
-     "Twisted Texas Tour"
-    ],
-    [
-     "do",
-     "Segway Tours"
-    ],
-    [
-     "drink",
-     "Independence Brewing Co."
-    ],
-    [
-     "drink",
-     "Live Oak Brewing"
-    ]
-   ]
-  },
-  "chicagounitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Chicago",
-   "beach": 1.5,
-   "night": 2.2,
-   "nature": 2.3,
-   "adventure": 1.0,
-   "food": 0.4,
-   "fashion": 1.0,
-   "history": 3.9,
-   "arts": 4.5,
-   "sports": 2.2,
-   "chill": 0.0,
-   "intro": "Chicago is the home of the blues and the truth of jazz, the heart of comedy and the idea of the skyscraper. Here, the age of railroads found its center, and airplanes followed suit. \"Stormy, Husky, Brawling / City of Big Shoulders,\" Chicago is a Heartland boomtown, its ethos defined by urban planner Daniel Burnham's immortal vision: \"Make no little plans; they have no magic to stir men's blood.\" It is one of the world's great cities and the third largest city in the United States, behind only New York City and Los Angeles.",
-   "sights": [
-    [
-     "do",
-     "Northwestern Wildcats"
-    ],
-    [
-     "do",
-     "DePaul Blue Demons"
-    ],
-    [
-     "do",
-     "Loyola Ramblers"
-    ]
-   ]
-  },
-  "newyorkunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "New York City",
-   "beach": 1.3,
-   "night": 1.7,
-   "nature": 0.5,
-   "adventure": 0.5,
-   "food": 0.6,
-   "fashion": 1.5,
-   "history": 0.5,
-   "arts": 6.1,
-   "sports": 3.6,
-   "chill": 0.2,
-   "intro": "New York (known as \"The Big Apple\", \"NYC,\" and often called \"New York City\") is a global center for media, entertainment, art, fashion, research, finance, and trade. The bustling, cosmopolitan heart of the 4th largest metropolis in the world and by far the most populous city in the United States, New York has long been a key entry point and a defining city for the nation.",
-   "sights": [
-    [
-     "see",
-     "GoCity Pass"
-    ],
-    [
-     "see",
-     "New York Pass"
-    ],
-    [
-     "see",
-     "New York CityPASS"
-    ],
-    [
-     "do",
-     "Brooklyn Cyclones"
-    ]
-   ]
-  },
   "puntacanadominicanrepublic": {
    "checked": "2026-12-31",
    "n": 2,
@@ -10540,52 +10612,35 @@
     ]
    ]
   },
-  "washingtondcunitedstates": {
+  "portlandunitedstates": {
    "checked": "2026-12-31",
    "n": 2,
-   "v": "Washington, D.C.",
-   "beach": 0.2,
-   "night": 3.4,
-   "nature": 0.5,
-   "adventure": 0.8,
-   "food": 0.6,
-   "fashion": 4.2,
-   "history": 2.0,
-   "arts": 6.2,
-   "sports": 1.9,
+   "v": "Portland (Oregon)",
+   "beach": 1.1,
+   "night": 1.9,
+   "nature": 1.9,
+   "adventure": 0.6,
+   "food": 0.9,
+   "fashion": 1.8,
+   "history": 1.9,
+   "arts": 5.3,
+   "sports": 0.3,
    "chill": 0.1,
-   "intro": "Washington, D.C., the capital of the United States of America and the seat of its three branches of government, has an unparalleled collection of free, public museums, and the lion's share of the nation's most treasured monuments and memorials. The vistas on the National Mall between the Capitol, Washington Monument, White House, and Lincoln Memorial are iconic throughout the world. D.C. is not only a political center; it is exciting, cosmopolitan, and international and has shopping, dining, and nightlife on par with a world-class metropolis.",
+   "intro": "Few American cities can match the youthful spirit of Portland, \"The City of Roses\". The largest city in the state of Oregon, Portland's residents are proud of their city, which draws people for its scenic beauty, great outdoors environment, excellent microbreweries, and eco-friendly urban planning policies, as well as a reputation for colorful characters and a proudly liberal outlook with an attitude to match.",
    "sights": [
     [
      "do",
-     "A Capitol Fourth"
+     "Portland World Naked Bike Ride"
     ],
     [
      "do",
-     "Around the World Embassy Tour"
+     "Portland Rose Festival"
     ],
     [
      "do",
-     "National Cherry Blossom Festival"
+     "Portland Thorns FC"
     ]
    ]
-  },
-  "baltimoreunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Baltimore",
-   "beach": 0.2,
-   "night": 3.8,
-   "nature": 0.7,
-   "adventure": 0.3,
-   "food": 0.7,
-   "fashion": 1.5,
-   "history": 3.9,
-   "arts": 5.9,
-   "sports": 2.0,
-   "chill": 0.0,
-   "intro": "Slices of American history are around every corner in Baltimore. Maryland's largest city is a gritty old seaport town that's perhaps most famous as the site of Fort McHenry, where, at the height of the War of 1812, the sight of a tattered but defiant American flag flying over the harbor, despite a furious British bombardment, inspired Francis Scott Key to write the poem that was later adapted into the U.S. national anthem \"Star-Spangled Banner\".",
-   "sights": []
   },
   "liberiacostarica": {
    "checked": "2026-12-31",
@@ -10733,36 +10788,6 @@
    "chill": 0.0,
    "intro": "Frank Lloyd Wright is said to have quipped, \"Tip the world over on its side and everything loose will land in Los Angeles,\" a quote that has since been repeated both by those who love and hate L.A. The \"City of Angels\" is home to people who hail from all parts of the globe and an important center of culture, business, media, and international trade. However, it's most famous for being a major center of the world's television, motion picture, and music industry, which forms the base of the city's status and lures visitors for its show business history and celebrity culture.",
    "sights": []
-  },
-  "portlandunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Portland (Oregon)",
-   "beach": 1.1,
-   "night": 1.9,
-   "nature": 1.8,
-   "adventure": 0.6,
-   "food": 0.9,
-   "fashion": 1.8,
-   "history": 1.9,
-   "arts": 5.3,
-   "sports": 0.3,
-   "chill": 0.1,
-   "intro": "Few American cities can match the youthful spirit of Portland, \"The City of Roses\". The largest city in the state of Oregon, Portland's residents are proud of their city, which draws people for its scenic beauty, great outdoors environment, excellent microbreweries, and eco-friendly urban planning policies, as well as a reputation for colorful characters and a proudly liberal outlook with an attitude to match.",
-   "sights": [
-    [
-     "do",
-     "Portland World Naked Bike Ride"
-    ],
-    [
-     "do",
-     "Portland Rose Festival"
-    ],
-    [
-     "do",
-     "Portland Thorns FC"
-    ]
-   ]
   },
   "londonontariocanada": {
    "checked": "2026-12-31",
@@ -11282,6 +11307,60 @@
     ]
    ]
   },
+  "sanjuanpuertorico": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "San Juan",
+   "beach": 7.2,
+   "night": 3.5,
+   "nature": 0.8,
+   "adventure": 0.5,
+   "food": 0.6,
+   "fashion": 2.4,
+   "history": 4.1,
+   "arts": 5.8,
+   "sports": 0.4,
+   "chill": 0.3,
+   "intro": "San Juan is the capital of Puerto Rico and its largest city, with 342,000 (2020) inhabitants in the municipality and 2,203,000 in the metropolitan area. Founded in 1521 by the Spanish conquistadors, San Juan is the oldest city under the jurisdiction of the United States. San Juan is located in the north-east coast of Puerto Rico and features distinctly centuries-old architecture, such as Spanish military forts built from the 1540s to 1800s, an active harbor, and a very active economic area in the Hato Rey and Santurce districts. San Juan has magnificent beaches, hotels, plazas, historic sites, and museums.",
+   "sights": [
+    [
+     "see",
+     "San Juan National Historic Site"
+    ],
+    [
+     "see",
+     "El Castillo San Felipe del Morro"
+    ],
+    [
+     "see",
+     "El Castillo de San Cristóbal"
+    ],
+    [
+     "see",
+     "Alcaldia"
+    ],
+    [
+     "do",
+     "Casa Bacardí (Bacardi Rum Factory)"
+    ],
+    [
+     "do",
+     "La Perla"
+    ],
+    [
+     "do",
+     "Segway Tours"
+    ],
+    [
+     "drink",
+     "Club Brava"
+    ],
+    [
+     "drink",
+     "Nuyorican Cafe"
+    ]
+   ]
+  },
   "kamloopscanada": {
    "checked": "2026-12-31",
    "n": 2,
@@ -11386,6 +11465,28 @@
     ]
    ]
   },
+  "grandcaymancaymanislands": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Booti Booti National Park",
+   "beach": 13.2,
+   "night": 0.0,
+   "nature": 44.7,
+   "adventure": 1.7,
+   "food": 0.0,
+   "fashion": 0.0,
+   "history": 11.6,
+   "arts": 1.7,
+   "sports": 0.0,
+   "chill": 1.7,
+   "intro": "Booti Booti National Park (Worimi: Butibuti) is a coastal national park on New South Wales' Mid-North Coast. It lies between two bodies of water and offers plenty to see and do, making it a popular holiday spot for families with children and those simply seeking to go out and relax.",
+   "sights": [
+    [
+     "see",
+     "Cape Hawke Lookout"
+    ]
+   ]
+  },
   "cranbrookcanada": {
    "checked": "2026-12-31",
    "n": 2,
@@ -11442,9 +11543,9 @@
    "adventure": 1.1,
    "food": 2.6,
    "fashion": 1.2,
-   "history": 0.7,
-   "arts": 6.7,
-   "sports": 1.5,
+   "history": 0.8,
+   "arts": 6.6,
+   "sports": 1.4,
    "chill": 0.1,
    "intro": "Seattle, Washington, sits at one of the most beautiful spots in the United States. Occupying a narrow isthmus between the Puget Sound and Lake Washington, it is the biggest city in the Pacific Northwest, with 780,000 people in Seattle and over four million people in the metro area. Seen from above, carpets of evergreen trees, pristine blue waters, and snowy white mountains surround the downtown's metallic skyscrapers, earning the city its nickname The Emerald City.",
    "sights": [
@@ -11520,6 +11621,48 @@
     ]
    ]
   },
+  "myrtlebeachunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Myrtle Beach",
+   "beach": 38.0,
+   "night": 5.1,
+   "nature": 0.8,
+   "adventure": 0.4,
+   "food": 0.8,
+   "fashion": 2.0,
+   "history": 0.4,
+   "arts": 5.5,
+   "sports": 6.3,
+   "chill": 0.8,
+   "intro": "Myrtle Beach is a major tourist destination and the central focus of the Grand Strand coast of South Carolina. It is widely known for its wide beaches, numerous golf courses, seafood restaurants, and outlet-style shopping, as well as one of the highest concentrations of miniature golf courses you'll find anywhere. A popular spring break destination, Myrtle Beach is heavily developed and crowded, in contrast to other Southern beaches, such as the Outer Banks in North Carolina, and attracts a lot of tourists from other Southern states or \"Snowbirds\" from the North, who may own a condominium or timeshare along the coast.",
+   "sights": [
+    [
+     "see",
+     "Broadway at the Beach"
+    ],
+    [
+     "see",
+     "Ripley's Aquarium of Myrtle Beach"
+    ],
+    [
+     "do",
+     "The Pavilion Park"
+    ],
+    [
+     "do",
+     "Family Kingdom Amusement Park"
+    ],
+    [
+     "do",
+     "Myrtle Waves Water Park"
+    ],
+    [
+     "drink",
+     "Atlas Tap House"
+    ]
+   ]
+  },
   "princegeorgecanada": {
    "checked": "2026-12-31",
    "n": 2,
@@ -11570,48 +11713,6 @@
     ]
    ]
   },
-  "myrtlebeachunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Myrtle Beach",
-   "beach": 38.0,
-   "night": 5.1,
-   "nature": 0.8,
-   "adventure": 0.4,
-   "food": 0.8,
-   "fashion": 2.0,
-   "history": 0.4,
-   "arts": 5.5,
-   "sports": 6.3,
-   "chill": 0.8,
-   "intro": "Myrtle Beach is a major tourist destination and the central focus of the Grand Strand coast of South Carolina. It is widely known for its wide beaches, numerous golf courses, seafood restaurants, and outlet-style shopping, as well as one of the highest concentrations of miniature golf courses you'll find anywhere. A popular spring break destination, Myrtle Beach is heavily developed and crowded, in contrast to other Southern beaches, such as the Outer Banks in North Carolina, and attracts a lot of tourists from other Southern states or \"Snowbirds\" from the North, who may own a condominium or timeshare along the coast.",
-   "sights": [
-    [
-     "see",
-     "Broadway at the Beach"
-    ],
-    [
-     "see",
-     "Ripley's Aquarium of Myrtle Beach"
-    ],
-    [
-     "do",
-     "The Pavilion Park"
-    ],
-    [
-     "do",
-     "Family Kingdom Amusement Park"
-    ],
-    [
-     "do",
-     "Myrtle Waves Water Park"
-    ],
-    [
-     "drink",
-     "Atlas Tap House"
-    ]
-   ]
-  },
   "sanjosedelcabomexico": {
    "checked": "2026-12-31",
    "n": 2,
@@ -11646,79 +11747,57 @@
     ]
    ]
   },
-  "grandcaymancaymanislands": {
+  "kingstonjamaica": {
    "checked": "2026-12-31",
    "n": 2,
-   "v": "Booti Booti National Park",
-   "beach": 13.2,
-   "night": 0.0,
-   "nature": 44.7,
-   "adventure": 1.7,
-   "food": 0.0,
-   "fashion": 0.0,
-   "history": 11.6,
-   "arts": 1.7,
-   "sports": 0.0,
-   "chill": 1.7,
-   "intro": "Booti Booti National Park (Worimi: Butibuti) is a coastal national park on New South Wales' Mid-North Coast. It lies between two bodies of water and offers plenty to see and do, making it a popular holiday spot for families with children and those simply seeking to go out and relax.",
-   "sights": [
-    [
-     "see",
-     "Cape Hawke Lookout"
-    ]
-   ]
-  },
-  "sanjuanpuertorico": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "San Juan",
-   "beach": 7.2,
-   "night": 3.5,
-   "nature": 0.8,
-   "adventure": 0.5,
-   "food": 0.6,
-   "fashion": 2.4,
+   "v": "Kingston (Jamaica)",
+   "beach": 1.0,
+   "night": 5.1,
+   "nature": 1.2,
+   "adventure": 0.4,
+   "food": 1.4,
+   "fashion": 1.0,
    "history": 4.1,
-   "arts": 5.8,
-   "sports": 0.4,
-   "chill": 0.3,
-   "intro": "San Juan is the capital of Puerto Rico and its largest city, with 342,000 (2020) inhabitants in the municipality and 2,203,000 in the metropolitan area. Founded in 1521 by the Spanish conquistadors, San Juan is the oldest city under the jurisdiction of the United States. San Juan is located in the north-east coast of Puerto Rico and features distinctly centuries-old architecture, such as Spanish military forts built from the 1540s to 1800s, an active harbor, and a very active economic area in the Hato Rey and Santurce districts. San Juan has magnificent beaches, hotels, plazas, historic sites, and museums.",
+   "arts": 8.2,
+   "sports": 2.0,
+   "chill": 0.4,
+   "intro": "Kingston, the capital and largest city of Jamaica, is nestled on the southeastern coast of the island. Visitors often come to the birthplaces of reggae. Trenchtown and other parts of the city may be best visited on a guided tour as it is unwise to visit on your own.",
    "sights": [
     [
      "see",
-     "San Juan National Historic Site"
+     "Devon House"
     ],
     [
      "see",
-     "El Castillo San Felipe del Morro"
+     "National Gallery of Jamaica"
     ],
     [
      "see",
-     "El Castillo de San Cristóbal"
+     "Gordon House"
     ],
     [
      "see",
-     "Alcaldia"
+     "Headquarter House"
     ],
     [
      "do",
-     "Casa Bacardí (Bacardi Rum Factory)"
+     "Spartan Health Club"
     ],
     [
      "do",
-     "La Perla"
+     "Constant Spring Golf Club"
     ],
     [
      "do",
-     "Segway Tours"
+     "Royal Jamaican Yacht Club"
     ],
     [
      "drink",
-     "Club Brava"
+     "The Deck"
     ],
     [
      "drink",
-     "Nuyorican Cafe"
+     "Mingles Bar and Lounge"
     ]
    ]
   },
@@ -11761,6 +11840,78 @@
     [
      "do",
      "Curaçao Sea Aquarium"
+    ]
+   ]
+  },
+  "nassaubahamas": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Nassau",
+   "beach": 4.9,
+   "night": 5.8,
+   "nature": 0.0,
+   "adventure": 0.9,
+   "food": 0.0,
+   "fashion": 2.2,
+   "history": 7.1,
+   "arts": 4.0,
+   "sports": 0.9,
+   "chill": 0.4,
+   "intro": "Nassau is the capital of The Bahamas. It is the largest city in the Bahamas and its low-rise sprawl dominates the eastern half of New Providence Island. The city's name is locally pronounced like \"NAH-sor\" but without the R.",
+   "sights": [
+    [
+     "see",
+     "Ardastra Gardens, Zoo & Conservation Center"
+    ],
+    [
+     "see",
+     "National Art Gallery of the Bahamas"
+    ],
+    [
+     "see",
+     "Pirates of Nassau Museum"
+    ],
+    [
+     "see",
+     "Fort Fincastle"
+    ],
+    [
+     "do",
+     "Queen's Staircase"
+    ],
+    [
+     "drink",
+     "Señor Frogs"
+    ],
+    [
+     "drink",
+     "Club Waterloo"
+    ]
+   ]
+  },
+  "sintmaartensintmaarten": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Philipsburg",
+   "beach": 28.1,
+   "night": 13.4,
+   "nature": 1.3,
+   "adventure": 1.3,
+   "food": 1.3,
+   "fashion": 9.4,
+   "history": 1.3,
+   "arts": 2.7,
+   "sports": 2.7,
+   "chill": 1.3,
+   "intro": "Philipsburg is the capital of \"Dutch Side\" Sint Maarten on the island of Saint Martin in the Caribbean sea. It is a busy port for cruise ships and one of the Caribbean's best shopping spots. It has won many international awards as cruise port due to its combination of beach close by the port, aforementioned shopping opportunities, activity offer and small town feel.",
+   "sights": [
+    [
+     "drink",
+     "Grumpy's"
+    ],
+    [
+     "drink",
+     "The Pier"
     ]
    ]
   },
@@ -11844,78 +11995,6 @@
     ]
    ]
   },
-  "sintmaartensintmaarten": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Philipsburg",
-   "beach": 28.1,
-   "night": 13.4,
-   "nature": 1.3,
-   "adventure": 1.3,
-   "food": 1.3,
-   "fashion": 9.4,
-   "history": 1.3,
-   "arts": 2.7,
-   "sports": 2.7,
-   "chill": 1.3,
-   "intro": "Philipsburg is the capital of \"Dutch Side\" Sint Maarten on the island of Saint Martin in the Caribbean sea. It is a busy port for cruise ships and one of the Caribbean's best shopping spots. It has won many international awards as cruise port due to its combination of beach close by the port, aforementioned shopping opportunities, activity offer and small town feel.",
-   "sights": [
-    [
-     "drink",
-     "Grumpy's"
-    ],
-    [
-     "drink",
-     "The Pier"
-    ]
-   ]
-  },
-  "nassaubahamas": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Nassau",
-   "beach": 4.9,
-   "night": 5.8,
-   "nature": 0.0,
-   "adventure": 0.9,
-   "food": 0.0,
-   "fashion": 2.2,
-   "history": 7.1,
-   "arts": 4.0,
-   "sports": 0.9,
-   "chill": 0.4,
-   "intro": "Nassau is the capital of The Bahamas. It is the largest city in the Bahamas and its low-rise sprawl dominates the eastern half of New Providence Island. The city's name is locally pronounced like \"NAH-sor\" but without the R.",
-   "sights": [
-    [
-     "see",
-     "Ardastra Gardens, Zoo & Conservation Center"
-    ],
-    [
-     "see",
-     "National Art Gallery of the Bahamas"
-    ],
-    [
-     "see",
-     "Pirates of Nassau Museum"
-    ],
-    [
-     "see",
-     "Fort Fincastle"
-    ],
-    [
-     "do",
-     "Queen's Staircase"
-    ],
-    [
-     "drink",
-     "Señor Frogs"
-    ],
-    [
-     "drink",
-     "Club Waterloo"
-    ]
-   ]
-  },
   "tulummexico": {
    "checked": "2026-12-31",
    "n": 2,
@@ -11974,6 +12053,23 @@
    "checked": "2026-12-31",
    "n": 2
   },
+  "minneapolisunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Minneapolis",
+   "beach": 1.6,
+   "night": 5.0,
+   "nature": 10.4,
+   "adventure": 1.4,
+   "food": 0.5,
+   "fashion": 3.8,
+   "history": 4.0,
+   "arts": 8.3,
+   "sports": 5.0,
+   "chill": 0.0,
+   "intro": "Minneapolis is a city of about 430,000 people (2019) and the largest city in Minnesota. Along with neighboring Saint Paul, it forms the urban core of the Twin Cities region, the third largest metropolitan area in the Midwest after Chicago and Detroit.",
+   "sights": []
+  },
   "pentictoncanada": {
    "checked": "2026-12-31",
    "n": 2,
@@ -12028,22 +12124,55 @@
     ]
    ]
   },
-  "minneapolisunitedstates": {
+  "palmspringsunitedstates": {
    "checked": "2026-12-31",
    "n": 2,
-   "v": "Minneapolis",
-   "beach": 1.6,
-   "night": 5.0,
-   "nature": 10.4,
+   "v": "Palm Springs",
+   "beach": 0.6,
+   "night": 3.2,
+   "nature": 18.2,
    "adventure": 1.4,
-   "food": 0.5,
-   "fashion": 3.8,
-   "history": 4.0,
-   "arts": 8.3,
-   "sports": 5.0,
-   "chill": 0.0,
-   "intro": "Minneapolis is a city of about 430,000 people (2019) and the largest city in Minnesota. Along with neighboring Saint Paul, it forms the urban core of the Twin Cities region, the third largest metropolitan area in the Midwest after Chicago and Detroit.",
-   "sights": []
+   "food": 0.0,
+   "fashion": 2.9,
+   "history": 2.3,
+   "arts": 8.7,
+   "sports": 2.6,
+   "chill": 3.2,
+   "intro": "Palm Springs is a resort city in the California desert. It became a destination during the 1950s and 1960s when Hollywood movie stars flocked there in droves. Nowadays, the area offers entertainment for all ages, although the most common demographics consists of retirees. Palm Springs offers a wealth of indoor and outdoor activities. Known for its hiking, mid-century modern architecture, stunning natural beauty and sparkling pools, Palm Springs has the perfect blend of outdoor activities and casual relaxation. Palm Springs is a favorite for gay travelers, naturist communities, and many other people.",
+   "sights": [
+    [
+     "see",
+     "Indian Canyons"
+    ],
+    [
+     "see",
+     "Palm Springs Art Museum"
+    ],
+    [
+     "see",
+     "Palm Springs Air Museum"
+    ],
+    [
+     "see",
+     "Agua Caliente Cultural Museum"
+    ],
+    [
+     "do",
+     "Palm Springs Aerial Tramway"
+    ],
+    [
+     "do",
+     "Palm Springs International Film Festival"
+    ],
+    [
+     "do",
+     "Palm Springs International Festival of Short Films"
+    ],
+    [
+     "drink",
+     "Tryst Bar And Lounge"
+    ]
+   ]
   },
   "sanantoniounitedstates": {
    "checked": "2026-12-31",
@@ -12325,60 +12454,6 @@
     ]
    ]
   },
-  "kingstonjamaica": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Kingston (Jamaica)",
-   "beach": 1.0,
-   "night": 5.1,
-   "nature": 1.2,
-   "adventure": 0.4,
-   "food": 1.4,
-   "fashion": 1.0,
-   "history": 4.1,
-   "arts": 8.2,
-   "sports": 2.0,
-   "chill": 0.4,
-   "intro": "Kingston, the capital and largest city of Jamaica, is nestled on the southeastern coast of the island. Visitors often come to the birthplaces of reggae. Trenchtown and other parts of the city may be best visited on a guided tour as it is unwise to visit on your own.",
-   "sights": [
-    [
-     "see",
-     "Devon House"
-    ],
-    [
-     "see",
-     "National Gallery of Jamaica"
-    ],
-    [
-     "see",
-     "Gordon House"
-    ],
-    [
-     "see",
-     "Headquarter House"
-    ],
-    [
-     "do",
-     "Spartan Health Club"
-    ],
-    [
-     "do",
-     "Constant Spring Golf Club"
-    ],
-    [
-     "do",
-     "Royal Jamaican Yacht Club"
-    ],
-    [
-     "drink",
-     "The Deck"
-    ],
-    [
-     "drink",
-     "Mingles Bar and Lounge"
-    ]
-   ]
-  },
   "medellincolombia": {
    "checked": "2026-12-31",
    "n": 2,
@@ -12436,6 +12511,23 @@
   "montroseunitedstates": {
    "checked": "2026-12-31",
    "n": 2
+  },
+  "honoluluunitedstates": {
+   "checked": "2026-12-31",
+   "n": 2,
+   "v": "Honolulu",
+   "beach": 9.7,
+   "night": 0.8,
+   "nature": 2.5,
+   "adventure": 1.9,
+   "food": 0.2,
+   "fashion": 3.0,
+   "history": 2.3,
+   "arts": 6.6,
+   "sports": 0.6,
+   "chill": 0.0,
+   "intro": "The capital of Hawaii and its primary point of entry, Honolulu is by far the state's largest city, with 980,000 people—two-thirds of the state's population—residing within the metro area as of 2018. Situated on the southern shore of the island of Oahu, Honolulu serves as the center of government and commerce for the state, the home of the largest airport in the Hawaiian Islands, and the site of the state's best-known tourist destination: Waikiki Beach.",
+   "sights": []
   },
   "grenadagrenada": {
    "checked": "2026-12-31",
@@ -12643,23 +12735,6 @@
     ]
    ]
   },
-  "honoluluunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Honolulu",
-   "beach": 9.7,
-   "night": 0.8,
-   "nature": 2.5,
-   "adventure": 1.9,
-   "food": 0.2,
-   "fashion": 3.0,
-   "history": 2.3,
-   "arts": 6.6,
-   "sports": 0.6,
-   "chill": 0.0,
-   "intro": "The capital of Hawaii and its primary point of entry, Honolulu is by far the state's largest city, with 980,000 people—two-thirds of the state's population—residing within the metro area as of 2018. Situated on the southern shore of the island of Oahu, Honolulu serves as the center of government and commerce for the state, the home of the largest airport in the Hawaiian Islands, and the site of the state's best-known tourist destination: Waikiki Beach.",
-   "sights": []
-  },
   "princerupertcanada": {
    "checked": "2026-12-31",
    "n": 2,
@@ -12849,60 +12924,6 @@
     [
      "drink",
      "Savvy on the Bay"
-    ]
-   ]
-  },
-  "kailuakonaunitedstates": {
-   "checked": "2026-12-31",
-   "n": 2,
-   "v": "Kailua-Kona",
-   "beach": 16.3,
-   "night": 1.0,
-   "nature": 5.9,
-   "adventure": 11.5,
-   "food": 0.7,
-   "fashion": 1.7,
-   "history": 5.9,
-   "arts": 2.1,
-   "sports": 0.7,
-   "chill": 4.2,
-   "intro": "Kailua-Kona, often referred to as \"Kona\" by the locals, is nestled at the bottom of the Hualalai Volcano. It is the main town on the western side of the Big Island of Hawaii, but with a population of about 20,000 (plus a few thousand more in neighboring suburbs) it is hardly a metropolis. Kona has become known for sport fishing, snorkeling, sunsets and coffee, which is cultivated on the slopes of Mount Hualalai. Since 1981, it has been the starting and finishing point of the original Ironman Triathlon, now known as the Ironman World Championship.",
-   "sights": [
-    [
-     "see",
-     "Coffee plantations"
-    ],
-    [
-     "see",
-     "[[Kaloko-Honokohau National Historical Park"
-    ],
-    [
-     "see",
-     "Sadie Seymour Botanical Gardens"
-    ],
-    [
-     "see",
-     "Hulihe'e Palace"
-    ],
-    [
-     "do",
-     "Kona Manta Ray Snorkel Tours"
-    ],
-    [
-     "do",
-     "Yoga Hale"
-    ],
-    [
-     "do",
-     "Kona Mike's Surf Adventures"
-    ],
-    [
-     "drink",
-     "Huggo's"
-    ],
-    [
-     "drink",
-     "Jamba Juice"
     ]
    ]
   }
