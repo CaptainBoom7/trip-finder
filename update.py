@@ -457,6 +457,7 @@ def photos():
     lum = lambda h: (lambda r, g, b: (.299 * r + .587 * g + .114 * b) / 255)(*[int(h[i:i + 2], 16) for i in (1, 3, 5)]) if re.fullmatch(r"#[0-9a-fA-F]{6}", h or "") else .5
     old, retry = (today - dt.timedelta(c.get("photos_refresh_days", 90))).isoformat(), (today - dt.timedelta(7)).isoformat()
     want_n, keep_n = c.get("photos_min", 5), c.get("photos_max", 8)
+    tries = c.get("photo_tries", 12)  # after this many searches Unsplash has nothing new for a place: stop, so it can't use up every hour's searches
     if c.get("photos_for_other_cities", True):  # places only other cities see get the site's own picks, so no card is left blank; your votes still win
         places += away(c, have)
     todo, seen = [], set()
@@ -474,10 +475,13 @@ def photos():
         h = have.get(kk)
         auto = (not approve or kk not in main) and not reviewed(kk) and (not h or h.get("n") != 3 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry))
         cc = cands.get(kk)  # photos for you to review: needed once per place, and again when you have voted on them all without 5 yeses
-        more = (kk in main or cc is not None) and (cc is None or (not cc.get("c") and cc.get("pg", 1) < 8) or (reviewed(kk) and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", []))))
+        more = (kk in main or cc is not None) and (cc is None or (not cc.get("c") and cc.get("pg", 1) < 8) or (reviewed(kk) and cc.get("pg", 1) < tries and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", []))))
         if auto or more:
             todo.append((p, co, where, auto))
     todo.sort(key=lambda x: (not reviewed(norm(x[0] + x[1])), bool((cands.get(norm(x[0] + x[1])) or {}).get("c")) or len((have.get(norm(x[0] + x[1])) or {}).get("p", [])) >= 3, not x[3]))  # places you are reviewing, then places with nothing to show
+    first = c.get("photo_review_first", 12)  # at most this many places under review go first each run, least searched first; the rest wait behind places with no photo
+    mine = sorted((x for x in todo if reviewed(norm(x[0] + x[1]))), key=lambda x: (cands.get(norm(x[0] + x[1])) or {}).get("pg", 0))
+    todo = mine[:first] + [x for x in todo if not reviewed(norm(x[0] + x[1]))] + mine[first:]
     cap, calls, left, limit, done = c.get("photo_searches_per_run", 4000), 0, 99, 50, 0
     text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
                                *[t.get("title", "") for t in x.get("tags") or []]])
