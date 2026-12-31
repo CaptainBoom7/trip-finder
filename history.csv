@@ -3596,3 +3596,134 @@ checked,place,country,depart,return,price,currency,stops,airline
 2026-12-30,Halifax,Canada,2027-02-02,2027-02-04,173,CAD,0,Flair Airlines
 2026-12-30,Orlando,United States,2027-03-28,2027-04-01,227,CAD,0,Flair Airlines
 2026-12-30,Tampa,United States,2027-02-21,2027-02-23,250,CAD,0,
+2026-12-31,Long Beach,United States,2027-02-14,2027-02-23,723,CAD,2,Delta
+2026-12-31,Menorca,Spain,2027-03-29,2027-04-06,1045,CAD,2,
+2026-12-31,Denver,United States,2027-01-07,2027-01-13,307,CAD,1,American
+2026-12-31,Santiago de Compostela,Spain,2027-03-29,2027-04-04,892,CAD,1,American
+2026-12-31,Houston,United States,2027-01-07,2027-01-13,307,CAD,1,American
+2026-12-31,Tokyo,Japan,2027-03-08,2027-03-11,1078,CAD,0,ZIPAIR Tokyo
+2026-12-31,Granada,Spain,2027-03-29,2027-04-04,1016,CAD,1,American
+2026-12-31,Porto Santo,Portugal,2027-02-26,2027-03-04,1315,CAD,2,Azores Airlines
+2026-12-31,Loreto,Mexico,2027-01-09,2027-01-16,482,CAD,1,American
+2026-12-31,Manta,Ecuador,2027-01-08,2027-01-15,521,CAD,1,COPA
+2026-12-31,Caracas,Venezuela,2027-03-29,2027-04-06,940,CAD,1,
+2026-12-31,Busan,South Korea,2027-06-21,2027-06-29,1293,CAD,1,Philippine Airlines
+2026-12-31,Donostia / San Sebastián,Spain,2027-03-29,2027-04-04,1014,CAD,1,American
+2026-12-31,Easter Island,Chile,2027-06-04,2027-06-13,1877,CAD,2,Delta
+2026-12-31,Miami,United States,2027-03-04,2027-03-10,184,CAD,0,Flair Airlines
+2026-12-31,Catania,Italy,2027-03-08,2027-03-14,734,CAD,1,
+2026-12-31,Las Palmas de Gran Canaria,Spain,2027-04-05,2027-04-13,788,CAD,1,KLM
+2026-12-31,Tivat,Montenegro,2027-03-27,2027-04-05,1576,CAD,1,Turkish Airlines
+2026-12-31,Saskatoon,Canada,2027-01-28,2027-02-04,186,CAD,0,
+2026-12-31,Regina,Canada,2027-01-23,2027-01-31,225,CAD,0,WestJet
+2026-12-31,Guadalajara,Mexico,2027-01-18,2027-01-25,401,CAD,0,Flair Airlines
+2026-12-31,Mexico City,Mexico,2027-01-17,2027-01-24,425,CAD,0,Flair Airlines
+2026-12-31,Manzanillo,Mexico,2027-01-30,2027-02-06,559,CAD,2,American
+2026-12-31,Cardiff,United Kingdom,2027-05-31,2027-06-07,696,CAD,0,WestJet
+2026-12-31,Seville,Spain,2027-03-28,2027-04-04,729,CAD,1,Delta
+2026-12-31,Tenerife,Spain,2027-04-12,2027-04-18,800,CAD,1,Tap Air Portugal
+2026-12-31,Moncton,Canada,2027-04-12,2027-04-16,271,CAD,0,Flair Airlines
+2026-12-31,St. Louis,United States,2027-02-14,2027-02-21,366,CAD,1,Delta
+2026-12-31,Rio Hato,Panama,2027-04-29,2027-05-06,555,CAD,0,Air Transat
+2026-12-31,Brasília,Brazil,2027-01-28,2027-02-03,722,CAD,2,Avianca
+2026-12-31,Charlottetown,Canada,2027-05-09,2027-05-17,282,CAD,0,Flair Airlines
+2026-12-31,St. John's,Canada,2027-04-12,2027-04-16,291,CAD,0,Flair Airlines
+2026-12-31,Montego Bay,Jamaica,2027-01-29,2027-02-01,335,CAD,0,Flair Airlines
+2026-12-31,Lisbon,Portugal,2027-04-14,2027-04-18,570,CAD,0,Air Transat
+2026-12-31,Cairo,Egypt,2027-06-18,2027-06-22,1072,CAD,1,
+2026-12-31,Dublin,Ireland,2027-04-08,2027-04-12,639,CAD,0,
+2026-12-31,Tulum,Mexico,2027-01-23,2027-01-28,482,CAD,2,American
+2026-12-31,Porto,Portugal,2027-03-02,2027-03-06,660,CAD,1,Tap Air Portugal
+2026-12-31,Thunder Bay,Canada,2027-04-25,2027-05-04,246,CAD,0,Flair Airlines
+2026-12-31,Curaçao,Curaçao,2027-01-23,2027-01-25,472,CAD,1,Avianca
+2026-12-31,San Francisco,United States,2027-02-05,2027-02-08,364,CAD,1,WestJet
+2026-12-31,Manchester,United Kingdom,2027-04-14,2027-04-18,791,CAD,1,Tap Air Portugal
+2026-12-31,West Palm Beach,United States,2027-01-24,2027-01-26,252,CAD,0,Air Canada
+2026-12-31,Puerto Vallarta,Mexico,2027-01-14,2027-01-19,416,CAD,0,Flair Airlines
+2026-12-31,Port of Spain,Trinidad & Tobago,2027-01-15,2027-01-18,579,CAD,0,Air Canada
+2026-12-31,Punta Cana,Dominican Republic,2027-01-18,2027-01-23,368,CAD,0,
+2026-12-31,Minneapolis,United States,2027-06-10,2027-06-13,491,CAD,0,Sun Country Airlines
+2026-12-31,Bogotá,Colombia,2027-01-02,2027-01-07,549,CAD,1,COPA
+2026-12-31,Manila,Philippines,2027-05-09,2027-05-14,1392,CAD,2,Korean Air
+2026-12-31,Winnipeg,Canada,2027-02-06,2027-02-14,169,CAD,0,Flair Airlines
+2026-12-31,Sydney,Australia,2027-01-24,2027-02-01,1561,CAD,2,Delta
+2026-12-31,Melbourne,Australia,2027-01-31,2027-02-08,1663,CAD,2,Delta
+2026-12-31,Brisbane,Australia,2027-02-01,2027-02-07,1344,CAD,2,Delta
+2026-12-31,Perth,Australia,2027-02-15,2027-02-22,2308,CAD,1,Cathay Pacific
+2026-12-31,Auckland,New Zealand,2027-02-18,2027-02-24,2114,CAD,2,Fiji Airways and WestJet
+2026-12-31,Queenstown,New Zealand,2027-03-01,2027-03-08,2406,CAD,2,Air Canada and Air New Zealand
+2026-12-31,Adelaide,Australia,2027-04-08,2027-04-16,2214,CAD,3,"Fiji Airways, Virgin Australia, and WestJet"
+2026-12-31,Gold Coast,Australia,2027-02-27,2027-03-08,1957,CAD,2,Fiji Airways and WestJet
+2026-12-31,Wellington,New Zealand,2027-04-24,2027-05-03,2128,CAD,2,Fiji Airways and WestJet
+2026-12-31,Christchurch,New Zealand,2027-04-26,2027-05-03,2138,CAD,3,"Jetstar, Air New Zealand, and Qatar Airways"
+2026-12-31,Cairns,Australia,2027-04-08,2027-04-17,2098,CAD,2,Fiji Airways and WestJet
+2026-12-31,Uluru,Australia,2027-01-07,2027-01-13,3903,CAD,2,"Air Canada, Jetstar, and Qantas"
+2026-12-31,Canberra,Australia,2027-02-20,2027-02-28,2430,CAD,3,"Fiji Airways, Qantas, and WestJet"
+2026-12-31,Tahiti,French Polynesia,2027-02-18,2027-02-24,2258,CAD,2,Air France and Delta
+2026-12-31,Hobart,Australia,2027-03-08,2027-03-14,2204,CAD,3,"Porter Airlines, Qatar Airways, and Virgin Australia"
+2026-12-31,Rotorua,New Zealand,2027-02-01,2027-02-08,2824,CAD,2,"Air New Zealand, United, and WestJet"
+2026-12-31,Kailua-Kona,United States,2027-04-08,2027-04-14,635,CAD,1,Air Canada
+2026-12-31,Dunedin,New Zealand,2027-02-22,2027-03-01,2477,CAD,2,Air Canada and Air New Zealand
+2026-12-31,Guam,Guam,2027-01-25,2027-02-01,2025,CAD,2,Delta and Korean Air
+2026-12-31,Mo'orea,French Polynesia,2027-04-08,2027-04-16,2539,CAD,3,"Air Canada, Air Moana, and United"
+2026-12-31,Alice Springs,Australia,2027-01-07,2027-01-13,3707,CAD,2,American and Qantas
+2026-12-31,Coffs Harbour,Australia,2027-01-07,2027-01-13,3404,CAD,2,Air Canada and Qantas
+2026-12-31,Hilo,United States,2027-03-01,2027-03-09,1236,CAD,2,Alaska
+2026-12-31,Nelson,New Zealand,2027-01-07,2027-01-13,3827,CAD,2,"Air Canada, Air New Zealand, and United"
+2026-12-31,Tauranga,New Zealand,2027-01-07,2027-01-13,3757,CAD,2,"Air Canada, Air New Zealand, and United"
+2026-12-31,Napier,New Zealand,2027-01-07,2027-01-13,3906,CAD,2,"Air Canada, Air New Zealand, and United"
+2026-12-31,Niue,Niue,2027-01-07,2027-01-15,4362,CAD,2,Air Canada and Air New Zealand
+2026-12-31,Norfolk Island,Norfolk Island,2027-01-07,2027-01-13,3883,CAD,2,"American, Qantas, and WestJet"
+2026-12-31,Port Macquarie,Australia,2027-01-07,2027-01-13,3341,CAD,2,Qantas and WestJet
+2026-12-31,Hamilton Island,Australia,2027-01-07,2027-01-13,2978,CAD,2,American and Qantas
+2026-12-31,Hervey Bay,Australia,2027-01-07,2027-01-13,3062,CAD,2,American and Qantas
+2026-12-31,Hamilton,New Zealand,2027-01-07,2027-01-13,4187,CAD,3,Air Canada and Air New Zealand
+2026-12-31,Rarotonga,Cook Islands,2027-03-01,2027-03-08,2744,CAD,2,"Air Canada, Air New Zealand, and United"
+2026-12-31,Nadi,Fiji,2027-01-31,2027-02-07,1713,CAD,1,Air Canada and Fiji Airways
+2026-12-31,Taveuni Island,Fiji,2027-01-07,2027-01-13,2751,CAD,2,"Air Canada, Fiji Airways, and WestJet"
+2026-12-31,Apia,Samoa,2027-02-19,2027-02-26,1908,CAD,2,"Air Canada, Alaska, and Fiji Airways"
+2026-12-31,Mount Hagen,Papua New Guinea,2027-01-07,2027-01-13,15208,CAD,3,"Cathay Pacific, Air Niugini, and United"
+2026-12-31,Funafuti,Tuvalu,2027-04-01,2027-04-09,2527,CAD,2,"Air Canada, Fiji Airways, and WestJet"
+2026-12-31,Rabaul,Papua New Guinea,2027-01-07,2027-01-13,15401,CAD,3,"Cathay Pacific, Air Niugini, and United"
+2026-12-31,Koror,Palau,2027-02-18,2027-02-25,2085,CAD,2,Alaska and China Airlines
+2026-12-31,Chuuk,Micronesia,2027-01-07,2027-01-13,4059,CAD,5,United
+2026-12-31,Kiritimati,Kiribati,2027-01-18,2027-01-27,4048,CAD,2,"Air Canada, Fiji Airways, and WestJet"
+2026-12-31,Vancouver,Canada,2027-01-16,2027-01-22,271,CAD,0,Flair Airlines
+2026-12-31,Montreal,Canada,2027-01-21,2027-01-27,279,CAD,0,Porter Airlines
+2026-12-31,Calgary,Canada,2027-03-21,2027-03-30,256,CAD,0,Flair Airlines
+2026-12-31,Québec City,Canada,2027-01-21,2027-01-27,361,CAD,1,Air Canada
+2026-12-31,Ottawa,Canada,2027-02-13,2027-02-19,306,CAD,0,WestJet
+2026-12-31,Victoria,Canada,2027-01-25,2027-02-02,424,CAD,1,Air Canada and WestJet
+2026-12-31,Edmonton,Canada,2027-01-17,2027-01-23,281,CAD,0,Flair Airlines
+2026-12-31,Halifax,Canada,2027-02-11,2027-02-17,173,CAD,0,Flair Airlines
+2026-12-31,Kelowna,Canada,2027-04-01,2027-04-08,317,CAD,0,Air Canada and WestJet
+2026-12-31,Whitehorse,Canada,2027-01-30,2027-02-05,686,CAD,2,Air Canada
+2026-12-31,Kamloops,Canada,2027-01-21,2027-01-27,433,CAD,1,WestJet
+2026-12-31,Yellowknife,Canada,2027-01-21,2027-01-27,450,CAD,1,WestJet
+2026-12-31,Saint John,Canada,2027-05-24,2027-06-02,270,CAD,0,Flair Airlines
+2026-12-31,Windsor,Canada,2027-01-21,2027-01-27,366,CAD,0,Air Canada
+2026-12-31,"London, Ontario",Canada,2027-02-04,2027-02-10,397,CAD,0,Air Canada
+2026-12-31,Fredericton,Canada,2027-01-21,2027-01-27,320,CAD,1,Air Canada
+2026-12-31,Penticton,Canada,2027-02-11,2027-02-17,489,CAD,2,WestJet
+2026-12-31,Greater Sudbury,Canada,2027-02-04,2027-02-10,393,CAD,0,Air Canada
+2026-12-31,Abbotsford,Canada,2027-01-28,2027-02-05,227,CAD,0,Flair Airlines
+2026-12-31,Sault Ste. Marie,Canada,2027-04-29,2027-05-05,361,CAD,0,Air Canada
+2026-12-31,Prince George,Canada,2027-01-21,2027-01-27,452,CAD,1,WestJet
+2026-12-31,Dawson City,Canada,2027-03-06,2027-03-12,1350,CAD,4,Air North
+2026-12-31,"Sydney, Nova Scotia",Canada,2027-01-29,2027-02-04,617,CAD,0,Air Canada
+2026-12-31,Prince Rupert,Canada,2027-01-29,2027-02-04,566,CAD,1,Air Canada
+2026-12-31,Cranbrook,Canada,2027-04-08,2027-04-14,436,CAD,1,WestJet
+2026-12-31,Saguenay,Canada,2027-02-04,2027-02-10,649,CAD,1,Air Canada
+2026-12-31,Iqaluit,Canada,2027-04-17,2027-04-26,1728,CAD,2,Canadian North and Air Canada
+2026-12-31,Fort McMurray,Canada,2027-04-08,2027-04-14,477,CAD,1,WestJet
+2026-12-31,Comox,Canada,2027-01-29,2027-02-04,442,CAD,1,Air Canada and WestJet
+2026-12-31,Grande Prairie,Canada,2027-01-21,2027-01-27,481,CAD,1,Air Canada and WestJet
+2026-12-31,Timmins,Canada,2027-04-08,2027-04-17,348,CAD,0,Air Canada
+2026-12-31,Fort St. John,Canada,2027-04-08,2027-04-14,477,CAD,1,WestJet
+2026-12-31,Terrace,Canada,2027-01-28,2027-02-03,432,CAD,2,WestJet
+2026-12-31,Brandon,Canada,2027-01-21,2027-01-27,462,CAD,2,WestJet
+2026-12-31,Inuvik,Canada,2027-01-29,2027-02-04,1785,CAD,4,Canadian North and Air Canada
+2026-12-31,Pond Inlet,Canada,2027-02-22,2027-03-01,3701,CAD,2,Canadian North and Air Canada
+2026-12-31,Kuujjuaq,Canada,2027-01-30,2027-02-06,1868,CAD,1,Canadian North and Air Canada
+2026-12-31,Rankin Inlet,Canada,2027-01-30,2027-02-05,2295,CAD,2,Canadian North and Air Canada
+2026-12-31,Old Crow,Canada,2027-03-06,2027-03-12,1971,CAD,3,Air North
