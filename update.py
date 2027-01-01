@@ -742,10 +742,29 @@ def abbr(place):
     return c[0] + c[2:4].ljust(2, "X") if re.match(r"(ASS|SEX|TIT|CUM|FAG|NIG|KKK|POO|PIS|GAS)", c) else c[:3]
 
 
+WOMEN = re.compile(r"\b(women|woman|female|ladies|girls)\b", re.I)
+
+
+def live():
+    """prices.json as visitors see it: without places under an official do-not-travel warning (the list is AVOID0 in index.html, or site.avoid_countries in config.json) and without women-only stays."""
+    d = load(OUT)
+    avoid = load(ROOT / "config.json").get("site", {}).get("avoid_countries")
+    if not isinstance(avoid, list):
+        m = re.search(r"const AVOID0=\[(.*?)\]", (ROOT / "index.html").read_text("utf-8"))
+        avoid = re.findall(r"'([^']+)'", m.group(1)) if m else []
+    d["trips"] = [t for t in d.get("trips", []) if t["country"] not in avoid]
+    d["stays"] = {k: v for k, v in d.get("stays", {}).items() if not WOMEN.search(v.get("name") or "")}
+    return d
+
+
+NOT_FOUND = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found, Elective Travels</title><link rel="icon" href="/favicon.svg"><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#ffd500;color:#161513;font:18px/1.5 "Helvetica Neue",Arial,sans-serif;text-align:center;padding:24px;box-sizing:border-box}h1{font-size:clamp(38px,9vw,72px);line-height:1.05;margin:0 0 12px}a{display:inline-block;margin:18px 6px 0;background:#161513;color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px}</style></head><body><main><h1>Wrong classroom.</h1><p>This page does not exist, but plenty of cheap trips do.</p><a href="/">Find a trip</a><a href="/guides/">Destination guides</a></main></body></html>
+"""
+
+
 def newsletter():
     """newsletter.html: this week's email, ready to copy into the newsletter service (one click to select, then paste)."""
     import html
-    d, today = load(OUT), dt.date.today().isoformat()
+    d, today = live(), dt.date.today().isoformat()
     site = load(ROOT / "config.json").get("site", {})
     url = (site.get("url") or "https://electivetravels.com/").rstrip("/") + "/"
     photos = load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})
@@ -1017,7 +1036,7 @@ def guides():
     """guides/: one page per destination (with today's price, dates, stay, things to do and photos), an index and sitemap.xml, so search engines can find the site."""
     import html, shutil
     e = html.escape
-    d, today = load(OUT), dt.date.today()
+    d, today = live(), dt.date.today()
     cfg = load(ROOT / "config.json")
     site = cfg.get("site", {}); marker = str(site.get("tp_marker") or cfg.get("tp_marker") or "")
     url = (site.get("url") or "https://electivetravels.com/").rstrip("/") + "/"
@@ -1056,7 +1075,7 @@ def guides():
         + ('<meta name="robots" content="noindex,follow">' if hide else '')
         + f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}">'
         f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}"><meta property="og:type" content="website">'
-        + (f'<meta property="og:image" content="{e(img)}"><meta name="twitter:card" content="summary_large_image">' if img else "")
+        + f'<meta property="og:image" content="{e(img or url + "og.png")}"><meta name="twitter:card" content="summary_large_image">'
         + f'<link rel="icon" href="{e(url)}favicon.svg">'
         f'<style>{FONT_CSS.replace("FONTS", url + "fonts/")}{GUIDE_CSS}</style>{TPJS}</head><body><header><div class="w"><a class="br" href="{e(url)}">{LOGO}<b>Elective Travels</b></a>'
         f'<a class="cta alt" href="{e(url)}guides/">All places</a></div></header><main class="w">')
@@ -1130,7 +1149,7 @@ def guides():
                 "https://www.aviasales.com/" + (f"?marker={marker}" if marker else ""))
             stay_url = (f"https://www.booking.com/searchresults.html?ss={urllib.parse.quote(st['name'] + ', ' + t['place'])}&checkin={t['dep']}&checkout={t['ret']}&group_adults=1&no_rooms=1&group_children=0&selected_currency={cur}"
                         if st.get("name") else f"https://www.booking.com/searchresults.html?ss={urllib.parse.quote(t['place'] + ', ' + t['country'])}&checkin={t['dep']}&checkout={t['ret']}&group_adults=1&no_rooms=1&group_children=0&selected_currency={cur}")
-            app = f"{url}#/trip/{kk}" if not sub else f"{url}?from={origin}#/trip/{kk}"
+            app = f"{url}#/trip/{kk}/YTO" if not sub else f"{url}?from={origin}#/trip/{kk}"
             img = (pics[0][0] + "&w=1600&h=800&fit=crop&auto=format&q=70") if pics else ""
             lk = [x for x, v in sorted(((x, g.get(x, 0)) for x in NICE), key=lambda z: -z[1]) if v >= 1.5][:4]
             likes, hk, intro = [NICE[x] for x in lk], hook(g), upbeat(g.get("intro"))
@@ -1177,7 +1196,7 @@ def guides():
                     + f'<h2>Questions</h2>{"".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faq)}'
                     + '</div><aside class="box">'
                     + f'<div><span class="big">{money(t["price"])}</span>{was} return</div>'
-                    + (f'<span class="tag off">{off}% below usual</span>' if off >= 15 else "") + ('<span class="tag">Lowest we have seen in 60 days</span>' if t.get("low60") else "")
+                    + (f'<span class="tag off">{off}% below usual</span>' if off >= 15 else "") + ('<span class="tag">Lowest we have seen ' + ("since December 17" if today < dt.date(2027, 2, 15) else "in 60 days") + '</span>' if t.get("low60") else "")
                     + f'<p>{day(t["dep"])} to {day(t["ret"])}, {nights} nights<br><span class="src">{e(how)}</span></p>'
                     + f'<div class="btns"><a class="cta" href="{e(app)}">See dates and book</a><a class="cta alt" href="{e(fly)}" target="_blank" rel="noopener sponsored">Book the flight</a></div>'
                     + '<ul class="lst">'
@@ -1255,6 +1274,10 @@ def guides():
     (ROOT / "now.json").write_text(json.dumps({"cur": d.get("currency", "CAD"), "updated": d.get("updated"),  # today's price per trip, for the price-drop alerts
                                                "p": {norm(t["place"] + t["country"]): t["price"] for t in trips}}, separators=(",", ":")), "utf-8")
     (ROOT / "favicon.svg").write_text(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"'), "utf-8")
+    (ROOT / "_site").mkdir(exist_ok=True)  # the folder that gets published: these two are not in the workflow's copy list
+    (ROOT / "_site" / "404.html").write_text(NOT_FOUND, "utf-8")
+    if (ROOT / "og.png").exists():
+        shutil.copy(ROOT / "og.png", ROOT / "_site" / "og.png")
     print(f"Guides: {len(done)} pages in all, from {1 + len(more)} cities, and sitemap.xml")
 
 
@@ -1265,7 +1288,7 @@ def card():
         newsletter()
     except Exception as e:  # the email page is a bonus; never stop the social card for it
         print("Weekly email not made:", e)
-    d, today = load(OUT), dt.date.today().isoformat()
+    d, today = live(), dt.date.today().isoformat()
     photos, home = (load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})), d.get("home", "Toronto")
     off = lambda t: round((1 - t["price"] / t["usual"]) * 100) if t.get("usual") else 0
     block = [str(b) for b in load(ROOT / "config.json").get("photo_block", []) if str(b).strip()]
@@ -1276,6 +1299,8 @@ def card():
     if not pick:
         sys.exit("No trips to put on a card.")
     t = pick[0]
+    usd = ((d.get("fx") or {}).get("rates") or {}).get("USD") if d.get("currency") != "USD" else 1
+    money = lambda v: f"${round(v * usd):,}" if usd else f"CA${round(v):,}"  # the site shows US dollars first, so the card does too
     W, H, gold, ink, white = 1080, 1350, (255, 213, 0), (22, 21, 19), (255, 255, 255)
     img, credit = Image.new("RGB", (W, H), ink), ""
     if pic(t):
@@ -1308,12 +1333,12 @@ def card():
         size -= 6
     md = lambda s: dt.date.fromisoformat(s).strftime("%b ") + str(int(s[8:]))
     nights = (dt.date.fromisoformat(t["ret"]) - dt.date.fromisoformat(t["dep"])).days
-    sub = f"{md(t['dep'])} to {md(t['ret'])}, {nights} nights" + (f"  ·  usually ${round(t['usual']):,}" if off(t) >= 15 else "")
+    sub = f"{md(t['dep'])} to {md(t['ret'])}, {nights} nights" + (f"  ·  usually {money(t['usual'])}" if off(t) >= 15 else "")
     y_sub = H - 168
     y_price = y_sub - 124
     y_place = y_price - size - 18
     dr.text((60, y_sub), sub, font=text(40), fill=(236, 232, 220))
-    dr.text((60, y_price), f"${round(t['price']):,} return", font=bold(100), fill=gold)
+    dr.text((60, y_price), f"{money(t['price'])} return", font=bold(100), fill=gold)
     dr.text((60, y_place), place, font=bold(size), fill=white)
     dr.text((60, y_place - 58), f"{home} to".upper(), font=bold(44), fill=(230, 226, 214))
     pill(60, y_place - 150, abbr(t["place"]), bold(40), gold, ink)
@@ -1322,8 +1347,8 @@ def card():
         f = text(26)
         dr.text((W - 60 - dr.textlength(f"Photo: {credit} / Unsplash", font=f), H - 74), f"Photo: {credit} / Unsplash", font=f, fill=(200, 196, 186))
     img.save(ROOT / "card.png")
-    deal = f" That's {off(t)}% below the usual ${round(t['usual']):,}." if off(t) >= 15 else ""
-    cap = (f"{home} to {place}, ${round(t['price']):,} return ({md(t['dep'])} to {md(t['ret'])}, {nights} nights).{deal}\n\n"
+    deal = f" That's {off(t)}% below the usual {money(t['usual'])}." if off(t) >= 15 else ""
+    cap = (f"{home} to {place}, {money(t['price'])} {"USD" if usd else ""} return ({md(t['dep'])} to {md(t['ret'])}, {nights} nights).{deal}\n\n"
            f"The cheapest trip of the day, with where to stay and what to do there: electivetravels.com (link in bio). "
            f"Prices change fast; this one was seen {md(t.get('checked', today))}.\n\n"
            + (f"Photo: {credit} / Unsplash\n" if credit else "") + "#studenttravel #readingweek #cheapflights #toronto")
