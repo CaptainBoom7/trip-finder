@@ -10,7 +10,7 @@
 
 The keys are read from SERPAPI_KEY and UNSPLASH_KEY, or from ~/.trip-finder-key and ~/.trip-finder-unsplash, never from this folder.
 """
-import csv, re, datetime as dt, json, os, pathlib, statistics, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import csv, re, datetime as dt, json, math, os, pathlib, statistics, struct, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, zlib
 
 ROOT = pathlib.Path(__file__).resolve().parent
 API = os.environ.get("SERPAPI_URL", "https://serpapi.com")
@@ -360,18 +360,19 @@ SCENE = re.compile(r"beach|night|skyline|cityscape|aerial|drone|sunset|sunrise|d
 PEOPLE = re.compile(r"\b(woman|women|man|men|girl|boy|couple|portrait|selfie|model|posing|bride|groom|child|kid|baby|person|people)\b", re.I)
 BAD = re.compile(r"airport|terminal|airplane|aeroplane|\bplanes?\b|aircraft|runway|(?<!neon )\bsigns?\b|signage|logo|\bmaps?\b|menu|document|passport|ticket|screenshot|\btext\b|poster|flag\b|"
                  r"underwater|turtle|stingray|manta ray|\bfish|close-?up|macro|\bcranes?\b|construction|parking|\bcars?\b|vehicle|cadillac|truck|portrait|selfie|"
-                 r"\bfood\b|\bdish\b|plate|coffee|\bcups?\b|\bdogs?\b|\bcats?\b|\bbirds?\b|insect|flower|\bleaf\b|texture|pattern|abstract|toy|pi[ñn]ata", re.I)  # not what sells a trip
+                 r"\bfood\b|\bdish\b|plate|coffee|\bcups?\b|\bdogs?\b|\bcats?\b|\bbirds?\b|insect|flower|\bleaf\b|texture|pattern|abstract|toy|pi[ñn]ata|parrot|iguana|lizard|monkey|\bhorses?\b|\bcows?\b|goat|sheep|\banimals?\b|statue of a|graffiti|\bwall\b|\bdoor\b|window|ceiling|interior|indoor|\broom\b|bedroom|hotel room|hospital|office|\bdesk\b|laptop|\bphone\b|mannequin|\bshoes?\b|\bbottles?\b|\bbeer\b|\bwine\b|cocktail glass|\bbooks?\b|\bmoney\b|coin|\bsnow-covered car|black and white|monochrome|grayscale|tattoo|\bhands?\b|\bfeet\b|\blegs?\b|silhouette of a (?:man|woman|person)", re.I)  # not what sells a trip
 NIGHT = re.compile(r"night|club|\bbars?\b|\bpubs?\b|party|neon|concert|festival|\bdj\b|disco|crowd|lights", re.I)
 
 
 def unsplash(q, k, page=1):
-    """One Unsplash search: (results, searches left this hour, hourly limit)."""
+    """One Unsplash search: (results, searches left this hour, hourly limit, pages of results Unsplash has for it)."""
     req = urllib.request.Request(f"{UX}/search/photos?" + urllib.parse.urlencode({"query": q, "orientation": "landscape", "per_page": 30, "content_filter": "high", "page": page}),
                                  headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1", "User-Agent": "trip-finder/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
             h = r.headers
-            return json.load(r).get("results", []), int(h.get("X-Ratelimit-Remaining") or 99), int(h.get("X-Ratelimit-Limit") or 50)
+            j = json.load(r)
+            return j.get("results", []), int(h.get("X-Ratelimit-Remaining") or 99), int(h.get("X-Ratelimit-Limit") or 50), int(j.get("total_pages") or 1)
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Unsplash said {e.code}" + (" (check the UNSPLASH_KEY secret)" if e.code in (401, 403) else " (hourly limit)" if e.code == 429 else ""))
     except (OSError, ValueError) as e:  # dropped connection or bad reply: stop searching this run, keep what was found
@@ -426,6 +427,112 @@ def away(c, have, n=8):
     return [(p, co, "") for p, co in out]
 
 
+UA = {"User-Agent": "trip-finder/1.0"}
+PLACEISH = re.compile(r"city|building|architecture|church|mosque|landscape|river|park|garden|hill|valley|boat|water|\bsky|skyscraper|houses?\b|town|village|road|canal|forest|field|desert|sand|shore|rock formation|monument|fort\b", re.I)
+LANDMARK = re.compile(r"aerial|drone|skyline|cityscape|panoram|old town|landmark|cathedral|basilica|castle|palace|temple|ruins|harbou?r|bay\b|beach|coast|waterfront|promenade", re.I)
+
+
+def png(b):
+    """(width, height, [(r, g, b)]) of a small PNG, read with Python alone, so the photo check needs no extra package."""
+    if b[:8] != b"\x89PNG\r\n\x1a\n":
+        return None
+    i, idat, pal, w = 8, b"", b"", 0
+    while i + 8 <= len(b):
+        n, t = int.from_bytes(b[i:i + 4], "big"), b[i + 4:i + 8]
+        d, i = b[i + 8:i + 8 + n], i + 12 + n
+        if t == b"IHDR":
+            w, h, bd, ct, _, _, il = struct.unpack(">IIBBBBB", d)
+        elif t == b"PLTE":
+            pal = d
+        elif t == b"IDAT":
+            idat += d
+        elif t == b"IEND":
+            break
+    if not w or bd != 8 or il or ct not in (0, 2, 3, 4, 6):
+        return None
+    ch = {0: 1, 2: 3, 3: 1, 4: 2, 6: 4}[ct]
+    raw, st, p, prev, px = zlib.decompress(idat), w * ch, 0, bytearray(w * ch), []
+    for _ in range(h):
+        f, line = raw[p], bytearray(raw[p + 1:p + 1 + st])
+        p += 1 + st
+        for x in range(st):
+            a, up = line[x - ch] if x >= ch else 0, prev[x]
+            c = prev[x - ch] if x >= ch else 0
+            if f == 1:
+                line[x] = (line[x] + a) & 255
+            elif f == 2:
+                line[x] = (line[x] + up) & 255
+            elif f == 3:
+                line[x] = (line[x] + (a + up) // 2) & 255
+            elif f == 4:
+                pa, pb, pc = abs(up - c), abs(a - c), abs(a + up - 2 * c)
+                line[x] = (line[x] + (a if pa <= pb and pa <= pc else up if pb <= pc else c)) & 255
+        for x in range(0, st, ch):
+            v = line[x:x + ch]
+            px.append(tuple(pal[3 * v[0]:3 * v[0] + 3]) if ct == 3 else (v[0],) * 3 if ct in (0, 4) else tuple(v[:3]))
+        prev = line
+    return w, h, px
+
+
+def look(u, cache):
+    """Free check of a photo's pixels from a tiny copy on Unsplash's image server (this is not an API search, so it uses no searches):
+    (ok, fingerprint). Too dark, washed out, flat (fog, blank sky) or blurry photos fail. The fingerprint spots near-copies."""
+    i = pid(u)
+    if i in cache:
+        return cache[i] != "x", cache[i]
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u + "&w=48&h=32&fit=crop&crop=entropy&fm=png", headers=UA), timeout=15) as r:
+            got = png(r.read(64000))
+    except (OSError, ValueError, zlib.error, struct.error):
+        return True, ""  # could not check: keep the photo, try again next run
+    if not got:
+        return True, ""
+    w, h, px = got
+    lum = [(.299 * r + .587 * g + .114 * b) / 255 for r, g, b in px]
+    n = len(lum)
+    m = sum(lum) / n
+    sd = (sum((x - m) ** 2 for x in lum) / n) ** .5
+    detail = sum(abs(lum[y * w + x] - lum[y * w + x + 1]) for y in range(h) for x in range(w - 1)) / (h * (w - 1))
+    cell = [sum(lum[y * w + x] for y in range(r * h // 8, (r + 1) * h // 8) for x in range(c * w // 9, (c + 1) * w // 9)) for r in range(8) for c in range(9)]
+    fp = "%016x" % int("".join("1" if cell[r * 9 + c] > cell[r * 9 + c + 1] else "0" for r in range(8) for c in range(8)), 2)
+    cache[i] = fp if .1 <= m <= .93 and sd >= .06 and detail >= .012 and (detail >= .018 or sd >= .1) else "x"
+    return cache[i] != "x", cache[i]
+
+
+near = lambda a, b: bool(a and b) and "x" not in (a, b) and bin(int(a, 16) ^ int(b, 16)).count("1") <= 10  # two fingerprints this close are the same shot
+
+
+def rank(x):
+    """How good a saved candidate is: index 6 is its score from the search, or worked out again from its description."""
+    if len(x) > 6 and isinstance(x[6], (int, float)):
+        return x[6]
+    t = x[5] if len(x) > 5 else ""
+    return -99 if BAD.search(t) or PEOPLE.search(t) or not SCENE.search(t) else 2 + (1 if LANDMARK.search(t) else 0)
+
+
+def choose(items, n, cache, keep=(), checks=None):
+    """Best candidates first, up to n: each passes the pixel check, is not a near-copy of one already chosen, and at most 2 come from one photographer."""
+    out, fps, by = [], [look(x[0], cache)[1] for x in keep], {}
+    for x in keep:
+        by[x[3]] = by.get(x[3], 0) + 1
+    for x in sorted(items, key=rank, reverse=True):
+        if len(out) >= n or rank(x) < 0:
+            break
+        if by.get(x[3], 0) >= 2 or any(pid(y[0]) == pid(x[0]) for y in list(keep) + out):
+            continue
+        if checks is not None:
+            if checks[0] <= 0:
+                break
+            checks[0] -= pid(x[0]) not in cache
+        ok, fp = look(x[0], cache)
+        if not ok or any(near(fp, f) for f in fps):
+            continue
+        fps.append(fp)
+        by[x[3]] = by.get(x[3], 0) + 1
+        out.append(x)
+    return out
+
+
 def photos():
     """At least 5 professional, free-to-use photos from Unsplash per place: scenery first, a nightlife shot for party cities."""
     f = pathlib.Path.home() / ".trip-finder-unsplash"
@@ -462,6 +569,16 @@ def photos():
     tries = c.get("photo_tries", 12)  # after this many searches Unsplash has nothing new for a place: stop, so it can't use up every hour's searches
     if c.get("photos_for_other_cities", True):  # places only other cities see get the site's own picks, so no card is left blank; your votes still win
         places += away(c, have)
+    state = cands.setdefault("_s", {})  # searches per place: each wording's next page (0 when Unsplash has no more), searches since the last reset
+    px = cands.setdefault("_px", {})  # pixel check results by photo id, so no photo is downloaded twice
+    checks = [c.get("photo_checks_per_run", 2500)]
+    idx = (ROOT / "index.html").read_text("utf-8")
+    seg = re.search(r"LOVED0=\{(.*?)\},LOVE", idx, re.S)
+    loved = {norm(p + co) for p, co in re.findall(r"([^';|{}:,]+)\|([^';|{}]+)", seg.group(1) if seg else "")}  # the "most loved" places in index.html get photos first
+    listed = {norm(t["place"] + t["country"]) for t in d["trips"]}
+    region = {norm(t["place"] + t["country"]): t.get("region", "") for t in d["trips"]}
+    fill = not approve and c.get("photos_fill_after_votes", True)  # a place you voted on with fewer than 5 yeses is topped up with the best photos you have not said no to
+    eligible = lambda kk: [x for x in (cands.get(kk) or {}).get("c", []) if pid(x[0]) not in voted(kk) and rank(x) >= 0 and px.get(pid(x[0])) != "x"]  # not voted on, a wide view, not failed the pixel check
     todo, seen = [], set()
     for p, co, where in places:
         kk = norm(p + co)
@@ -474,16 +591,24 @@ def photos():
                 cc["c"], cc["pg"], cc["a"] = [x for x in cc.get("c", []) if pid(x[0]) in voted(kk)], 0, 1
             if not reviewed(kk):
                 have.pop(kk, None)
-        h = have.get(kk)
-        auto = (not approve or kk not in main) and not reviewed(kk) and (not h or h.get("n") != 3 or h["checked"] < old or (len(h["p"]) < want_n and h["checked"] < retry))
-        cc = cands.get(kk)  # photos for you to review: needed once per place, and again when you have voted on them all without 5 yeses
-        more = (kk in main or cc is not None) and (cc is None or (not cc.get("c") and cc.get("pg", 1) < 8) or (reviewed(kk) and cc.get("pg", 1) < tries and len(votes[kk].get("y", [])) < want_n and all(pid(x[0]) in voted(kk) for x in cc.get("c", []))))
-        if auto or more:
+        h, sk = have.get(kk), state.setdefault(kk, {})
+        if sk.get("r", "") < old:  # a fresh start every photos_refresh_days: Unsplash has new photos by then
+            sk.clear()
+            sk["r"] = today.isoformat()
+        if sk.get("s", 0) >= tries or sk.get("x"):
+            continue  # searched enough, or every wording has run out of results: no more searches until the next fresh start
+        if reviewed(kk):
+            ys = len((votes.get(kk) or {}).get("y", []))
+            need = ys < want_n and (len(eligible(kk)) < (want_n - ys if fill else 1) or bool(sk.get("m")))  # more photos to vote on (or to top up with) only when the ones saved are used up
+            auto = False
+        else:
+            short = not h or h.get("n") != 3 or len(h.get("p", [])) < want_n
+            auto = (not approve or kk not in main) and short and (not h or h.get("n") != 3 or h.get("checked", "") < retry)
+            need = auto or ((kk in main or kk in cands) and not eligible(kk) and (kk in main or cands.get(kk, {}).get("pg", 0) < 8))
+        if need:
             todo.append((p, co, where, auto))
-    todo.sort(key=lambda x: (not reviewed(norm(x[0] + x[1])), bool((cands.get(norm(x[0] + x[1])) or {}).get("c")) or len((have.get(norm(x[0] + x[1])) or {}).get("p", [])) >= 3, not x[3]))  # places you are reviewing, then places with nothing to show
-    first = c.get("photo_review_first", 12)  # at most this many places under review go first each run, least searched first; the rest wait behind places with no photo
-    mine = sorted((x for x in todo if reviewed(norm(x[0] + x[1]))), key=lambda x: (cands.get(norm(x[0] + x[1])) or {}).get("pg", 0))
-    todo = mine[:first] + [x for x in todo if not reviewed(norm(x[0] + x[1]))] + mine[first:]
+    nph = lambda kk: len((have.get(kk) or {}).get("p", []))
+    todo.sort(key=lambda x: (norm(x[0] + x[1]) not in loved, norm(x[0] + x[1]) not in listed, min(nph(norm(x[0] + x[1])), want_n), not x[3]))  # loved places first, then places on the site now, fewest photos first
     cap, calls, left, limit, done = c.get("photo_searches_per_run", 4000), 0, 99, 50, 0
     text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
                                *[t.get("title", "") for t in x.get("tags") or []]])
@@ -491,89 +616,112 @@ def photos():
     for p, co, where, auto in todo:
         if calls >= cap or left <= 1:
             break
-        had = bool((have.get(norm(p + co)) or {}).get("p"))
+        kk = norm(p + co)
+        had = bool((have.get(kk) or {}).get("p"))
         bare -= 0 if had else 1
         name = p.split(",")[0].strip()
         want, home = norm(name), co in ("Canada", "United States")
-        state = ((ap.get(norm(p + co)) or "").split(":") + ["", ""])[1].split(", ")[1:2]
-        hint = norm(state[0] if state else where or co) if want in SAME_NAME | AMBIG and (home or want in AMBIG) else ""
+        state_name = ((ap.get(kk) or "").split(":") + ["", ""])[1].split(", ")[1:2]
+        hint_txt = state_name[0] if state_name else where or co
+        hint = norm(hint_txt) if want in SAME_NAME | AMBIG and (home or want in AMBIG) else ""
         hints = {h for h in (hint, norm(co), "usa" if co == "United States" else "") if h} if want in AMBIG else {hint} - {""}  # a common-word name: the photo must also name the state or country
-        fits = lambda x: want in norm(text(x)) and (not hints or any(h in norm(text(x)) for h in hints)) and 1.3 <= x["width"] / max(x["height"], 1) <= 2.4 \
-            and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/photo-") and not BAD.search(text(x)) \
-            and not blocked(x["urls"]["raw"]) and lum(x.get("color")) >= .06
+        small = region.get(kk) == "Caribbean" or want == norm(co)  # an island: a photo naming the country shows the place well enough
+        named = lambda x: want in norm(text(x)) and (not hints or any(h in norm(text(x)) for h in hints))
+        shape = lambda x: 1.3 <= x["width"] / max(x["height"], 1) <= 2.4 and x["width"] >= 2000 and str((x.get("urls") or {}).get("raw", "")).startswith("https://images.unsplash.com/photo-") \
+            and not BAD.search(text(x)) and not blocked(x["urls"]["raw"]) and lum(x.get("color")) >= .06
         party = want in PARTY and not (home and want in SAME_NAME)
-        queries = [f"{name} {where or co}"] + ([f"{name} nightlife"] if party else []) + [f"{name} {hint or 'city'}", f"{name} {hint} travel".replace("  ", " ")]
-        got, night, ids, kk = [], [], set(), norm(p + co)
-        n = 1 if auto or kk not in cands else cands[kk].get("pg", 1) + 1  # how many times this place has been searched for review photos
-        page = 1 if n == 1 else (n - 1) // len(queries) + 1
-        if not auto:
-            queries = [queries[(n - 1) % len(queries)]]  # one search: each new try uses the next wording, then the next page of results
+        beachy = region.get(kk) in ("Caribbean", "Mexico", "Central America", "Oceania") or "beach" in want
+        queries = list(dict.fromkeys(q for q in [name if want == norm(co) else f"{name} {where or co}", f"{name} nightlife" if party else "",
+                                                  f"{name} {hint_txt}" if hint and hint != norm(co) else "", name if want not in AMBIG | SAME_NAME else "",
+                                                  f"{name} beach" if beachy else f"{name} skyline", f"{name} aerial"] if q))
+        sk = state[kk]
+        sk.setdefault("q", {})
+        todo_q = [q for q in queries if sk["q"].get(q, 1)]
+        if not todo_q:
+            sk["x"] = 1  # every wording has run out: skipped until the next fresh start
+            continue
+        got, ids, n = [], set(), (cands.get(kk) or {}).get("pg", 0) + 1
         try:
-            for i, q in enumerate(queries):
-                if (i and len(got) + len(night) >= keep_n and "nightlife" not in q) or calls >= cap or left <= 1:
-                    break
-                if i and left - 1 <= min(bare, cap - calls):  # more searches here would leave places with no photo at all
-                    break
+            for i, q in enumerate(todo_q[:3 if auto else 1]):  # a place with no votes gets up to 3 searches this run, one you voted on gets 1
+                if i and (sum(1 for x in got if x[6] >= 0) >= keep_n or calls >= cap or left <= 1 or left - 1 <= min(bare, cap - calls)):
+                    break  # enough good photos, or more searches here would leave places with no photo at all
+                page = sk["q"].get(q, 1)
                 calls += 1
-                res, left, limit = unsplash(q, k, page)
-                for x in res:
-                    if x["id"] in ids or not fits(x):
+                sk["s"] = sk.get("s", 0) + 1
+                res, left, limit, pages = unsplash(q, k, page)
+                before = len(got)
+                for rk, x in enumerate(res):
+                    if x["id"] in ids or not shape(x):
+                        continue
+                    t = text(x)
+                    tier = 3 if named(x) else 0 if small and want not in AMBIG and norm(co) in norm(t) and rk < 12 and "nightlife" not in q else -1
+                    if tier < 0:
                         continue
                     ids.add(x["id"])
-                    (night if "nightlife" in q and NIGHT.search(text(x)) else got).append(x)
+                    night = "nightlife" in q and NIGHT.search(t)
+                    sc = -99 if PEOPLE.search(t) and not night or not (SCENE.search(t) or night) or lum(x.get("color")) < .1 else \
+                        round(tier + 2 + (1 if LANDMARK.search(t) else 0) + min(2.0, math.log10((x.get("likes") or 0) + 1)) + (.5 if night else 0), 2)
+                    got.append([x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "", (x.get("user") or {}).get("username") or "",
+                                (x.get("links") or {}).get("download_location", ""), (x.get("alt_description") or x.get("description") or "")[:90], sc])
+                sk["q"][q] = page + 1 if page < pages and len(res) >= 30 and (len(got) > before or page < 2) else 0  # never ask for a page Unsplash does not have
         except RuntimeError as e:
             print(f"Photos stopped after {done} places: {e}")
             break
-        except (urllib.error.URLError, TimeoutError, ValueError) as e:
+        except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as e:
             print(f"Photos for {p}: {e}")
             continue
-        got.sort(key=lambda x: (2 if SCENE.search(text(x)) else 0) - (3 if PEOPLE.search(text(x)) else 0), reverse=True)
         no = {str(i) for i in (votes.get(kk) or {}).get("n", [])}
         old_c = [x for x in (cands.get(kk) or {}).get("c", []) if pid(x[0]) not in no]
-        new_c = [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "", (x.get("user") or {}).get("username") or "",
-                  (x.get("links") or {}).get("download_location", ""), (x.get("alt_description") or x.get("description") or "")[:90]] for x in night + got]
         have_ids = {pid(x[0]) for x in old_c}
         if kk in main or kk in cands:  # other cities' places stay off your review list unless you started reviewing them
-            cands[kk] = {"pg": n, "c": (old_c + [x for x in new_c if pid(x[0]) not in have_ids and pid(x[0]) not in no])[:30], **({"a": 1} if want in AMBIG else {})}
+            merged = old_c + [x for x in got if pid(x[0]) not in have_ids and pid(x[0]) not in no]
+            merged.sort(key=lambda x: (pid(x[0]) in voted(kk), rank(x)), reverse=True)  # photos you voted on stay, then the best new ones
+            cands[kk] = {"pg": n, "c": merged[:30], **({"a": 1} if want in AMBIG else {})}
+        done += 1
         if not auto:
-            done += 1
             continue
-        pick, by = [], {}
-        for x in [y for y in got if SCENE.search(text(y)) and not PEOPLE.search(text(y)) and lum(y.get("color")) >= .1]:  # only views of the place itself
-            u = (x.get("user") or {}).get("username", "")
-            if by.get(u, 0) < 2:  # no more than 2 photos from one photographer, so they are not near-copies
-                by[u] = by.get(u, 0) + 1
-                pick.append(x)
-        pick[1:1] = night[:2]
-        pick = pick[:keep_n]
+        pick = choose(got + [x for x in old_c if pid(x[0]) not in no], keep_n, px, checks=checks)
+        if not pick and had:
+            continue  # nothing better found: keep the photos the place has
         if limit > 50:  # production keys: tell Unsplash each photo is used, as its API guidelines ask
             for x in pick:
                 if calls >= cap or left <= 1:
                     break
                 try:
                     calls += 1
-                    urllib.request.urlopen(urllib.request.Request((x.get("links") or {}).get("download_location", ""),
-                                           headers={"Authorization": f"Client-ID {k}", "User-Agent": "trip-finder/1.0"}), timeout=20).close()
+                    urllib.request.urlopen(urllib.request.Request(x[4], headers={"Authorization": f"Client-ID {k}", **UA}), timeout=20).close()
                 except (OSError, ValueError):  # any network hiccup: skip it, never stop the run
                     pass
-        have[norm(p + co)] = {**({"a": 1} if want in AMBIG else {}), "checked": today.isoformat(), "n": 3, "p": [[x["urls"]["raw"], ((x.get("user") or {}).get("name") or "")[:40], x.get("color") or "",
-                                                           (x.get("user") or {}).get("username") or ""] for x in pick]}
-        done += 1
-    for kk, v in votes.items():  # once you have voted on a place, only your yes photos show, in the order you chose them
+        have[kk] = {**({"a": 1} if want in AMBIG else {}), "checked": today.isoformat(), "n": 3, "v": 1, "p": [x[:4] for x in pick]}
+    for kk, v in list(have.items()):  # photos the site picked before this check: drop dark, blank, blurry and near-copy ones (free, once per place)
+        if v.get("r") or v.get("v") or reviewed(kk) or checks[0] <= 0:
+            continue
+        alt = {pid(x[0]): x[5] for x in (cands.get(kk) or {}).get("c", []) if isinstance(x, list) and len(x) > 5}  # what Unsplash says each photo shows
+        wrong = lambda t: bool(t) and (BAD.search(t) or PEOPLE.search(t) or not (SCENE.search(t) or PLACEISH.search(t)))  # a pug or a basket is not a view of the place
+        items = [list(x[:4]) + ["", "", -99 if wrong(alt.get(pid(x[0]), "")) else 3] for x in v.get("p", [])]
+        ok = choose(items, keep_n, px, checks=checks)
+        if checks[0] > 0 and all(x[6] < 0 or pid(x[0]) in px for x in items):  # only once every photo was really checked
+            v["p"], v["v"] = [x[:4] for x in ok], 1
+    for kk, v in votes.items():  # once you have voted on a place, your yes photos show first, in the order you chose them
         if reviewed(kk):
             ys = [x[:4] for x in v.get("y", []) if str(x[0]).startswith("https://images.unsplash.com/photo-") and not blocked(x[0])][:keep_n]
+            top = choose([x for x in eligible(kk) if not blocked(x[0])], want_n - len(ys), px, keep=ys, checks=checks) if fill and len(ys) < want_n else []
             used = set((have.get(kk) or {}).get("dl", []))
             if limit > 50:  # production keys: tell Unsplash each newly chosen photo is used, as its API guidelines ask
-                for x in ys:
+                for x in ys + top:
                     i, dl = pid(x[0]), next((y[4] for y in (cands.get(kk) or {}).get("c", []) if pid(y[0]) == pid(x[0]) and len(y) > 4), "")
                     if i not in used and str(dl).startswith("https://api.unsplash.com/") and calls < cap and left > 1:
                         try:
                             calls += 1
-                            urllib.request.urlopen(urllib.request.Request(dl, headers={"Authorization": f"Client-ID {k}", "User-Agent": "trip-finder/1.0"}), timeout=20).close()
+                            urllib.request.urlopen(urllib.request.Request(dl, headers={"Authorization": f"Client-ID {k}", **UA}), timeout=20).close()
                             used.add(i)
                         except (OSError, ValueError):  # any network hiccup: skip it, never stop the run
                             pass
-            have[kk] = {"checked": today.isoformat(), "n": 3, "p": ys, "r": 1, "dl": sorted(used)}
+            if fill:
+                state.setdefault(kk, {})["m"] = int(len(ys) + len(top) < want_n)  # still short after topping up: search for more next run
+            have[kk] = {"checked": today.isoformat(), "n": 3, "p": ys + [x[:4] for x in top], "r": 1, "dl": sorted(used), **({"f": len(top)} if top else {})}
+    keep_px = {pid(x[0]) for v in have.values() for x in v.get("p", [])} | {pid(x[0]) for cc in cands.values() if isinstance(cc, dict) for x in cc.get("c", []) if isinstance(x, list)}
+    cands["_px"] = {i: f for i, f in px.items() if i in keep_px}  # forget checks of photos no longer kept anywhere
     tmp = PHOTOS.with_suffix(".tmp")
     tmp.write_text(json.dumps(have, ensure_ascii=False, separators=(",", ":")), "utf-8")
     tmp.replace(PHOTOS)
@@ -581,7 +729,7 @@ def photos():
     tmp.write_text(json.dumps(cands, ensure_ascii=False, separators=(",", ":")), "utf-8")
     tmp.replace(CANDS)
     full = sum(1 for v in have.values() if len(v["p"]) >= want_n)
-    print(f"Photos: {done} places checked with {calls} calls ({left} left this hour). {full} of {len(have)} places have {want_n}+ photos.")
+    print(f"Photos: {done} places searched with {calls} calls ({left} left this hour), {len(px)} photos pixel-checked. {full} of {len(have)} places have {want_n}+ photos.")
 
 
 TAGS = {"beach": r"beach|snorkel|surf|lagoon|coral reef|seaside",
