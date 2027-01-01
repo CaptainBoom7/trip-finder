@@ -1275,10 +1275,10 @@ def guides():
                     + (f'<figure class="hero"><img src="{e(img)}" alt="{e((pics[0][5] if len(pics[0]) > 5 and pics[0][5] else t["place"]))}" width="1600" height="800">{credit}</figure>' if img else "")
                     + f'<h1>Cheap trips to {e(t["place"])}</h1><p class="sub">{e(t["country"])} · return from {e(home)} · prices checked {dt.date.fromisoformat(t.get("checked") or today.isoformat()).strftime("%B %-d, %Y")}</p>'
                     + '<div class="grid"><div>'
-                    + (f'<h2>Why {e(t["place"])}? Because this.</h2>' + (f'<p class="hk">{e(hk)}</p>' if hk else '') + f'<p>{e(intro)}</p><p class="src">From <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, '
-                       'shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Shortened.</p>' if intro and g.get("v") else "")
+                    + (f'<h2>Why {e(t["place"])}? Because this.</h2>' + (f'<p class="hk">{e(hk)}</p>' if hk else '') + f'<p>{e(intro)}</p>' + ('' if kk in pit else f'<p class="src">From <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, '
+                       'shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Shortened.</p>') if intro and g.get("v") else "")
                     + (f'<h2>Best for</h2><div class="chips">{"".join(f"<span>{e(x)}</span>" for x in likes)}</div>' if likes else "")
-                    + (f'<h2>Things to do in {e(t["place"])}</h2><ul>{"".join(f"<li>{e(n)}</li>" for _, n in fun)}</ul>' if fun else "")
+                    + (f'<h2>Things to do in {e(t["place"])}</h2><ul>{"".join(f"<li>{e(n)}</li>" for _, n in fun)}</ul>' + (f'<p class="src">Picks from <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>' if g.get("v") and kk in pit else '') if fun else "")
                     + hist
                     + f'<h2>Questions</h2>{"".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faq)}'
                     + '</div><aside class="box">'
