@@ -745,16 +745,62 @@ def abbr(place):
 WOMEN = re.compile(r"\b(women|woman|female|ladies|girls)\b", re.I)
 
 
+def page_list(name):
+    m = re.search(r"const %s=\[(.*?)\]" % name, (ROOT / "index.html").read_text("utf-8"))
+    return re.findall(r"'([^']+)'", m.group(1)) if m else []
+
+
+def pitches():
+    """the sales line for each place, kept in index.html (const PITCH)."""
+    m = re.search(r"const PITCH=(\{.*?\});\n", (ROOT / "index.html").read_text("utf-8"))
+    return json.loads(m.group(1)) if m else {}
+
+
+def shown():
+    """enough(key): has this place enough photos to be on the site? Same rule as the page: site.photos_to_show in config.json, 5 if not set."""
+    c = load(ROOT / "config.json")
+    ph = {**(load(OUT).get("photos") or {}), **(load(PHOTOS) if PHOTOS.exists() else {})}
+    block, least = [str(b) for b in c.get("photo_block", []) if str(b).strip()], c.get("site", {}).get("photos_to_show", 5)
+    return lambda k: sum(1 for x in ((ph.get(k) or {}).get("p") or []) if x[0].startswith("https://images.unsplash.com/photo-") and not any(b in x[0] for b in block)) >= least
+
+
 def live():
-    """prices.json as visitors see it: without places under an official do-not-travel warning (the list is AVOID0 in index.html, or site.avoid_countries in config.json) and without women-only stays."""
+    """prices.json as visitors see it: only places with enough photos, none under an official do-not-travel warning (AVOID0 in index.html, or site.avoid_countries in config.json), and no women-only stays."""
     d = load(OUT)
     avoid = load(ROOT / "config.json").get("site", {}).get("avoid_countries")
-    if not isinstance(avoid, list):
-        m = re.search(r"const AVOID0=\[(.*?)\]", (ROOT / "index.html").read_text("utf-8"))
-        avoid = re.findall(r"'([^']+)'", m.group(1)) if m else []
-    d["trips"] = [t for t in d.get("trips", []) if t["country"] not in avoid]
+    avoid = avoid if isinstance(avoid, list) else page_list("AVOID0")
+    ok = shown()
+    d["trips"] = [t for t in d.get("trips", []) if t["country"] not in avoid and ok(norm(t["place"] + t["country"]))]
     d["stays"] = {k: v for k, v in d.get("stays", {}).items() if not WOMEN.search(v.get("name") or "")}
     return d
+
+
+# the cities whose cheapest trips go in the weekly email
+EMAIL_FROM = [("NYC", "New York"), ("LAX", "Los Angeles"), ("CHI", "Chicago"), ("MIA", "Miami"), ("YTO", "Toronto"), ("YVR", "Vancouver"), ("LON", "London"), ("DUB", "Dublin"), ("SYD", "Sydney")]
+
+
+def city_fares(api, cur):
+    """the 40 cheapest trips from each EMAIL_FROM city, only to places on the site: {code: {"n": name, "t": {place key: [price, leave, return]}}}"""
+    pl, ok, avoid, out = {c[0]: c for c in load(ROOT / "places.json").get("c", [])}, shown(), page_list("AVOID0"), {}
+    ap = {v.split(":")[0]: k for k, v in json.loads(re.search(r"const AP=(\{.*?\});", (ROOT / "index.html").read_text("utf-8")).group(1)).items()}
+    soon = (dt.date.today() + dt.timedelta(8)).isoformat()
+    for code, name in EMAIL_FROM:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"{api}/prices?from={code}&cur={cur.lower()}", headers={"User-Agent": "trip-finder/1.0"}), timeout=60) as r:
+                rows = json.load(r).get("t", [])
+        except (OSError, ValueError) as x:
+            print(f"Email fares from {name} skipped: {x}")
+            continue
+        best = {}
+        for x in rows:
+            c = pl.get(x.get("to"))
+            if not c or x["to"] == code or c[2] in avoid or not x.get("p") or str(x.get("dep", "")) < soon or str(x.get("ret", "")) <= str(x.get("dep", "")):
+                continue
+            k = ap.get(x["to"]) or norm(c[1] + c[2])
+            if ok(k) and (k not in best or x["p"] < best[k][0]):
+                best[k] = [x["p"], x["dep"], x["ret"]]
+        out[code] = {"n": name, "t": dict(sorted(best.items(), key=lambda z: z[1][0])[:40])}
+    return out
 
 
 NOT_FOUND = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found, Elective Travels</title><link rel="icon" href="/favicon.svg"><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#ffd500;color:#161513;font:18px/1.5 "Helvetica Neue",Arial,sans-serif;text-align:center;padding:24px;box-sizing:border-box}h1{font-size:clamp(38px,9vw,72px);line-height:1.05;margin:0 0 12px}a{display:inline-block;margin:18px 6px 0;background:#161513;color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px}</style></head><body><main><h1>Wrong classroom.</h1><p>This page does not exist, but plenty of cheap trips do.</p><a href="/">Find a trip</a><a href="/guides/">Destination guides</a></main></body></html>
@@ -762,56 +808,96 @@ NOT_FOUND = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta 
 
 
 def newsletter():
-    """newsletter.html: this week's email, ready to copy into the newsletter service (one click to select, then paste)."""
+    """newsletter.html: this week's email in the house format, ready to copy into beehiiv. issue.json, if there is one, overrides any of the words or picks:
+    {"subject", "preview", "headline", "open", "top": key, "more": [keys], "blurbs": {key: text}, "group_title", "group_text", "plan": "spring|grad|summer|winter", "question"}"""
     import html
-    d, today = live(), dt.date.today().isoformat()
-    site = load(ROOT / "config.json").get("site", {})
+    d, today = live(), dt.date.today()
+    site, pit = load(ROOT / "config.json").get("site", {}), pitches()
     url = (site.get("url") or "https://electivetravels.com/").rstrip("/") + "/"
-    photos = load(PHOTOS) if PHOTOS.exists() else d.get("photos", {})
+    my = load(ROOT / "issue.json") if (ROOT / "issue.json").exists() else {}
+    multi_ = load(ROOT / "multi.json") if (ROOT / "multi.json").exists() else {}
+    photos = {**(d.get("photos") or {}), **(load(PHOTOS) if PHOTOS.exists() else {})}
     block = [str(b) for b in load(ROOT / "config.json").get("photo_block", []) if str(b).strip()]
-    rate = ((d.get("fx") or fx(d.get("currency", "CAD")) or {}).get("rates") or {}).get("USD") if d.get("currency") != "USD" else 1
-    cur, k = ("USD", rate) if rate else (d.get("currency", "CAD"), 1)
-    money = lambda v: {"USD": "$", "CAD": "CA$"}.get(cur, cur + " ") + f"{round(v * k):,}"
+    rate = ((d.get("fx") or {}).get("rates") or {}).get("USD") if d.get("currency") != "USD" else 1
+    money = lambda v: f"${round(v * rate):,}" if rate else f"CA${round(v):,}"
     off = lambda t: round((1 - t["price"] / t["usual"]) * 100) if t.get("usual") else 0
-    pic = lambda t: next((x for x in ((photos.get(norm(t["place"] + t["country"])) or {}).get("p") or []) if "/flagged/" not in x[0] and not any(b in x[0] for b in block)), None)
-    day = lambda s: dt.date.fromisoformat(s).strftime("%b %-d")
-    soon = (dt.date.today() + dt.timedelta(6)).isoformat()  # the email is read over a week, so skip trips leaving in the next few days
-    trips = [t for t in d.get("trips", []) if t["dep"] > soon and t["country"] != d.get("home_country")]
-    sale = sorted([t for t in trips if off(t) >= 15 and pic(t)], key=lambda t: -off(t))[:4]
-    cheap = sorted([t for t in trips if t not in sale and pic(t)], key=lambda t: t["price"])[:4]
-    if not sale + cheap:
-        return
-    e = html.escape
-    def item(t):
-        p = pic(t)
+    day = lambda x: dt.date.fromisoformat(x).strftime("%b %-d")
+    key = lambda t: norm(t["place"] + t["country"])
+    soon = (today + dt.timedelta(6)).isoformat()  # the email is read over a week, so skip trips leaving in the next few days
+    home = {key(t): t for t in d["trips"] if t["dep"] > soon and t["country"] != d.get("home_country")}
+    names = {key(t): (t["place"].split(",")[0], t["country"]) for t in d["trips"]}
+    for c in load(ROOT / "places.json").get("c", []) if (ROOT / "places.json").exists() else []:
+        names.setdefault(norm(c[1] + c[2]), (c[1], c[2]))
+    got, api = multi_.get("city_fares") or {}, (site.get("api") or "").rstrip("/")
+    if not got and api.startswith("https://"):
+        got = city_fares(api, d.get("currency", "CAD"))
+    city = {c: v for c, v in got.items() if v.get("t")}
+    for c, v in city.items():
+        v["t"] = {k: x for k, x in v["t"].items() if x[1] > soon and k in names}
+    fares = lambda k: [(v["n"], c, *v["t"][k]) for c, v in city.items() if k in v["t"]]
+    fresh = lambda t: t.get("checked", "") >= (today - dt.timedelta(7)).isoformat()
+    sale = sorted([t for t in home.values() if off(t) >= 15 and fresh(t) and key(t) in pit], key=lambda t: -off(t))
+    wide = sorted({k for v in city.values() for k in v["t"] if k in pit and len(fares(k)) >= 4}, key=lambda k: statistics.median(f[2] for f in fares(k)))[:8]
+    top = my.get("top") or (wide[today.isocalendar()[1] % len(wide)] if wide else key(sale[0]) if sale else None)
+    if not top or top not in names:
+        return print("Weekly email not made: no trip to lead with")
+    more = [k for k in my.get("more", []) if k in names and k != top] or [key(t) for t in sale if key(t) != top][:3]
+    say = {**pit, **my.get("blurbs", {})}
+    e, F = html.escape, "font-family:Arial,Helvetica,sans-serif"
+    link = lambda k, c="YTO": f"{url}#/trip/{k}/YTO" if c == "YTO" else f"{url}?from={c}#/trip/{k}"
+    btn = lambda u, t: f'<p style="margin:14px 0 0"><a href="{e(u)}" style="display:inline-block;background:#ffd500;color:#161513;{F};font-size:16px;font-weight:700;padding:13px 22px;border-radius:10px;text-decoration:none">{e(t)}</a></p>'
+    kick = lambda t: f'<p style="{F};font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#8a6d00;margin:36px 0 6px">{e(t)}</p>'
+    h2 = lambda t: f'<h2 style="{F};font-size:24px;line-height:1.2;margin:0 0 8px;color:#161513">{e(t)}</h2>'
+    para = lambda t, x="": f'<p style="{F};font-size:16px;line-height:1.5;margin:0 0 8px;color:#161513;{x}">{t}</p>'
+    def pic(k, w=1200, h=720):
+        p = next((x for x in ((photos.get(k) or {}).get("p") or []) if "/flagged/" not in x[0] and not any(b in x[0] for b in block)), None)
+        if not p:
+            return ""
         at = "@" + p[3] if len(p) > 3 and re.fullmatch(r"[\w-]+", p[3] or "") else ""
-        usual = f" (usually {money(t['usual'])})" if off(t) >= 15 else ""
-        who = f'<a href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral">{e(p[1] or "Unsplash")}</a>'
-        link = f'{url}#/trip/{norm(t["place"] + t["country"])}'
-        return (f'<h2 style="font:700 22px Arial,sans-serif;margin:28px 0 8px">{e(t["place"])}, {e(t["country"])}'
-                f'{f" <span style=color:#b3261e>{off(t)}% below usual</span>" if off(t) >= 15 else ""}</h2>'
-                f'<a href="{e(link)}"><img src="{e(p[0])}&w=1200&h=720&fit=crop&auto=format&q=70" width="560" alt="{e(t["place"])}" style="width:100%;max-width:560px;border-radius:12px;display:block"></a>'
-                f'<p style="font:12px Arial,sans-serif;color:#777;margin:4px 0 8px">Photo: {who} / Unsplash</p>'
-                f'<p style="font:16px/1.5 Arial,sans-serif;margin:0 0 10px"><b>{money(t["price"])} return</b>{usual}, {day(t["dep"])} to {day(t["ret"])}{", nonstop" if t.get("stops") == 0 else ""}</p>'
-                f'<p style="margin:0 0 6px"><a href="{e(link)}" style="display:inline-block;background:#ffd500;color:#161513;font:700 15px Arial,sans-serif;padding:11px 18px;border-radius:10px;text-decoration:none">See the trip</a></p>')
-    top = (sale or cheap)[0]
-    subject = f'{top["place"]} for {money(top["price"])} return, and {len(sale + cheap) - 1} more cheap trips'
-    body = ('<h1 style="font:700 28px Arial,sans-serif;margin:0 0 8px">This week\'s cheapest trips</h1>'
-            f'<p style="font:16px/1.5 Arial,sans-serif;margin:0">The biggest fare drops and lowest prices we found this week. Prices are return fares from {e(d.get("home", "Toronto"))} in {cur}, checked {dt.date.today().strftime("%B %-d")}. '
-            f'Leaving from somewhere else? <a href="{e(url)}">See prices from your city</a>.</p>'
-            + (f'<h2 style="font:700 14px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:30px 0 0">On sale</h2>' + "".join(map(item, sale)) if sale else "")
-            + (f'<h2 style="font:700 14px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:34px 0 0">Cheapest right now</h2>' + "".join(map(item, cheap)) if cheap else "")
-            + f'<p style="font:14px/1.5 Arial,sans-serif;color:#555;margin:30px 0 0">Prices change fast and are not guaranteed. You book and pay with the airline or booking site. Some links earn us a commission at no extra cost to you. <a href="{e(url)}#/catalogue">Browse every trip</a>.</p>')
-    page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">'
-            '<title>Weekly email</title></head><body style="margin:0;background:#f3f1ea">'
-            '<div style="max-width:600px;margin:0 auto;padding:20px;font:15px/1.5 Arial,sans-serif">'
-            '<div style="background:#161513;color:#fff;border-radius:12px;padding:16px 18px;margin-bottom:18px">'
-            f'<b>This week\'s email</b> (this dark box is not part of it)<br>Subject: <b id="subj">{e(subject)}</b><br>'
-            '<button onclick="var r=document.createRange();r.selectNodeContents(document.getElementById(\'mail\'));var s=getSelection();s.removeAllRanges();s.addRange(r)" '
-            'style="margin-top:10px;font:700 15px Arial;padding:9px 14px;border:0;border-radius:8px;background:#ffd500">Select the email</button> then copy it and paste it into a new post.</div>'
+        return (f'<a href="{e(link(k))}"><img src="{e(p[0])}&w={w}&h={h}&fit=crop&auto=format&q=70" width="552" alt="{e(names[k][0])}" style="width:100%;max-width:552px;border-radius:12px;display:block;margin:0 0 4px"></a>'
+                f'<p style="{F};font-size:11px;color:#888;margin:0 0 12px">Photo: <a style="color:#888" href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral">{e(p[1] or "Unsplash")}</a> / Unsplash</p>')
+    def prices(k):
+        """where you can go from, cheapest first, each one a link to that exact fare"""
+        f = sorted(fares(k), key=lambda x: x[2])
+        if k in home and not any(x[1] == "YTO" for x in f):
+            f.append((d.get("home", "Toronto"), "YTO", home[k]["price"], home[k]["dep"], home[k]["ret"]))
+        return para(" &nbsp;·&nbsp; ".join(f'<a href="{e(link(k, c))}" style="color:#161513">{e(n)}</a> <b>{money(p)}</b>' for n, c, p, a, b in f[:6]), "line-height:1.9")
+    lo = min([x[2] for x in fares(top)] + ([home[top]["price"]] if top in home else []))
+    steals, used = [], {top}
+    for c, v in city.items():  # the cheapest trip from each city, a different place each time where possible
+        k = next((k for k in v["t"] if k not in used and k in pit), None) or next(iter(v["t"]), None)
+        if k:
+            used.add(k); steals.append((v["n"], c, k, *v["t"][k]))
+    wk = today.month * 100 + today.day
+    plan = my.get("plan") or ("spring" if wk < 315 else "grad" if wk < 601 else "summer" if wk < 815 else "winter")
+    gt, gx = {"spring": ("Spring break won't plan itself", "Somebody has to be the friend who makes it happen. Send one link, everyone adds their city, budget and vibe, and the plan builds itself."),
+              "grad": ("Grad trip. No excuses.", "Years of work deserve more than a group photo. Send one link and get one plan the whole crew can afford."),
+              "summer": ("Summer is shorter than you think", "Lock in the dates before everyone flakes. One link, one plan, zero group chat meltdowns."),
+              "winter": ("Get out of the cold", "Send one link to the group chat. Everyone adds their city and budget. You get a beach.")}[plan]
+    subject = my.get("subject") or f"{names[top][0]} for {money(lo)}?!"
+    preview = my.get("preview") or "Plus the cheapest trip out of your city, and one to send the group chat."
+    body = (f'<p style="{F};font-size:14px;font-weight:700;margin:0 0 18px;color:#161513"><span style="background:#ffd500;padding:5px 9px;border-radius:6px">ELECTIVE TRAVELS</span> &nbsp; Cheap trips, every Tuesday</p>'
+            f'<h1 style="{F};font-size:32px;line-height:1.1;margin:0 0 12px;color:#161513">{e(my.get("headline") or "Your week needs a boarding pass.")}</h1>'
+            + para(e(my.get("open") or "We dug through the fares so you don't have to. Here's where your money goes furthest this week. Prices are return, per person, in US dollars."))
+            + kick("Trip of the week") + pic(top) + h2(f"{names[top][0]}, from {money(lo)} return") + para(e(say.get(top, ""))) + prices(top) + btn(link(top) if top in home else link(top, fares(top)[0][1]), f"Take me to {names[top][0]}")
+            + (kick("Steal one from your city") + h2("The cheapest way out, city by city") + '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse">' + "".join(
+                f'<tr><td style="{F};font-size:16px;padding:11px 0;border-bottom:1px solid #e6e2d6;color:#161513">{e(n)} &rarr; <a href="{e(link(k, c))}" style="color:#161513;font-weight:700">{e(names[k][0])}</a><br><span style="font-size:13px;color:#777">{e(names[k][1])} &middot; {day(a)} to {day(b)}</span></td>'
+                f'<td align="right" style="{F};font-size:20px;font-weight:700;padding:11px 0;border-bottom:1px solid #e6e2d6;color:#161513">{money(p)}</td></tr>' for n, c, k, p, a, b in steals) + "</table>"
+               + para(f'Somewhere else? <a href="{e(url)}" style="color:#161513;font-weight:700">Get prices from your city</a>.', "margin-top:12px") if steals else "")
+            + (kick("Worth skipping class for") + "".join(pic(k, 1100, 560) + h2(names[k][0] + (f", {money(home[k]['price'])} return" if k in home else "")) + para(e(say.get(k, "")))
+               + (para(f'{off(home[k])}% below the usual {money(home[k]["usual"])} from {e(d.get("home", "Toronto"))}, {day(home[k]["dep"])} to {day(home[k]["ret"])}.', "font-size:14px;color:#555") if k in home and off(home[k]) >= 15 else "")
+               + f'<p style="margin:0 0 26px"><a href="{e(link(k))}" style="{F};font-size:16px;font-weight:700;color:#161513">See the trip &rarr;</a></p>' for k in more) if more else "")
+            + f'<div style="background:#161513;border-radius:14px;padding:24px;margin:30px 0 0"><h2 style="{F};font-size:24px;line-height:1.2;margin:0 0 8px;color:#ffd500">{e(my.get("group_title") or gt)}</h2><p style="{F};font-size:16px;line-height:1.5;margin:0;color:#fff">{e(my.get("group_text") or gx)}</p>{btn(f"{url}#/group/new/{plan}", "Start the group trip")}</div>'
+            + kick("Your turn") + para(e(my.get("question") or "If you could wake up anywhere tomorrow, where would it be? Hit reply and tell us.")) + para("Know someone who needs to get out more? Forward this. You're basically a hero.")
+            + f'<p style="{F};font-size:12px;line-height:1.5;color:#777;margin:30px 0 0">Fares found {today.strftime("%B %-d")} and they move fast, so the price at checkout is the one that counts. You book with the airline or booking site. Some links earn us a commission, at no extra cost to you.</p>')
+    page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Weekly email</title></head>'
+            '<body style="margin:0;background:#f3f1ea"><div style="max-width:600px;margin:0 auto;padding:20px;font:15px/1.5 Arial,sans-serif">'
+            f'<div style="background:#fff3c2;border-radius:12px;padding:16px 18px;margin-bottom:18px"><b>Not part of the email</b><br>Subject: <b>{e(subject)}</b><br>Preview text: <b>{e(preview)}</b><br>'
+            '<button onclick="var r=document.createRange();r.selectNodeContents(document.getElementById(\'mail\'));var s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand(\'copy\');this.textContent=\'Copied. Paste it into beehiiv\'" '
+            'style="margin-top:10px;font:700 15px Arial;padding:10px 16px;border:0;border-radius:8px;background:#161513;color:#ffd500">Copy the email</button></div>'
             f'<div id="mail" style="background:#fff;border-radius:12px;padding:24px">{body}</div></div></body></html>')
     (ROOT / "newsletter.html").write_text(page, "utf-8")
-    print("Weekly email:", subject)
+    print("Weekly email:", subject, "| lead", names[top][0], "|", len(steals), "city steals |", len(more), "more")
 
 
 # extra departure cities for guide pages: (Travelpayouts city code, name). Toronto's guides come from the nightly prices.
@@ -1028,7 +1114,7 @@ def multi():
             used[k] = used.get(k, 0) + 1
         if len(pick) >= 60:
             break
-    (ROOT / "multi.json").write_text(json.dumps({"updated": today.isoformat(), "currency": cur, "home": d.get("home", "Toronto"), "trips": pick}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    (ROOT / "multi.json").write_text(json.dumps({"updated": today.isoformat(), "currency": cur, "home": d.get("home", "Toronto"), "trips": pick, "city_fares": city_fares(api, cur)}, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print(f"Multi-city: {len(pick)} trips from {len(found)} that fit, {len(paths)} routes, {calls[0]} price checks")
 
 
@@ -1048,7 +1134,7 @@ def guides():
     day = lambda s: dt.date.fromisoformat(s).strftime("%a, %b %-d")
     home, origin = d.get("home", "Toronto"), "YTO"
     ap = json.loads(re.search(r"const AP=(\{.*?\});", (ROOT / "index.html").read_text("utf-8")).group(1))
-    tg, stays = d.get("tags", {}), d.get("stays", {})
+    tg, stays, pit = d.get("tags", {}), d.get("stays", {}), pitches()
     cn = namer(known_names(d))
     one = {}
     for t in sorted((t for t in d.get("trips", []) if t["dep"] > today.isoformat()), key=lambda t: (t.get("checked", ""), -t["price"])):
@@ -1152,7 +1238,7 @@ def guides():
             app = f"{url}#/trip/{kk}/YTO" if not sub else f"{url}?from={origin}#/trip/{kk}"
             img = (pics[0][0] + "&w=1600&h=800&fit=crop&auto=format&q=70") if pics else ""
             lk = [x for x, v in sorted(((x, g.get(x, 0)) for x in NICE), key=lambda z: -z[1]) if v >= 1.5][:4]
-            likes, hk, intro = [NICE[x] for x in lk], hook(g), upbeat(g.get("intro"))
+            likes, hk, intro = [NICE[x] for x in lk], hook(g), pit.get(kk) or upbeat(g.get("intro"))
             fun = sorted(g.get("sights") or [], key=lambda z: {"do": 0, "drink": 1, "see": 2}.get(z[0], 3))
             rich = bool(intro and g.get("v")) and (len(fun) >= 3 or bool(pics))  # pages with little of their own are kept out of search until they have more
             o, dst = pl.get(origin) or pl.get("YYZ" if origin == "YTO" else ""), pl.get(code)
@@ -1162,6 +1248,7 @@ def guides():
             when = cheap_month(logged.get(kk) or []) if not sub else ""
             sim = sorted((x for x in regions.get(t.get("region") or "Other", []) if x is not t), key=lambda x: abs(x["price"] - t["price"]))[:6]
             local = t["country"] == home_country
+            hk = "" if kk in pit else hk
             title = f"Cheap flights from {home} to {t['place']}, {t['country']}: {money(t['price'])} return | Elective Travels"
             desc = (f"Return trips from {home} to {t['place']} from {money(t['price'])}, {day(t['dep'])} to {day(t['ret'])}"
                     + (", nonstop" if t.get("stops") == 0 else "") + ". Where to stay, what to do and the cheapest dates, updated every day.")
@@ -1188,7 +1275,7 @@ def guides():
                     + (f'<figure class="hero"><img src="{e(img)}" alt="{e((pics[0][5] if len(pics[0]) > 5 and pics[0][5] else t["place"]))}" width="1600" height="800">{credit}</figure>' if img else "")
                     + f'<h1>Cheap trips to {e(t["place"])}</h1><p class="sub">{e(t["country"])} · return from {e(home)} · prices checked {dt.date.fromisoformat(t.get("checked") or today.isoformat()).strftime("%B %-d, %Y")}</p>'
                     + '<div class="grid"><div>'
-                    + (f'<h2>Why go to {e(t["place"])}</h2>' + (f'<p class="hk">{e(hk)}</p>' if hk else '') + f'<p>{e(intro)}</p><p class="src">From <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, '
+                    + (f'<h2>Why {e(t["place"])}? Because this.</h2>' + (f'<p class="hk">{e(hk)}</p>' if hk else '') + f'<p>{e(intro)}</p><p class="src">From <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, '
                        'shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Shortened.</p>' if intro and g.get("v") else "")
                     + (f'<h2>Best for</h2><div class="chips">{"".join(f"<span>{e(x)}</span>" for x in likes)}</div>' if likes else "")
                     + (f'<h2>Things to do in {e(t["place"])}</h2><ul>{"".join(f"<li>{e(n)}</li>" for _, n in fun)}</ul>' if fun else "")
@@ -1371,4 +1458,4 @@ def serve():
 
 
 if __name__ == "__main__":
-    {"--photos": photos, "--card": card, "--guides": guides, "--multi": multi, "--serve": serve, "--tags": tags, "--places": places}.get(next((x for x in sys.argv[1:] if x.startswith("--") and x != "--force"), ""), refresh)()
+    {"--photos": photos, "--card": card, "--newsletter": newsletter, "--guides": guides, "--multi": multi, "--serve": serve, "--tags": tags, "--places": places}.get(next((x for x in sys.argv[1:] if x.startswith("--") and x != "--force"), ""), refresh)()
