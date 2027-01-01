@@ -844,17 +844,17 @@ def newsletter():
     more = [k for k in my.get("more", []) if k in names and k != top] or [key(t) for t in sale if key(t) != top][:3]
     say = {**pit, **my.get("blurbs", {})}
     e, F = html.escape, "font-family:Arial,Helvetica,sans-serif"
-    link = lambda k, c="YTO": f"{url}#/trip/{k}/YTO" if c == "YTO" else f"{url}?from={c}#/trip/{k}"
+    link = lambda k, c="": f"{url}#/trip/{k}" if not c else f"{url}#/trip/{k}/YTO" if c == "YTO" else f"{url}?from={c}#/trip/{k}"
     btn = lambda u, t: f'<p style="margin:14px 0 0"><a href="{e(u)}" style="display:inline-block;background:#ffd500;color:#161513;{F};font-size:16px;font-weight:700;padding:13px 22px;border-radius:10px;text-decoration:none">{e(t)}</a></p>'
     kick = lambda t: f'<p style="{F};font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#8a6d00;margin:36px 0 6px">{e(t)}</p>'
     h2 = lambda t: f'<h2 style="{F};font-size:24px;line-height:1.2;margin:0 0 8px;color:#161513">{e(t)}</h2>'
     para = lambda t, x="": f'<p style="{F};font-size:16px;line-height:1.5;margin:0 0 8px;color:#161513;{x}">{t}</p>'
-    def pic(k, w=1200, h=720):
+    def pic(k, w=1200, h=720, src=""):
         p = next((x for x in ((photos.get(k) or {}).get("p") or []) if "/flagged/" not in x[0] and not any(b in x[0] for b in block)), None)
         if not p:
             return ""
         at = "@" + p[3] if len(p) > 3 and re.fullmatch(r"[\w-]+", p[3] or "") else ""
-        return (f'<a href="{e(link(k))}"><img src="{e(p[0])}&w={w}&h={h}&fit=crop&auto=format&q=70" width="552" alt="{e(names[k][0])}" style="width:100%;max-width:552px;border-radius:12px;display:block;margin:0 0 4px"></a>'
+        return (f'<a href="{e(link(k, src))}"><img src="{e(p[0])}&w={w}&h={h}&fit=crop&auto=format&q=70" width="552" alt="{e(names[k][0])}" style="width:100%;max-width:552px;border-radius:12px;display:block;margin:0 0 4px"></a>'
                 f'<p style="{F};font-size:11px;color:#888;margin:0 0 12px">Photo: <a style="color:#888" href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral">{e(p[1] or "Unsplash")}</a> / Unsplash</p>')
     def prices(k):
         """where you can go from, cheapest first, each one a link to that exact fare"""
@@ -879,17 +879,17 @@ def newsletter():
     body = (f'<p style="{F};font-size:14px;font-weight:700;margin:0 0 18px;color:#161513"><span style="background:#ffd500;padding:5px 9px;border-radius:6px">ELECTIVE TRAVELS</span> &nbsp; Cheap trips, every Tuesday</p>'
             f'<h1 style="{F};font-size:32px;line-height:1.1;margin:0 0 12px;color:#161513">{e(my.get("headline") or "Your week needs a boarding pass.")}</h1>'
             + para(e(my.get("open") or "We dug through the fares so you don't have to. Here's where your money goes furthest this week. Prices are return, per person, in US dollars."))
-            + kick("Trip of the week") + pic(top) + h2(f"{names[top][0]}, from {money(lo)} return") + para(e(say.get(top, ""))) + prices(top) + btn(link(top) if top in home else link(top, fares(top)[0][1]), f"Take me to {names[top][0]}")
+            + kick("Trip of the week") + pic(top) + h2(f"{names[top][0]}, from {money(lo)} return") + para(e(say.get(top, ""))) + prices(top) + btn(link(top), f"Take me to {names[top][0]}")
             + (kick("Steal one from your city") + h2("The cheapest way out, city by city") + '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse">' + "".join(
                 f'<tr><td style="{F};font-size:16px;padding:11px 0;border-bottom:1px solid #e6e2d6;color:#161513">{e(n)} &rarr; <a href="{e(link(k, c))}" style="color:#161513;font-weight:700">{e(names[k][0])}</a><br><span style="font-size:13px;color:#777">{e(names[k][1])} &middot; {day(a)} to {day(b)}</span></td>'
                 f'<td align="right" style="{F};font-size:20px;font-weight:700;padding:11px 0;border-bottom:1px solid #e6e2d6;color:#161513">{money(p)}</td></tr>' for n, c, k, p, a, b in steals) + "</table>"
                + para(f'Somewhere else? <a href="{e(url)}" style="color:#161513;font-weight:700">Get prices from your city</a>.', "margin-top:12px") if steals else "")
-            + (kick("Worth skipping class for") + "".join(pic(k, 1100, 560) + h2(names[k][0] + (f", {money(home[k]['price'])} return" if k in home else "")) + para(e(say.get(k, "")))
+            + (kick("Worth skipping class for") + "".join(pic(k, 1100, 560, "YTO" if k in home else "") + h2(names[k][0] + (f", {money(home[k]['price'])} return" if k in home else "")) + para(e(say.get(k, "")))
                + (para(f'{off(home[k])}% below the usual {money(home[k]["usual"])} from {e(d.get("home", "Toronto"))}, {day(home[k]["dep"])} to {day(home[k]["ret"])}.', "font-size:14px;color:#555") if k in home and off(home[k]) >= 15 else "")
-               + f'<p style="margin:0 0 26px"><a href="{e(link(k))}" style="{F};font-size:16px;font-weight:700;color:#161513">See the trip &rarr;</a></p>' for k in more) if more else "")
+               + f'<p style="margin:0 0 26px"><a href="{e(link(k, "YTO" if k in home else ""))}" style="{F};font-size:16px;font-weight:700;color:#161513">See the trip &rarr;</a></p>' for k in more) if more else "")
             + f'<div style="background:#161513;border-radius:14px;padding:24px;margin:30px 0 0"><h2 style="{F};font-size:24px;line-height:1.2;margin:0 0 8px;color:#ffd500">{e(my.get("group_title") or gt)}</h2><p style="{F};font-size:16px;line-height:1.5;margin:0;color:#fff">{e(my.get("group_text") or gx)}</p>{btn(f"{url}#/group/new/{plan}", "Start the group trip")}</div>'
             + kick("Your turn") + para(e(my.get("question") or "If you could wake up anywhere tomorrow, where would it be? Hit reply and tell us.")) + para("Know someone who needs to get out more? Forward this. You're basically a hero.")
-            + f'<p style="{F};font-size:12px;line-height:1.5;color:#777;margin:30px 0 0">Fares found {today.strftime("%B %-d")} and they move fast, so the price at checkout is the one that counts. You book with the airline or booking site. Some links earn us a commission, at no extra cost to you.</p>')
+            + f'<p style="{F};font-size:12px;line-height:1.5;color:#777;margin:30px 0 0">Fares found {dt.date.fromisoformat(str(multi_.get("updated") if multi_.get("city_fares") else d.get("updated"))[:10]).strftime("%B %-d")} and they move fast, so the price at checkout is the one that counts. You book with the airline or booking site. Some links earn us a commission, at no extra cost to you.</p>')
     page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Weekly email</title></head>'
             '<body style="margin:0;background:#f3f1ea"><div style="max-width:600px;margin:0 auto;padding:20px;font:15px/1.5 Arial,sans-serif">'
             f'<div style="background:#fff3c2;border-radius:12px;padding:16px 18px;margin-bottom:18px"><b>Not part of the email</b><br>Subject: <b>{e(subject)}</b><br>Preview text: <b>{e(preview)}</b><br>'
