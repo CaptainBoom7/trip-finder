@@ -1068,7 +1068,7 @@ GUIDE_CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#13120d);--car
 h1,h2,.br b{font-family:"Barlow Semi Condensed",Barlow,Arial,sans-serif;line-height:1.1}.w{max-width:1000px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line)}header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}.br{display:flex;align-items:center;gap:10px;text-decoration:none}.br svg{width:38px;height:38px}.br b{font-size:22px}
 .cta{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:10px;background:#ffd500;color:#161513;font-weight:700;text-decoration:none}.alt{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
-.hero{position:relative;margin:24px 0 0;border-radius:18px;overflow:hidden;aspect-ratio:16/8;background:var(--card)}.hero img{width:100%;height:100%;object-fit:cover;display:block}.cr{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;min-width:24px;height:24px;background:#0008;color:#fff;font-size:12px;border-radius:12px;text-decoration:none}.cr i{font:italic 700 12px/24px Georgia,serif;width:24px;text-align:center}.cr span{display:none;padding-right:9px}.cr:hover,.cr:focus-visible{background:#000c}.cr:hover span,.cr:focus-visible span{display:inline;text-decoration:underline}
+.hero{position:relative;margin:24px 0 0;border-radius:18px;overflow:hidden;aspect-ratio:16/8;background:var(--card)}.hero img{width:100%;height:100%;object-fit:cover;display:block}.cr{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;min-width:24px;height:24px;background:#0008;color:#fff;font-size:12px;border-radius:12px;text-decoration:none}.cr i{font:italic 700 12px/24px Georgia,serif;width:24px;text-align:center}.cr span{display:none;padding-right:9px}.cr:hover,.cr:focus-visible{background:#000c}.cr:hover span,.cr:focus-visible span{display:inline;text-decoration:underline}.loc{margin:18px 0 0;padding:12px 16px;border-radius:12px;background:#ffd500;color:#161513;font-weight:600}.loc a{color:inherit;margin-left:4px}
 h1{font-size:clamp(34px,6vw,56px);margin:24px 0 6px}.sub{color:var(--dim);margin:0 0 18px}.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}@media(max-width:760px){.grid{grid-template-columns:1fr}.grid aside{order:-1}.br b{font-size:19px}}
 .box{background:var(--card);border-radius:16px;padding:20px}.big{font:700 44px/1 "Barlow Semi Condensed",Arial,sans-serif}.was{color:var(--dim);text-decoration:line-through;margin-left:6px}.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 8px;border-radius:6px;background:#fff3c2;color:#6b5200;margin:8px 6px 0 0}.off{background:#c8102e;color:#fff}
 .btns{display:grid;gap:8px;margin-top:16px}.lst{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}.lst a{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;text-decoration:none}.lst span{color:var(--dim);font-size:15px}
@@ -1307,7 +1307,7 @@ def guides():
     out = ROOT / "guides"
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir()
-    head = lambda title, desc, canon, img="", hide=False: (
+    head = lambda title, desc, canon, img="", hide=False, frm="", k="": (
         '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         + ('<meta name="robots" content="noindex,follow">' if hide else '')
         + f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}">'
@@ -1315,11 +1315,22 @@ def guides():
         + f'<meta property="og:image" content="{e(img or url + "og.png")}"><meta name="twitter:card" content="summary_large_image">'
         + f'<link rel="icon" href="{e(url)}favicon.svg">'
         f'<style>{FONT_CSS.replace("FONTS", url + "fonts/")}{GUIDE_CSS}</style>{TPJS}</head><body><header><div class="w"><a class="br" href="{e(url)}">{LOGO}<b>Elective Travels</b></a>'
-        f'<a class="cta alt" href="{e(url)}guides/">All places</a></div></header><main class="w">')
+        f'<a class="cta alt" href="{e(url)}guides/">All places</a></div></header><main class="w" data-from="{e(frm)}" data-k="{e(k)}">')
+    tzc = {}  # time zone -> nearest departure city, the same table the app uses to pick a visitor's home city
+    m_tz = re.search(r"const TZC=(\{.*?\});", (ROOT / "index.html").read_text("utf-8"))
+    if m_tz:
+        tzc = dict(re.findall(r"'([^']+)':'([A-Z]{3})'", m_tz.group(1)))
+    plc = {c[0]: c for c in load(ROOT / "places.json").get("c", [])} if (ROOT / "places.json").exists() else {}
+    names = {c: (plc.get(c) or [c, ""])[1] for c in set(tzc.values()) if (plc.get(c) or [c, ""])[1]}
+    gsub = {c: slug(n) + "/" for c, n in GUIDE_FROM}
+    locjs = ("<script>(()=>{const m=document.querySelector('main[data-from]');if(!m||!m.dataset.from)return;let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}"
+             f"const T={json.dumps({z: c for z, c in tzc.items() if c in names})},N={json.dumps(names, ensure_ascii=False)},G={json.dumps(gsub)},B={json.dumps(url)};"
+             "const c=T[z];if(!c||c===m.dataset.from)return;const k=m.dataset.k,h=k?B+'?from='+c+'#/trip/'+k:G[c]?B+'guides/'+G[c]:B+'?from='+c;"
+             "const p=document.createElement('p'),a=document.createElement('a');p.className='loc';p.append('Flying from '+N[c]+'? ');a.href=h;a.textContent=(k?'See this trip':'See cheap trips')+' from '+N[c];p.append(a);m.prepend(p)})()</script>")
     foot = (f'</main><footer><div class="w"><p>Prices are return fares for 1 adult, found automatically and not guaranteed: always check the final price on the booking site. '
             'Some links earn us a commission at no extra cost to you.</p>'
             f'<p><a href="{e(url)}">Elective Travels</a><a href="{e(url)}#/about">About</a><a href="{e(url)}#/privacy">Privacy</a><a href="{e(url)}#/cookies">Cookies</a>'
-            f'<a href="{e(url)}#/terms">Terms</a><a href="{e(url)}#/disclosure">Affiliate disclosure</a><a href="{e(url)}#/contact">Contact</a><a href="{e(url)}#/credits">Sources and credits</a></p></div></footer></body></html>')
+            f'<a href="{e(url)}#/terms">Terms</a><a href="{e(url)}#/disclosure">Affiliate disclosure</a><a href="{e(url)}#/contact">Contact</a><a href="{e(url)}#/credits">Sources and credits</a></p></div></footer>' + locjs + '</body></html>')
     def daily(rows):
         by = {}
         for r in rows:
@@ -1422,7 +1433,7 @@ def guides():
                 p = pics[0]
                 at = "@" + p[3] if len(p) > 3 and re.fullmatch(r"[\w-]+", p[3] or "") else ""
                 credit = f'<a class="cr" href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral" target="_blank" rel="noopener" aria-label="Photo: {e(p[1] or "Unsplash")} on Unsplash" title="Photo: {e(p[1] or "Unsplash")} / Unsplash"><i aria-hidden="true">i</i><span>Photo: {e(p[1] or "Unsplash")} / Unsplash</span></a>'
-            body = (head(title, desc, f"{url}guides/{sub}{kk}.html", img, not rich)
+            body = (head(title, desc, f"{url}guides/{sub}{kk}.html", img, not rich, origin, kk)
                     + (f'<figure class="hero"><img src="{e(img)}" alt="{e((pics[0][5] if len(pics[0]) > 5 and pics[0][5] else t["place"]))}" width="1600" height="800">{credit}</figure>' if img else "")
                     + f'<h1>Cheap trips to {e(t["place"])}</h1><p class="sub">{e(t["country"])} · return from {e(home)} · prices checked {dt.date.fromisoformat(t.get("checked") or today.isoformat()).strftime("%B %-d, %Y")}</p>'
                     + '<div class="grid"><div>'
@@ -1492,15 +1503,16 @@ def guides():
         idx = "".join(f'<h2>{e(r)}</h2><div class="idx">' + "".join(f'<a href="{norm(t["place"] + t["country"])}.html"><span>{e(t["place"]) if t["place"] == t["country"] else e(t["place"]) + ", " + e(t["country"])}</span><b>{money(t["price"])}</b></a>'
                                                           for t in sorted(a, key=lambda t: t["place"])) + "</div>" for r, a in sorted(regs.items()))
         (out / sub / "index.html").write_text(head(f"Cheap trips from {city}: every destination | Elective Travels", f"Return trips from {city} to {len(got)} places, with today's lowest fares, where to stay and what to do.",
-                                                   f"{url}guides/{sub}") + f'<h1>Cheap trips from {e(city)}</h1><p class="sub">Return fares from {e(city)} for 1 adult, in {cur}, checked {today.strftime("%B %-d, %Y")}. '
+                                                   f"{url}guides/{sub}", frm=code) + f'<h1>Cheap trips from {e(city)}</h1><p class="sub">Return fares from {e(city)} for 1 adult, in {cur}, checked {today.strftime("%B %-d, %Y")}. '
                                               f'<a href="{e(url)}?from={code}">See every trip from {e(city)} in the app</a>.</p>' + idx + foot, "utf-8")
         more.append((city, sub, len(got)))
         done += got
         print(f"Guides from {city}: {len(got)} pages")
     rows = "".join(f'<h2>{e(r)}</h2><div class="idx">' + "".join(f'<a href="{norm(t["place"] + t["country"])}.html"><span>{e(t["place"]) if t["place"] == t["country"] else e(t["place"]) + ", " + e(t["country"])}</span><b>{money(t["price"])}</b></a>'
                                                        for t in sorted(a, key=lambda t: t["place"])) + "</div>" for r, a in sorted(by_region.items()))
-    (out / "index.html").write_text(head(f"Cheap trips from {home}: every destination | Elective Travels", f"Return trips from {home} to {len(done)} places, with today's lowest fares, where to stay and what to do.",
-                                         f"{url}guides/") + f'<h1>Every destination</h1><p class="sub">Return fares from {e(home)} for 1 adult, in {cur}, checked {today.strftime("%B %-d, %Y")}.</p>'
+    places_n = len({norm(t["place"] + t["country"]) for _, t, _ in done})  # each destination once, however many cities fly there
+    (out / "index.html").write_text(head("Cheap trips from your city to every destination | Elective Travels", f"The cheapest return trips to {places_n} places from your city, with today's lowest fares, where to stay and what to do. Checked every day.",
+                                         f"{url}guides/", frm=origin) + f'<h1>Every destination</h1><p class="sub">Return fares from {e(home)} for 1 adult, in {cur}, checked {today.strftime("%B %-d, %Y")}.</p>'
                                          + (f'<h2>Leaving from another city</h2><div class="sim">' + "".join(f'<a href="{sub}"><b>From {e(c)}</b>{n} places</a>' for c, sub, n in more) + '</div>' if more else "") + rows + foot, "utf-8")
     sm = [f"<url><loc>{e(url)}</loc><lastmod>{today}</lastmod></url>", f"<url><loc>{e(url)}guides/</loc><lastmod>{today}</lastmod></url>"]
     sm += [f"<url><loc>{e(url)}guides/{kk}.html</loc><lastmod>{t.get('checked') or today}</lastmod></url>" for kk, t, rich in done if rich]
