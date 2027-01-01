@@ -22,6 +22,7 @@ _SUF = re.compile(r"(?:,\s*(?:Ontario|Quebec|Nova Scotia|New Brunswick|Manitoba|
 
 
 KEEP = {"Québec City", "Quebec City"}  # better known by the longer name
+FIX = {"Samana": "Samaná", "Leon": "León", "Merida": "Mérida", "Tromsø Municipality": "Tromsø"}  # the local spelling travellers search for
 
 
 def namer(*lists):
@@ -46,7 +47,8 @@ def namer(*lists):
                 alias.setdefault(norm(q + c), p)  # 'London' in Canada becomes 'London, Ontario'
             else:
                 alias[norm(p + c)] = q
-    return lambda place, country: alias.get(norm(place.strip() + country), place.strip())
+    fix = lambda n: FIX.get(n, n)
+    return lambda place, country: fix(alias.get(norm(place.strip() + country), place.strip()))
 
 
 def known_names(old):
@@ -324,7 +326,7 @@ def refresh():
 
     new = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "home": c["home"], "home_country": home,
            "currency": c["currency"], "ground_from": tue.isoformat(), "areas_checked": done, "origin_used": use, "resting": rest, "ground": g, "trips": trips,
-           "stays": stays, "packs": packs, "sellers": sellers, "photos": old.get("photos", {}), "tags": old.get("tags", {}), "notes": notes,
+           "stays": stays, "packs": packs, "sellers": sellers, "photos": old.get("photos", {}), "notes": notes,
            "fx": fx(c["currency"]) or old.get("fx")}
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(new, ensure_ascii=False, indent=1), "utf-8")
@@ -750,10 +752,6 @@ def page_list(name):
     return re.findall(r"'([^']+)'", m.group(1)) if m else []
 
 
-def nts(n):
-    return f"{n} night{'' if n == 1 else 's'}"
-
-
 def pitches():
     """the sales line for each place, kept in index.html (const PITCH)."""
     m = re.search(r"const PITCH=(\{.*?\});\n", (ROOT / "index.html").read_text("utf-8"))
@@ -765,8 +763,7 @@ def shown():
     c = load(ROOT / "config.json")
     ph = {**(load(OUT).get("photos") or {}), **(load(PHOTOS) if PHOTOS.exists() else {})}
     block, least = [str(b) for b in c.get("photo_block", []) if str(b).strip()], c.get("site", {}).get("photos_to_show", 5)
-    bad = set(page_list("AVOIDP"))  # places with their own do-not-travel warning
-    return lambda k: k not in bad and sum(1 for x in ((ph.get(k) or {}).get("p") or []) if x[0].startswith("https://images.unsplash.com/photo-") and not any(b in x[0] for b in block)) >= least
+    return lambda k: sum(1 for x in ((ph.get(k) or {}).get("p") or []) if x[0].startswith("https://images.unsplash.com/photo-") and not any(b in x[0] for b in block)) >= least
 
 
 def live():
@@ -942,6 +939,7 @@ LIKEP = {"beach": "the beaches", "night": "the nightlife", "nature": "the views"
          "history": "the old streets", "arts": "the live music and art", "sports": "the game days", "chill": "the slow days"}
 NEG = re.compile(r"povert|slum|shanty|unemploy|crime|criminal|murder|violen|danger|unsafe|pollut|homeless|corrupt|\bwars?\b|earthquake|disaster|drug|cartel|gang|terror|robber|theft|kidnap|prostitut|squalid|filth|dirty|ugly|boring|depress|declin|decay|neglect|avoid|scam|beggar|riot|protest|massacre|genocide|conquista|slaver|coloni[sz]|refugee|famine|epidemic|disease|stuffy|dusty|drab|bland|gritty|seedy|run-down|sketchy|shabby|grim\b|unwise|caution|careful|beware|warn|harass|pickpocket", re.I)
 DRY = re.compile(r"population|inhabitants|million (?:people|residents)|residents|\((?:19|20)\d\d\)|metropolitan|metro area|census|county seat|square (?:km|kilomet|mile)|economic hub|transportation|seaway|agricultur|industr", re.I)
+DATED = re.compile(r"\b(january|february|march|april|may|june|july|august|september|october|november|december|festival|fest|fiesta|parade|carnival|carnaval|strut|holiday|christmas|easter|new year'?s?)\b|\bday$", re.I)
 FUN = re.compile(r"beach|nightlife|\bbars?\b|\bclubs?\b|party|food|cuisine|festival|music|\bart|vibrant|lively|famous|known for|best|beautiful|stunning|popular|\bfun\b|young|student|cheap|budget|surf|hik|island|lake|mountain|views?\b|market|shopping|culture|charm|relax|warm|sun|theme park|museum|canal|river|park", re.I)
 
 
@@ -1215,7 +1213,7 @@ def guides():
                 f"That is {round((1 - t['price'] / mid) * 100)}% below the typical fare we have seen." if t["price"] < mid * .95 else
                 "That is about the typical fare we have seen." if t["price"] <= mid * 1.05 else
                 "That is above the typical fare we have seen, so it may be worth waiting.")
-        rowsh = "".join(f"<tr><td>{day(r['depart'])} to {day(r['return'])}</td><td>{nts((dt.date.fromisoformat(r['return']) - dt.date.fromisoformat(r['depart'])).days)}</td><td>{money(float(r['price']))}</td></tr>" for r in alt)
+        rowsh = "".join(f"<tr><td>{day(r['depart'])} to {day(r['return'])}</td><td>{(dt.date.fromisoformat(r['return']) - dt.date.fromisoformat(r['depart'])).days} nights</td><td>{money(float(r['price']))}</td></tr>" for r in alt)
         return (f'<h2>What this trip has cost</h2><p>We have checked fares from {e(home)} to {e(t["place"])} on {len(by)} days since {dt.date.fromisoformat(first).strftime("%B %-d")}. '
                 f'The cheapest return fare on each day ranged from {money(lo)} to {money(hi)}, and was usually about {money(mid)}. The fare above is {money(t["price"])}. {note}</p>'
                 + (f'<h3>More dates we found lately</h3><table class="dt"><tr><th>Dates</th><th>Stay</th><th>Return fare</th></tr>{rowsh}</table>' if alt else ""))
@@ -1244,7 +1242,7 @@ def guides():
             img = (pics[0][0] + "&w=1600&h=800&fit=crop&auto=format&q=70") if pics else ""
             lk = [x for x, v in sorted(((x, g.get(x, 0)) for x in NICE), key=lambda z: -z[1]) if v >= 1.5][:4]
             likes, hk, intro = [NICE[x] for x in lk], hook(g), pit.get(kk) or upbeat(g.get("intro"))
-            fun = sorted(g.get("sights") or [], key=lambda z: {"do": 0, "drink": 1, "see": 2}.get(z[0], 3))
+            fun = sorted((z for z in g.get("sights") or [] if not DATED.search(z[1])), key=lambda z: {"do": 0, "drink": 1, "see": 2}.get(z[0], 3))  # no festivals or holidays: they only happen on set dates
             rich = bool(intro and g.get("v")) and (len(fun) >= 3 or bool(pics))  # pages with little of their own are kept out of search until they have more
             o, dst = pl.get(origin) or pl.get("YYZ" if origin == "YTO" else ""), pl.get(code)
             dist = km(o, dst) if o and dst and len(o) > 5 and len(dst) > 5 else 0
@@ -1254,12 +1252,12 @@ def guides():
             sim = sorted((x for x in regions.get(t.get("region") or "Other", []) if x is not t), key=lambda x: abs(x["price"] - t["price"]))[:6]
             local = t["country"] == home_country
             hk = "" if kk in pit else hk
-            title = f"Cheap flights from {home} to {t['place']}, {t['country']}: {money(t['price'])} return | Elective Travels"
+            title = f"Cheap flights from {home} to {t['place'] if t['place'] == t['country'] else t['place'] + ', ' + t['country']}: {money(t['price'])} return | Elective Travels"
             desc = (f"Return trips from {home} to {t['place']} from {money(t['price'])}, {day(t['dep'])} to {day(t['ret'])}"
                     + (", nonstop" if t.get("stops") == 0 else "") + ". Where to stay, what to do and the cheapest dates, updated every day.")
             how = ", ".join(x for x in [t.get("airline") or "", "nonstop" if t.get("stops") == 0 else f"{t['stops']} stop{'s' if t['stops'] > 1 else ''}" if t.get("stops") else "",
                                         f"{t['minutes'] // 60}h {t['minutes'] % 60:02d}m each way" if t.get("minutes") else ""] if x)
-            faq = [(f"How much is a flight from {home} to {t['place']}?", f"The cheapest return fare we found is {money(t['price'])}, leaving {day(t['dep'])} and coming back {day(t['ret'])} ({nights} night{'' if nights == 1 else 's'})."
+            faq = [(f"How much is a flight from {home} to {t['place']}?", f"The cheapest return fare we found is {money(t['price'])}, leaving {day(t['dep'])} and coming back {day(t['ret'])} ({nights} nights)."
                     + (f" That is {off}% below the usual price of about {money(t['usual'])}." if off >= 15 else f" A typical fare on this route is about {money(t['usual'])}." if t.get("usual") else "")),
                    (f"Is there a nonstop flight from {home} to {t['place']}?", "Yes, the fare above is nonstop." if t.get("stops") == 0 else
                     f"The cheapest fare we found has {t['stops']} stop{'s' if t['stops'] > 1 else ''}. Nonstop flights may cost more or may not run." if t.get("stops") else "Check the booking site for the route and stops."),
@@ -1281,7 +1279,7 @@ def guides():
                     + f'<h1>Cheap trips to {e(t["place"])}</h1><p class="sub">{e(t["country"])} · return from {e(home)} · prices checked {dt.date.fromisoformat(t.get("checked") or today.isoformat()).strftime("%B %-d, %Y")}</p>'
                     + '<div class="grid"><div>'
                     + (f'<h2>Why {e(t["place"])}? Because this.</h2>' + (f'<p class="hk">{e(hk)}</p>' if hk else '') + f'<p>{e(intro)}</p>' + ('' if kk in pit else f'<p class="src">From <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, '
-                       'shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Shortened.</p>') if intro and (kk in pit or g.get("v")) else "")
+                       'shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Shortened.</p>') if intro and g.get("v") else "")
                     + (f'<h2>Best for</h2><div class="chips">{"".join(f"<span>{e(x)}</span>" for x in likes)}</div>' if likes else "")
                     + (f'<h2>Things to do in {e(t["place"])}</h2><ul>{"".join(f"<li>{e(n)}</li>" for _, n in fun)}</ul>' + (f'<p class="src">Picks from <a href="https://en.wikivoyage.org/wiki/{urllib.parse.quote(g["v"].replace(" ", "_"))}" target="_blank" rel="noopener">Wikivoyage</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>' if g.get("v") and kk in pit else '') if fun else "")
                     + hist
@@ -1289,7 +1287,7 @@ def guides():
                     + '</div><aside class="box">'
                     + f'<div><span class="big">{money(t["price"])}</span>{was} return</div>'
                     + (f'<span class="tag off">{off}% below usual</span>' if off >= 15 else "") + ('<span class="tag">Lowest we have seen ' + ("since December 17" if today < dt.date(2027, 2, 15) else "in 60 days") + '</span>' if t.get("low60") else "")
-                    + f'<p>{day(t["dep"])} to {day(t["ret"])}, {nights} night{'' if nights == 1 else 's'}<br><span class="src">{e(how)}</span></p>'
+                    + f'<p>{day(t["dep"])} to {day(t["ret"])}, {nights} nights<br><span class="src">{e(how)}</span></p>'
                     + f'<div class="btns"><a class="cta" href="{e(app)}">See dates and book</a><a class="cta alt" href="{e(fly)}" target="_blank" rel="noopener sponsored">Book the flight</a></div>'
                     + '<ul class="lst">'
                     + f'<li><a href="{e(stay_url)}" target="_blank" rel="noopener sponsored"><b>Place to stay</b><span>{e(st["name"]) + ", " + money(st["night"]) + " a night" if st.get("name") else "Hostels and hotels"}</span></a></li>'
@@ -1344,7 +1342,7 @@ def guides():
         regs = {}
         for t in own:
             regs.setdefault(t.get("region") or "Other", []).append(t)
-        idx = "".join(f'<h2>{e(r)}</h2><div class="idx">' + "".join(f'<a href="{norm(t["place"] + t["country"])}.html"><span>{e(t["place"])}, {e(t["country"])}</span><b>{money(t["price"])}</b></a>'
+        idx = "".join(f'<h2>{e(r)}</h2><div class="idx">' + "".join(f'<a href="{norm(t["place"] + t["country"])}.html"><span>{e(t["place"]) if t["place"] == t["country"] else e(t["place"]) + ", " + e(t["country"])}</span><b>{money(t["price"])}</b></a>'
                                                           for t in sorted(a, key=lambda t: t["place"])) + "</div>" for r, a in sorted(regs.items()))
         (out / sub / "index.html").write_text(head(f"Cheap trips from {city}: every destination | Elective Travels", f"Return trips from {city} to {len(got)} places, with today's lowest fares, where to stay and what to do.",
                                                    f"{url}guides/{sub}") + f'<h1>Cheap trips from {e(city)}</h1><p class="sub">Return fares from {e(city)} for 1 adult, in {cur}, checked {today.strftime("%B %-d, %Y")}. '
@@ -1352,7 +1350,7 @@ def guides():
         more.append((city, sub, len(got)))
         done += got
         print(f"Guides from {city}: {len(got)} pages")
-    rows = "".join(f'<h2>{e(r)}</h2><div class="idx">' + "".join(f'<a href="{norm(t["place"] + t["country"])}.html"><span>{e(t["place"])}, {e(t["country"])}</span><b>{money(t["price"])}</b></a>'
+    rows = "".join(f'<h2>{e(r)}</h2><div class="idx">' + "".join(f'<a href="{norm(t["place"] + t["country"])}.html"><span>{e(t["place"]) if t["place"] == t["country"] else e(t["place"]) + ", " + e(t["country"])}</span><b>{money(t["price"])}</b></a>'
                                                        for t in sorted(a, key=lambda t: t["place"])) + "</div>" for r, a in sorted(by_region.items()))
     (out / "index.html").write_text(head(f"Cheap trips from {home}: every destination | Elective Travels", f"Return trips from {home} to {len(done)} places, with today's lowest fares, where to stay and what to do.",
                                          f"{url}guides/") + f'<h1>Every destination</h1><p class="sub">Return fares from {e(home)} for 1 adult, in {cur}, checked {today.strftime("%B %-d, %Y")}.</p>'
@@ -1425,7 +1423,7 @@ def card():
         size -= 6
     md = lambda s: dt.date.fromisoformat(s).strftime("%b ") + str(int(s[8:]))
     nights = (dt.date.fromisoformat(t["ret"]) - dt.date.fromisoformat(t["dep"])).days
-    sub = f"{md(t['dep'])} to {md(t['ret'])}, {nights} night{'' if nights == 1 else 's'}" + (f"  ·  usually {money(t['usual'])}" if off(t) >= 15 else "")
+    sub = f"{md(t['dep'])} to {md(t['ret'])}, {nights} nights" + (f"  ·  usually {money(t['usual'])}" if off(t) >= 15 else "")
     y_sub = H - 168
     y_price = y_sub - 124
     y_place = y_price - size - 18
@@ -1440,7 +1438,7 @@ def card():
         dr.text((W - 60 - dr.textlength(f"Photo: {credit} / Unsplash", font=f), H - 74), f"Photo: {credit} / Unsplash", font=f, fill=(200, 196, 186))
     img.save(ROOT / "card.png")
     deal = f" That's {off(t)}% below the usual {money(t['usual'])}." if off(t) >= 15 else ""
-    cap = (f"{home} to {place}, {money(t['price'])} {"USD" if usd else ""} return ({md(t['dep'])} to {md(t['ret'])}, {nights} night{'' if nights == 1 else 's'}).{deal}\n\n"
+    cap = (f"{home} to {place}, {money(t['price'])} {"USD" if usd else ""} return ({md(t['dep'])} to {md(t['ret'])}, {nights} nights).{deal}\n\n"
            f"The cheapest trip of the day, with where to stay and what to do there: electivetravels.com (link in bio). "
            f"Prices change fast; this one was seen {md(t.get('checked', today))}.\n\n"
            + (f"Photo: {credit} / Unsplash\n" if credit else "") + "#studenttravel #readingweek #cheapflights #toronto")
