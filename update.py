@@ -610,11 +610,34 @@ def photos():
     nph = lambda kk: len((have.get(kk) or {}).get("p", []))
     todo.sort(key=lambda x: (norm(x[0] + x[1]) not in loved, norm(x[0] + x[1]) not in listed, min(nph(norm(x[0] + x[1])), want_n), not x[3]))  # loved places first, then places on the site now, fewest photos first
     cap, calls, left, limit, done = c.get("photo_searches_per_run", 4000), 0, 99, 50, 0
+    pings = [c.get("photo_downloads_per_run", 12)]  # Unsplash asks to be told each time a photo is put to use: a few each run, never at the cost of searches
+    dl_of = lambda kk, u: next((y[4] for y in (cands.get(kk) or {}).get("c", []) if isinstance(y, list) and len(y) > 4 and pid(y[0]) == pid(u)), "")
+
+    def report(kk, urls, dls=None):
+        """Tell Unsplash each photo now shown for kk is used (its download endpoint), once per photo."""
+        nonlocal calls
+        v = have.get(kk)
+        if not v:
+            return
+        used = set(v.get("dl", []))
+        for u in urls:
+            i = pid(u)
+            d = (dls or {}).get(i) or dl_of(kk, u)
+            if i in used or pings[0] <= 0 or calls >= cap or left <= 1 or not str(d).startswith("https://api.unsplash.com/"):
+                continue
+            try:
+                pings[0] -= 1
+                calls += 1
+                urllib.request.urlopen(urllib.request.Request(d, headers={"Authorization": f"Client-ID {k}", **UA}), timeout=20).close()
+                used.add(i)
+            except (OSError, ValueError):  # any network hiccup: skip it, try again next run
+                pass
+        v["dl"] = sorted(used)
     text = lambda x: " ".join([x.get("description") or "", x.get("alt_description") or "", x.get("slug") or "",
                                *[t.get("title", "") for t in x.get("tags") or []]])
     bare = sum(1 for p, co, _, _ in todo if not (have.get(norm(p + co)) or {}).get("p"))
     for p, co, where, auto in todo:
-        if calls >= cap or left <= 1:
+        if calls >= cap or left <= 1 + pings[0]:  # keep room for this run's reports to Unsplash
             break
         kk = norm(p + co)
         had = bool((have.get(kk) or {}).get("p"))
@@ -643,7 +666,7 @@ def photos():
         got, ids, n = [], set(), (cands.get(kk) or {}).get("pg", 0) + 1
         try:
             for i, q in enumerate(todo_q[:3 if auto else 1]):  # a place with no votes gets up to 3 searches this run, one you voted on gets 1
-                if i and (sum(1 for x in got if x[6] >= 0) >= keep_n or calls >= cap or left <= 1 or left - 1 <= min(bare, cap - calls)):
+                if i and (sum(1 for x in got if x[6] >= 0) >= keep_n or calls >= cap or left <= 1 + pings[0] or left - 1 - pings[0] <= min(bare, cap - calls)):
                     break  # enough good photos, or more searches here would leave places with no photo at all
                 page = sk["q"].get(q, 1)
                 calls += 1
@@ -683,16 +706,8 @@ def photos():
         pick = choose(got + [x for x in old_c if pid(x[0]) not in no], keep_n, px, checks=checks)
         if not pick and had:
             continue  # nothing better found: keep the photos the place has
-        if limit > 50:  # production keys: tell Unsplash each photo is used, as its API guidelines ask
-            for x in pick:
-                if calls >= cap or left <= 1:
-                    break
-                try:
-                    calls += 1
-                    urllib.request.urlopen(urllib.request.Request(x[4], headers={"Authorization": f"Client-ID {k}", **UA}), timeout=20).close()
-                except (OSError, ValueError):  # any network hiccup: skip it, never stop the run
-                    pass
-        have[kk] = {**({"a": 1} if want in AMBIG else {}), "checked": today.isoformat(), "n": 3, "v": 1, "p": [x[:4] for x in pick]}
+        have[kk] = {**({"a": 1} if want in AMBIG else {}), "checked": today.isoformat(), "n": 3, "v": 1, "p": [x[:4] for x in pick], "dl": (have.get(kk) or {}).get("dl", [])}
+        report(kk, [x[0] for x in pick], {pid(x[0]): x[4] for x in pick})
     for kk, v in list(have.items()):  # photos the site picked before this check: drop dark, blank, blurry and near-copy ones (free, once per place)
         if v.get("r") or v.get("v") or reviewed(kk) or checks[0] <= 0:
             continue
@@ -706,20 +721,15 @@ def photos():
         if reviewed(kk):
             ys = [x[:4] for x in v.get("y", []) if str(x[0]).startswith("https://images.unsplash.com/photo-") and not blocked(x[0])][:keep_n]
             top = choose([x for x in eligible(kk) if not blocked(x[0])], want_n - len(ys), px, keep=ys, checks=checks) if fill and len(ys) < want_n else []
-            used = set((have.get(kk) or {}).get("dl", []))
-            if limit > 50:  # production keys: tell Unsplash each newly chosen photo is used, as its API guidelines ask
-                for x in ys + top:
-                    i, dl = pid(x[0]), next((y[4] for y in (cands.get(kk) or {}).get("c", []) if pid(y[0]) == pid(x[0]) and len(y) > 4), "")
-                    if i not in used and str(dl).startswith("https://api.unsplash.com/") and calls < cap and left > 1:
-                        try:
-                            calls += 1
-                            urllib.request.urlopen(urllib.request.Request(dl, headers={"Authorization": f"Client-ID {k}", **UA}), timeout=20).close()
-                            used.add(i)
-                        except (OSError, ValueError):  # any network hiccup: skip it, never stop the run
-                            pass
+            used = (have.get(kk) or {}).get("dl", [])
             if fill:
                 state.setdefault(kk, {})["m"] = int(len(ys) + len(top) < want_n)  # still short after topping up: search for more next run
-            have[kk] = {"checked": today.isoformat(), "n": 3, "p": ys + [x[:4] for x in top], "r": 1, "dl": sorted(used), **({"f": len(top)} if top else {})}
+            have[kk] = {"checked": today.isoformat(), "n": 3, "p": ys + [x[:4] for x in top], "r": 1, "dl": used, **({"f": len(top)} if top else {})}
+            report(kk, [x[0] for x in ys + top])
+    for kk in sorted(have, key=lambda kk: (kk not in loved, kk not in listed)):  # photos already on the site that Unsplash was never told about: a few each run, loved places first
+        if pings[0] <= 0:
+            break
+        report(kk, [x[0] for x in have[kk].get("p", [])])
     keep_px = {pid(x[0]) for v in have.values() for x in v.get("p", [])} | {pid(x[0]) for cc in cands.values() if isinstance(cc, dict) for x in cc.get("c", []) if isinstance(x, list)}
     cands["_px"] = {i: f for i, f in px.items() if i in keep_px}  # forget checks of photos no longer kept anywhere
     tmp = PHOTOS.with_suffix(".tmp")
@@ -729,7 +739,7 @@ def photos():
     tmp.write_text(json.dumps(cands, ensure_ascii=False, separators=(",", ":")), "utf-8")
     tmp.replace(CANDS)
     full = sum(1 for v in have.values() if len(v["p"]) >= want_n)
-    print(f"Photos: {done} places searched with {calls} calls ({left} left this hour), {len(px)} photos pixel-checked. {full} of {len(have)} places have {want_n}+ photos.")
+    print(f"Photos: {done} places searched with {calls} calls ({left} left this hour), {c.get('photo_downloads_per_run', 12) - pings[0]} uses reported to Unsplash, {len(px)} photos pixel-checked. {full} of {len(have)} places have {want_n}+ photos.")
 
 
 TAGS = {"beach": r"beach|snorkel|surf|lagoon|coral reef|seaside",
@@ -1003,9 +1013,7 @@ def newsletter():
         p = next((x for x in ((photos.get(k) or {}).get("p") or []) if "/flagged/" not in x[0] and not any(b in x[0] for b in block)), None)
         if not p:
             return ""
-        at = "@" + p[3] if len(p) > 3 and re.fullmatch(r"[\w-]+", p[3] or "") else ""
-        return (f'<a href="{e(link(k, src))}"><img src="{e(p[0])}&w={w}&h={h}&fit=crop&auto=format&q=70" width="552" alt="{e(names[k][0])}" style="width:100%;max-width:552px;border-radius:12px;display:block;margin:0 0 4px"></a>'
-                f'<p style="{F};font-size:11px;color:#888;margin:0 0 12px">Photo: <a style="color:#888" href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral">{e(p[1] or "Unsplash")}</a> / Unsplash</p>')
+        return (f'<a href="{e(link(k, src))}"><img src="{e(p[0])}&w={w}&h={h}&fit=crop&auto=format&q=70" width="552" alt="{e(names[k][0])}" style="width:100%;max-width:552px;border-radius:12px;display:block;margin:0 0 12px"></a>')  # photo credits live on the site's Sources and credits page only
     def prices(k):
         """where you can go from, cheapest first, each one a link to that exact fare"""
         f = sorted(fares(k), key=lambda x: x[2])
@@ -1068,7 +1076,7 @@ GUIDE_CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#13120d);--car
 h1,h2,.br b{font-family:"Barlow Semi Condensed",Barlow,Arial,sans-serif;line-height:1.1}.w{max-width:1000px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line)}header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}.br{display:flex;align-items:center;gap:10px;text-decoration:none}.br svg{width:38px;height:38px}.br b{font-size:22px}
 .cta{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:10px;background:#ffd500;color:#161513;font-weight:700;text-decoration:none}.alt{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
-.hero{position:relative;margin:24px 0 0;border-radius:18px;overflow:hidden;aspect-ratio:16/8;background:var(--card)}.hero img{width:100%;height:100%;object-fit:cover;display:block}.cr{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;min-width:24px;height:24px;background:#0008;color:#fff;font-size:12px;border-radius:12px;text-decoration:none}.cr i{font:italic 700 12px/24px Georgia,serif;width:24px;text-align:center}.cr span{display:none;padding-right:9px}.cr:hover,.cr:focus-visible{background:#000c}.cr:hover span,.cr:focus-visible span{display:inline;text-decoration:underline}.loc{margin:18px 0 0;padding:12px 16px;border-radius:12px;background:#ffd500;color:#161513;font-weight:600}.loc a{color:inherit;margin-left:4px}
+.hero{position:relative;margin:24px 0 0;border-radius:18px;overflow:hidden;aspect-ratio:16/8;background:var(--card)}.hero img{width:100%;height:100%;object-fit:cover;display:block}.loc{margin:18px 0 0;padding:12px 16px;border-radius:12px;background:#ffd500;color:#161513;font-weight:600}.loc a{color:inherit;margin-left:4px}
 h1{font-size:clamp(34px,6vw,56px);margin:24px 0 6px}.sub{color:var(--dim);margin:0 0 18px}.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}@media(max-width:760px){.grid{grid-template-columns:1fr}.grid aside{order:-1}.br b{font-size:19px}}
 .box{background:var(--card);border-radius:16px;padding:20px}.big{font:700 44px/1 "Barlow Semi Condensed",Arial,sans-serif}.was{color:var(--dim);text-decoration:line-through;margin-left:6px}.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 8px;border-radius:6px;background:#fff3c2;color:#6b5200;margin:8px 6px 0 0}.off{background:#c8102e;color:#fff}
 .btns{display:grid;gap:8px;margin-top:16px}.lst{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}.lst a{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;text-decoration:none}.lst span{color:var(--dim);font-size:15px}
@@ -1428,13 +1436,8 @@ def guides():
             was = f'<span class="was">{money(t["usual"])}</span>' if off >= 15 else ""
             simh = "".join(f'<a href="{norm(x["place"] + x["country"])}.html"><b>{e(x["place"])}</b>{e(x["country"])}, from {money(x["price"])}</a>' for x in sim)
             ldj = json.dumps(ld).replace("</", "<\\/")
-            credit = ""
-            if pics:
-                p = pics[0]
-                at = "@" + p[3] if len(p) > 3 and re.fullmatch(r"[\w-]+", p[3] or "") else ""
-                credit = f'<a class="cr" href="https://unsplash.com/{at}?utm_source=elective_travels&utm_medium=referral" target="_blank" rel="noopener" aria-label="Photo: {e(p[1] or "Unsplash")} on Unsplash" title="Photo: {e(p[1] or "Unsplash")} / Unsplash"><i aria-hidden="true">i</i><span>Photo: {e(p[1] or "Unsplash")} / Unsplash</span></a>'
             body = (head(title, desc, f"{url}guides/{sub}{kk}.html", img, not rich, origin, kk)
-                    + (f'<figure class="hero"><img src="{e(img)}" alt="{e((pics[0][5] if len(pics[0]) > 5 and pics[0][5] else t["place"]))}" width="1600" height="800">{credit}</figure>' if img else "")
+                    + (f'<figure class="hero"><img src="{e(img)}" alt="{e((pics[0][5] if len(pics[0]) > 5 and pics[0][5] else t["place"]))}" width="1600" height="800"></figure>' if img else "")
                     + f'<h1>Cheap trips to {e(t["place"])}</h1><p class="sub">{e(t["country"])} · return from {e(home)} · prices checked {dt.date.fromisoformat(t.get("checked") or today.isoformat()).strftime("%B %-d, %Y")}</p>'
                     + '<div class="grid"><div>'
                     + (f'<h2>Why {e(t["place"])}? Because this.</h2>' + (f'<p class="hk">{e(hk)}</p>' if hk else '') + f'<p>{e(intro)}</p>' if intro and g.get("v") else "")  # its source is listed on the site's Sources and credits page, not here
@@ -1592,15 +1595,12 @@ def card():
     dr.text((60, y_place - 58), f"{home} to".upper(), font=bold(44), fill=(230, 226, 214))
     pill(60, y_place - 150, abbr(t["place"]), bold(40), gold, ink)
     dr.text((60, H - 82), "electivetravels.com", font=bold(38), fill=white)
-    if credit:
-        f = text(26)
-        dr.text((W - 60 - dr.textlength(f"Photo: {credit} / Unsplash", font=f), H - 74), f"Photo: {credit} / Unsplash", font=f, fill=(200, 196, 186))
     img.save(ROOT / "card.png")
     deal = f" That's {off(t)}% below the usual {money(t['usual'])}." if off(t) >= 15 else ""
     cap = (f"{home} to {place}, {money(t['price'])} {"USD" if usd else ""} return ({md(t['dep'])} to {md(t['ret'])}, {nights} nights).{deal}\n\n"
            f"The cheapest trip of the day, with where to stay and what to do there: electivetravels.com (link in bio). "
            f"Prices change fast; this one was seen {md(t.get('checked', today))}.\n\n"
-           + (f"Photo: {credit} / Unsplash\n" if credit else "") + "#studenttravel #readingweek #cheapflights #toronto")
+           + "#studenttravel #readingweek #cheapflights #toronto")
     (ROOT / "caption.txt").write_text(cap, "utf-8")
     print(f"Card made: {place}, ${round(t['price'])}")
 
