@@ -760,7 +760,7 @@ def wikitext(x):
     x = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", x)
     x = re.sub(r"\[https?://\S+ ([^\]]+)\]|\[https?://\S+\]", r"\1", x)
     x = re.sub(r"'{2,}|<[^>]+>|__\w+__", "", x)
-    return re.sub(r"[ \t]+", " ", x)
+    return re.sub(r"[ \t]+", " ", __import__("html").unescape(x).replace("\xa0", " "))  # &ntilde; -> ñ, &nbsp; -> space
 
 
 def lead(body):
