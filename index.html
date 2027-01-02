@@ -324,15 +324,18 @@ const useFrom=async()=>{FAIL='';NEAR=null;if(!FROM||FROM.code==='YTO')return set
   if(n)return setup(own);NEAR=null;{FAIL=`Live prices from ${FROM.name} are not available right now, so these are prices from ${HOMEP.home}. Tap "From" to choose another city.`;setup(HOMEP)}};
 const fromBtn=()=>{const b=$('from');if(b)b.innerHTML=`<span>From</span> ${E(FROM?.name||HOMEP?.home||'')} <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`};
 const HOMEC=()=>({code:'YTO',name:HOMEP.home,country:HOMEP.home_country,region:HOMEP.home_country});
-const pick=(title,cb)=>{const d=$('dlg');d.innerHTML=`<form method="dialog" class="pk"><h2>${title}</h2><input id="pq" type="search" autocomplete="off" placeholder="City or airport code" aria-label="City or airport code"><ul id="pr" class="pkl"></ul><div class="pkb"><button class="btn alt" value="x">Cancel</button></div></form>`;
+const pick=(title,cb,o={})=>{const d=$('dlg');let done=0;d.innerHTML=`<form method="dialog" class="pk"><h2>${title}</h2>${o.sub?`<p class="dim">${o.sub}</p>`:''}<input id="pq" type="search" autocomplete="off" placeholder="City or airport code" aria-label="City or airport code"><ul id="pr" class="pkl"></ul><div class="pkb"><button class="btn alt" value="x">${o.x||'Cancel'}</button></div></form>`;d.onclose=()=>{if(!done)o.onx?.()};
   const q=$('pq'),ul=$('pr'),row=p=>`<li><button type="button" data-c="${E(p.code)}">${E(p.name)}, ${E(p.country)} <i>${E(p.code)}</i></button></li>`;
-  const draw=async()=>{const v=nm(q.value||''),c=q.value.trim().toUpperCase();if(!v){ul.innerHTML=row(HOMEC());return}const pl=await places(),a=[];
+  const draw=async()=>{const v=nm(q.value||''),c=q.value.trim().toUpperCase();if(!v){const t=[...(o.top||[]),HOMEC()];ul.innerHTML=t.filter((p,i)=>t.findIndex(x=>x.code===p.code)===i).map(row).join('');return}const pl=await places(),a=[];
     for(const p of pl.values()){const n=nm(p.name),s=p.code===c?0:n===v?1:n.startsWith(v)?2:n.includes(v)||nm(p.country).startsWith(v)?3:9;if(s<9)a.push([s,p])}
     a.sort((x,y)=>x[0]-y[0]||x[1].name.length-y[1].name.length);ul.innerHTML=a.slice(0,8).map(x=>row(x[1])).join('')||`<li class="dim">${pl.size?'No city with an airport matches.':'Other cities are coming soon.'}</li>`};
-  q.oninput=draw;ul.onclick=async e=>{const b=e.target.closest('[data-c]');if(!b)return;const c=b.dataset.c,p=c==='YTO'?HOMEC():(await places()).get(c);if(p){d.close();cb({code:p.code,name:p.name,country:p.country,region:p.region||''})}};
-  draw();d.showModal();q.focus()};
+  q.oninput=draw;ul.onclick=async e=>{const b=e.target.closest('[data-c]');if(!b)return;const c=b.dataset.c,p=c==='YTO'?HOMEC():(await places()).get(c);if(p){done=1;d.close();cb({code:p.code,name:p.name,country:p.country,region:p.region||''})}};
+  draw();d.showModal();if(!o.nf)q.focus()};
 /* a shared trip link ends in the city it was priced from (#/trip/parosgreece/YTO), so a friend elsewhere sees the same trip; SH keeps their own city for the rest of the site */
 let SH=null;const swap=async()=>{const[v,,c]=R();if(v==='trip'){if(!/^[A-Z]{3}$/.test(c||'')||c===OC())return;const p=c==='YTO'?null:(await places()).get(c);if(c!=='YTO'&&!p)return;SH=SH||{f:FROM};FROM=p&&{code:p.code,name:p.name,country:p.country,region:p.region||''};if((SH.f?.code||'YTO')===c)SH=null}else if(SH){FROM=SH.f;SH=null}else return;await useFrom();fromBtn()};
+/* first visit: ask where they are travelling from (time-zone guess listed first); "Not now" keeps the guess, so it is asked once */
+const welcome=()=>{let none=false;try{none=localStorage.getItem('et-from')===null}catch{}if(!none||!API()||/^(privacy|cookies|terms|disclosure|accessibility|credits)$/.test(R()[0]||''))return;
+  pick('Where are you travelling from?',setFrom,{sub:'Pick your city and every price on the site will be from there. You can change it any time with From at the top.',top:GUESS&&FROM?[FROM]:[],x:'Not now',nf:matchMedia('(pointer:coarse)').matches,onx:()=>{GUESS=0;LS.set('et-from',FROM)}})};
 const setFrom=async p=>{GUESS=0;SH=null;if(R()[0]==='trip')history.replaceState(null,'','#/trip/'+R()[1]);FROM=p.code==='YTO'?null:p;LS.set('et-from',FROM);fromBtn();$('app').innerHTML=`<p style="padding-top:34px">Loading prices from ${E(p.name)}…</p>`;await useFrom();F={...F0};show()};
 /* ---------- privacy choices, what you look at, what others look at ---------- */
 const CS=()=>LS.get('et-consent',null),okP=()=>CS()==='all';
@@ -591,7 +594,7 @@ document.addEventListener('submit',async e=>{const f=e.target,t=f.dataset?.form;
       if(!Object.keys(LS.get('et-like',{})).length)LS.set('et-like',a.likes);await loadGroup(id);scrollTo(0,0)}}
   catch(x){bad(x.message);if(btn)btn.disabled=false}});
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!HOMEP)return;
-  if(b.id==='from')return pick('Where are you leaving from?',setFrom);
+  if(b.id==='from')return pick('Where are you travelling from?',setFrom);
   if(b.dataset.like){const s=(+b.dataset.s+1)%3;b.dataset.s=s;b.setAttribute('aria-pressed',!!s);b.textContent=INTN[b.dataset.like]+(s===2?' ★':'');if(b.parentNode.dataset.likes==='me'){LS.set('et-like',readLikes(b.parentNode));N=NP();list()}return}
   const a=b.dataset.act;if(a==='cs-all'||a==='cs-nec'){LS.set('et-consent',a==='cs-all'?'all':'nec');if(a==='cs-nec'){try{localStorage.removeItem('et-beh')}catch{}if(document.querySelector('script[data-cmp-ab]')){location.reload();return}}banner();tpLoad();if(/^(home|foryou)?$/.test(R()[0]||''))show();return}
   if(a==='myfrom'&&SH){FROM=SH.f;SH=null;history.replaceState(null,'','#/trip/'+R()[1]);$('app').innerHTML='<p style="padding-top:34px">Loading prices…</p>';await useFrom();fromBtn();show();scrollTo(0,0);return}
@@ -607,7 +610,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
   if(a==='clearsaved'){const v=SV();for(const id in v)if(!ID.get(id))delete v[id];LS.set('et-saved',v);svCount();show();return}
   if(a==='nxclose'){$('nxs')?.remove();return}
   if(a==='cookieset'){$('cb')?.remove();banner(1);return}if(a==='clearbeh'){try{localStorage.removeItem('et-beh')}catch{}show();return}
-  if(a==='city')pick('Where are you leaving from?',c=>{b.dataset.city=JSON.stringify(c);b.textContent=cityTxt(c)});
+  if(a==='city')pick('Where are you travelling from?',c=>{b.dataset.city=JSON.stringify(c);b.textContent=cityTxt(c)});
   else if(a==='copy'){try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied'}catch{b.previousElementSibling?.select?.()}}
   else if(a==='share')navigator.share?.({text:b.dataset.v}).catch(()=>{});else if(a==='edit')drawGroup(1);else if(a==='reload'){b.disabled=true;loadGroup(GD.id)}});
 /* ---------- cheapest dates for one trip (Aviasales, through the helper) ---------- */
@@ -796,7 +799,7 @@ document.addEventListener('submit',e=>{if(e.target.id!=='find')return;e.preventD
 document.addEventListener('change',e=>{if(e.target.id!=='cur'||!P)return;CUR=e.target.value;LS.set('et-cur',CUR);F.max='0';show();$('foot').innerHTML=footer();curSel()});
 document.addEventListener('input',e=>{const k=e.target.dataset.f;if(k){F[k]=e.target.type==='checkbox'?(e.target.checked?'0':''):e.target.value;if(k==='mb'&&+e.target.value>=+e.target.max)F.mb='';N=NP();list()}});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!P)return;if(b.dataset.f){F[b.dataset.f]=b.dataset.v;N=NP();b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));list()}else if('more'in b.dataset){N+=24;list()}else if(b.id==='lucky'){const a=whole().length?whole():AIR;location.hash='#/trip/'+a[Math.floor(Math.random()*a.length)].id}});
-let SITE={},BLOCK=[];const load=first=>Promise.all([fetch('prices.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('config.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('photos.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(async([d,c,ph])=>{SITE=c.site||{};BLOCK=(c.photo_block||[]).map(String).filter(Boolean);d.photos={...(d.photos||{}),...ph};const same=HOMEP?.updated===d.updated&&Object.keys(HOMEP.photos||{}).length===Object.keys(d.photos).length;HOMEP=d;FX=d.fx?.base===d.currency&&d.fx.rates?{...d.fx.rates,[d.currency]:1}:FX||await fxGet(d.currency);if(first){await guessFrom();banner();tpLoad()}if(first||!same){await useFrom();if(first)await swap();last=R()[0];show()}fromBtn();
+let SITE={},BLOCK=[];const load=first=>Promise.all([fetch('prices.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('config.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('photos.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(async([d,c,ph])=>{SITE=c.site||{};BLOCK=(c.photo_block||[]).map(String).filter(Boolean);d.photos={...(d.photos||{}),...ph};const same=HOMEP?.updated===d.updated&&Object.keys(HOMEP.photos||{}).length===Object.keys(d.photos).length;HOMEP=d;FX=d.fx?.base===d.currency&&d.fx.rates?{...d.fx.rates,[d.currency]:1}:FX||await fxGet(d.currency);if(first){await guessFrom();banner();tpLoad()}if(first||!same){await useFrom();if(first)await swap();last=R()[0];show()}fromBtn();if(first)welcome();
   $('foot').innerHTML=footer();curSel();svCount();try{if(LS.get('et-push',0)&&!sessionStorage.getItem('et-ps')){sessionStorage.setItem('et-ps',1);setTimeout(()=>pushSync(),4000)}}catch{}}).catch(e=>{if(!P)$('app').innerHTML='<p class="warn">Prices could not be loaded. Check your connection and refresh the page.</p>'});
 load(1);setInterval(()=>document.hidden||load(),36e5);
 }
